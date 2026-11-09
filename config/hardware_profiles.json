@@ -1,0 +1,47 @@
+{
+  "_note": "tools/gpu_check.py picks a profile from your GPU VRAM and system RAM. Override with --profile.",
+
+  "laptop_6gb": {
+    "min_vram_gb": 5, "min_ram_gb": 12,
+    "examples": "RTX 3050/3060 laptop, RTX 4050/4060 laptop",
+    "image_model": "Lykon/dreamshaper-xl-lightning",
+    "image": {"width": 1344, "height": 768, "steps": 6, "guidance": 2.0},
+    "video_model": null,
+    "video_note": "Too slow for full animation. Uses cinematic camera motion + effects; animate a few hero shots with Wan2GP (github.com/deepbeepmeep/Wan2GP) overnight.",
+    "voice_model": "ai4bharat/indic-parler-tts",
+    "offload": "model"
+  },
+
+  "gpu_12_16gb": {
+    "min_vram_gb": 11, "min_ram_gb": 32,
+    "examples": "RTX 3080 12GB, RTX 4070 Ti / 4070 Ti Super, RTX 4080, RTX 5070 Ti, RTX A4000",
+    "image_model": "Lykon/dreamshaper-xl-lightning",
+    "image": {"width": 1344, "height": 768, "steps": 6, "guidance": 2.0},
+    "video_model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "video": {"max_area": 921600, "num_frames": 121, "fps": 24, "steps": 40, "guidance": 5.0},
+    "voice_model": "ai4bharat/indic-parler-tts",
+    "offload": "model"
+  },
+
+  "gpu_24gb": {
+    "min_vram_gb": 22, "min_ram_gb": 64,
+    "examples": "RTX 3090, RTX 4090, RTX 5090, RTX A5000",
+    "image_model": "Lykon/dreamshaper-xl-lightning",
+    "image": {"width": 1344, "height": 768, "steps": 6, "guidance": 2.0},
+    "video_model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+    "video": {"max_area": 399360, "num_frames": 81, "fps": 16, "steps": 40, "guidance": 3.5},
+    "voice_model": "ai4bharat/indic-parler-tts",
+    "offload": "model"
+  },
+
+  "gpu_48gb_plus": {
+    "min_vram_gb": 40, "min_ram_gb": 64,
+    "examples": "RTX A6000, RTX 6000 Ada, L40S, A100, H100",
+    "image_model": "Lykon/dreamshaper-xl-lightning",
+    "image": {"width": 1344, "height": 768, "steps": 6, "guidance": 2.0},
+    "video_model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+    "video": {"max_area": 921600, "num_frames": 81, "fps": 16, "steps": 40, "guidance": 3.5},
+    "voice_model": "ai4bharat/indic-parler-tts",
+    "offload": "none"
+  }
+}

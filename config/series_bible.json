@@ -1,0 +1,41 @@
+{
+  "series_title": "श्री कृष्ण लीला | AI एनिमेटेड सीरीज़",
+  "series_title_en": "Shri Krishna Leela - Animated Series",
+  "language": "hi",
+  "source_texts": ["श्रीमद्भागवत पुराण (दशम स्कंध)", "महाभारत", "हरिवंश पुराण"],
+
+  "voice": {
+    "narrator": "hi-IN-MadhurNeural",
+    "narrator_female": "hi-IN-SwaraNeural",
+    "rate": "-8%",
+    "pitch": "-2Hz"
+  },
+
+  "visual_style": "cinematic 3D animated film still, ancient India, divine golden light, rich colors, highly detailed",
+  "negative_style": "no text",
+
+  "characters": {
+    "BABY_KRISHNA": "a glowing blue-skinned newborn baby in yellow silk",
+    "VISHNU": "four-armed blue-skinned Lord Vishnu with conch, discus, mace and lotus, golden crown",
+    "VASUDEVA": "bearded man Vasudeva in white dhoti",
+    "DEVAKI": "Devaki, a gentle woman in red saree",
+    "KANSA": "evil King Kansa with curled black moustache, golden crown, purple robes",
+    "YASHODA": "Yashoda, a village mother in yellow saree",
+    "NANDA": "white-bearded cowherd chief Nanda in orange shawl",
+    "YOGMAYA": "eight-armed goddess Yogmaya in red saree",
+    "SHESHNAG": "giant many-headed divine cobra Sheshnag"
+  },
+
+  "brand": {
+    "cta_hi": "अगर आपको यह कथा अच्छी लगी तो चैनल को सब्सक्राइब करें और अगला एपिसोड ज़रूर देखें। जय श्री कृष्ण!",
+    "hashtags": ["#Krishna", "#KrishnaLeela", "#HinduMythology", "#जयश्रीकृष्ण", "#Bhagavatam", "#Animation"],
+    "base_tags": ["krishna", "shri krishna", "krishna leela", "krishna story in hindi", "hindu mythology", "bhagavat katha", "krishna animation", "कृष्ण लीला", "श्री कृष्ण कथा"]
+  },
+
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "scene_tail_seconds": 0.7
+  }
+}

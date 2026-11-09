@@ -1,0 +1,100 @@
+{
+  "episode": 1,
+  "slug": "ep01_krishna_janm",
+  "title": "श्री कृष्ण जन्म | कारागार में प्रकट हुए भगवान | Krishna Leela Ep 1",
+  "title_short": "श्री कृष्ण जन्म",
+  "summary": "मथुरा के अत्याचारी राजा कंस को आकाशवाणी से पता चलता है कि देवकी की आठवीं संतान उसका काल बनेगी। देखिए कैसे आधी रात को कारागार में भगवान विष्णु श्री कृष्ण के रूप में प्रकट हुए, और वसुदेव जी उफनती यमुना पार करके उन्हें गोकुल ले गए।",
+  "source": "श्रीमद्भागवत पुराण, दशम स्कंध, अध्याय 1-4",
+  "thumbnail": { "scene": 6, "text": "कृष्ण जन्म\\Nकी अद्भुत कथा" },
+  "extra_tags": ["krishna janm", "krishna birth story", "janmashtami", "kansa", "vasudev yamuna", "कृष्ण जन्म कथा", "जन्माष्टमी"],
+
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "शुरुआत",
+      "camera": "zoom_in",
+      "narration": "आधी रात का समय था। एक अंधेरा कारागार, लोहे की भारी ज़ंजीरें, और चारों ओर पहरेदार। पर उसी रात, उसी कारागार में, एक ऐसे बालक ने जन्म लिया, जिसके नाम मात्र से एक अत्याचारी राजा काँप उठा।",
+      "visual": "a dark ancient stone prison cell at midnight, heavy iron chains on the wall, a single beam of divine golden moonlight falling through a small barred window onto the floor, mysterious atmosphere"
+    },
+    {
+      "id": 2,
+      "chapter": "अत्याचारी कंस",
+      "camera": "pan_right",
+      "narration": "यह कथा है मथुरा नगरी की। वहाँ का राजा था कंस। उसने अपने ही पिता, महाराज उग्रसेन को बंदी बनाकर सिंहासन छीन लिया था। उसके अत्याचार से प्रजा त्राहि-त्राहि कर रही थी।",
+      "visual": "{KANSA} sitting arrogantly on a massive golden throne in a grand dark palace hall in ancient Mathura, frightened courtiers bowing, torches, ominous red light"
+    },
+    {
+      "id": 3,
+      "chapter": "आकाशवाणी",
+      "camera": "zoom_in",
+      "narration": "कंस अपनी बहन देवकी से बहुत प्रेम करता था। देवकी का विवाह वसुदेव जी से हुआ, और कंस स्वयं उनका रथ हाँक रहा था। तभी अचानक आकाश गरज उठा, और एक आकाशवाणी हुई। हे मूर्ख कंस! जिस बहन को तू इतने प्रेम से विदा कर रहा है, उसी की आठवीं संतान तेरा काल बनेगी!",
+      "visual": "{KANSA} driving a decorated royal wedding chariot carrying {DEVAKI} and {VASUDEVA}, suddenly the sky splits open with dramatic lightning and divine light from the clouds, Kansa looking up in shock"
+    },
+    {
+      "id": 4,
+      "camera": "pan_left",
+      "narration": "यह सुनते ही कंस का प्रेम क्रोध में बदल गया। उसने तलवार उठा ली। तब वसुदेव जी ने हाथ जोड़कर वचन दिया, कि वे अपनी हर संतान स्वयं कंस को सौंप देंगे। कंस ने देवकी और वसुदेव को कारागार में डाल दिया।",
+      "visual": "{KANSA} raising a sword in rage while {VASUDEVA} kneels with folded hands protecting {DEVAKI}, guards with spears around them, dramatic stormy lighting"
+    },
+    {
+      "id": 5,
+      "chapter": "कारागार के वर्ष",
+      "camera": "zoom_out",
+      "narration": "वर्ष बीतते गए। एक-एक करके देवकी की छह संतानें कंस की क्रूरता की भेंट चढ़ गईं। सातवीं संतान को योगमाया ने चमत्कार से माता रोहिणी के गर्भ में पहुँचा दिया, जो आगे चलकर बलराम कहलाए।",
+      "visual": "{DEVAKI} and {VASUDEVA} sitting sorrowfully in a dim stone prison cell, chained, holding each other, a faint soft divine light glowing in the corner offering hope"
+    },
+    {
+      "id": 6,
+      "chapter": "भगवान का प्राकट्य",
+      "camera": "zoom_in",
+      "narration": "फिर आई भाद्रपद मास की कृष्ण अष्टमी। आधी रात थी, रोहिणी नक्षत्र था। अचानक पूरा कारागार दिव्य प्रकाश से भर गया। देवकी और वसुदेव के सामने स्वयं भगवान विष्णु प्रकट हुए, चार भुजाओं में शंख, चक्र, गदा और पद्म धारण किए हुए।",
+      "visual": "{VISHNU} appearing in a blaze of golden divine light inside a stone prison cell, {DEVAKI} and {VASUDEVA} kneeling in awe with folded hands, lotus petals floating, breathtaking divine radiance"
+    },
+    {
+      "id": 7,
+      "camera": "zoom_out",
+      "narration": "भगवान ने कहा, मुझे गोकुल में नंद बाबा के घर पहुँचा दो। इतना कहकर वे एक नन्हे बालक बन गए। उसी क्षण वसुदेव जी की ज़ंजीरें अपने आप टूट गईं, कारागार के द्वार खुल गए, और सारे पहरेदार गहरी नींद में सो गए।",
+      "visual": "{BABY_KRISHNA} glowing in the arms of {DEVAKI}, broken iron chains falling to the floor, massive prison doors swinging open on their own, guards sleeping deeply, magical golden particles in the air"
+    },
+    {
+      "id": 8,
+      "chapter": "यमुना पार",
+      "camera": "pan_right",
+      "narration": "बाहर भयंकर तूफ़ान था। मूसलाधार बारिश हो रही थी, और यमुना नदी उफान पर थी। वसुदेव जी ने बालक को एक टोकरी में रखा, उसे सिर पर उठाया, और यमुना में उतर गए। तभी शेषनाग प्रकट हुए, और उन्होंने अपने फनों का छत्र बनाकर बालक की रक्षा की।",
+      "visual": "{VASUDEVA} wading through a raging flooded river at night in a violent thunderstorm, carrying a woven basket with {BABY_KRISHNA} on his head, {SHESHNAG} rising behind him spreading its hoods over the basket like an umbrella, lightning, epic scene"
+    },
+    {
+      "id": 9,
+      "camera": "zoom_in",
+      "narration": "कहते हैं, यमुना मैया भगवान के चरण छूने को आतुर थीं। जैसे ही बालक के नन्हे चरण जल से छुए, यमुना का जल शांत हो गया, और उन्होंने वसुदेव जी को रास्ता दे दिया।",
+      "visual": "a tiny glowing blue foot of {BABY_KRISHNA} touching the surface of a dark river, the water calming and parting with luminous ripples of golden light, magical night, close-up"
+    },
+    {
+      "id": 10,
+      "chapter": "गोकुल",
+      "camera": "pan_left",
+      "narration": "वसुदेव जी गोकुल पहुँचे। वहाँ माता यशोदा ने उसी रात एक कन्या को जन्म दिया था, और सब सो रहे थे। वसुदेव जी ने बालक कृष्ण को यशोदा जी के पास लिटाया, कन्या को उठाया, और वापस मथुरा लौट आए। कारागार के द्वार फिर बंद हो गए।",
+      "visual": "inside a cozy village hut in Gokul at night lit by an oil lamp, {YASHODA} sleeping on a simple bed, {VASUDEVA} gently laying {BABY_KRISHNA} beside her, soft warm light, peaceful"
+    },
+    {
+      "id": 11,
+      "chapter": "योगमाया",
+      "camera": "zoom_out",
+      "narration": "सुबह कन्या के रोने की आवाज़ सुनकर कंस दौड़ा आया। उसने कन्या को पत्थर पर पटकना चाहा, पर वह उसके हाथ से छूटकर आकाश में पहुँच गई, और देवी योगमाया के रूप में प्रकट हुई। देवी बोलीं, हे कंस! तुझे मारने वाला तो जन्म ले चुका है!",
+      "visual": "{YOGMAYA} rising into the stormy sky above a stone prison courtyard, {KANSA} below looking up in terror, divine light radiating, dramatic epic composition"
+    },
+    {
+      "id": 12,
+      "chapter": "नंद उत्सव",
+      "camera": "zoom_in",
+      "narration": "और उधर गोकुल में, सुबह होते ही खुशियों की लहर दौड़ गई। नंद बाबा के घर लाला आया था! पूरा गोकुल नाच उठा, और चारों ओर एक ही जयकारा गूँजा। नंद के आनंद भयो, जय कन्हैया लाल की! अगले एपिसोड में देखिए, कैसे नन्हे कान्हा ने राक्षसी पूतना का अंत किया। जय श्री कृष्ण!",
+      "visual": "joyful celebration in a colorful Indian village at sunrise, {NANDA} happily distributing sweets, villagers and cowherds dancing, flower petals and colored powder in the air, cows decorated with garlands, festive golden morning light"
+    }
+  ],
+
+  "shorts": [
+    { "slug": "short1_akashvani", "hook": "कंस को मिली मौत की चेतावनी!", "title": "जब आकाशवाणी ने कंस को चेतावनी दी 😱 #shorts #krishna", "scenes": [3, 4] },
+    { "slug": "short2_sheshnag", "hook": "शेषनाग ने की कान्हा की रक्षा 🐍", "title": "तूफ़ानी यमुना और शेषनाग का छत्र 🙏 #shorts #krishna", "scenes": [8, 9] },
+    { "slug": "short3_yogmaya", "hook": "कंस के हाथ से छूटी देवी!", "title": "योगमाया ने कंस से क्या कहा? 🔥 #shorts #krishna", "scenes": [11] }
+  ]
+}

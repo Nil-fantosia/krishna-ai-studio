@@ -1,0 +1,17 @@
+# Install PyTorch FIRST with CUDA (see setup scripts), then:  pip install -r requirements.txt
+edge-tts>=7.0
+imageio-ffmpeg>=0.6
+pillow>=11.0
+requests>=2.32
+diffusers>=0.35
+transformers>=4.46
+accelerate>=1.0
+safetensors
+peft
+sentencepiece
+protobuf
+ftfy
+imageio[ffmpeg]
+soundfile
+huggingface_hub
+parler-tts @ git+https://github.com/huggingface/parler-tts.git

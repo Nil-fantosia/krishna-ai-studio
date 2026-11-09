@@ -1,0 +1,26 @@
+{
+  "style": "stylized 3D animated feature film character render, soft subsurface skin, expressive big eyes, cinematic rim lighting, highly detailed costume, plain soft warm gradient background",
+  "negative": "text, watermark, logo, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, cropped head, photo, realistic, ugly, scary, multiple people",
+  "characters": {
+    "BABY_KRISHNA": {
+      "name": "बाल कृष्ण",
+      "design": "adorable chubby divine infant boy, soft sky-blue skin, big shining dark eyes, gentle smile, curly black hair with a small peacock feather, tiny golden crown, golden necklace and bangles, yellow silk cloth, soft glowing aura",
+      "framing": "full body, sitting, front view"
+    },
+    "KANSA": {
+      "name": "कंस",
+      "design": "muscular fearsome Indian tyrant king, thick curled black moustache, short black beard, fierce dark eyes, tall golden crown with red rubies, dark purple and black royal robes, golden shoulder armour, heavy gold jewellery",
+      "framing": "half body portrait, front view"
+    },
+    "VASUDEVA": {
+      "name": "वसुदेव",
+      "design": "kind noble Indian man around 35, short neat black beard, long wavy black hair, warm gentle eyes, white dhoti and cream shawl over one shoulder, simple rudraksha necklace, small gold earrings",
+      "framing": "half body portrait, front view"
+    },
+    "DEVAKI": {
+      "name": "देवकी",
+      "design": "graceful beautiful young Indian princess around 25, long black braided hair with flowers, big kind eyes, deep red saree with gold border, elegant gold jewellery, small red bindi, gentle expression",
+      "framing": "half body portrait, front view"
+    }
+  }
+}

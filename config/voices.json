@@ -1,0 +1,21 @@
+{
+  "_note": "Indic Parler-TTS: a named Hindi speaker + a plain-English description controls tone, pitch and pace. Recommended Hindi speakers: Rohit, Divya, Aman, Rani.",
+  "quality": "The recording is of very high quality, with the speaker's voice sounding clear and very close up.",
+  "voices": {
+    "NARRATOR":  "Rohit speaks in a deep, calm, storytelling voice at a slow pace with expressive emphasis.",
+    "KANSA":     "Aman speaks in a very deep, harsh and arrogant voice with a low pitch and a forceful delivery.",
+    "VASUDEVA":  "Rohit speaks in a warm, gentle and sincere voice at a moderate pace.",
+    "DEVAKI":    "Divya speaks in a soft, gentle and emotional voice with a slightly high pitch at a slow pace.",
+    "VISHNU":    "Rohit speaks in a serene, divine and very calm voice at a slow pace.",
+    "AKASHVANI": "Aman speaks in a booming, powerful, slow and commanding voice.",
+    "NARADA":    "Aman speaks in a playful, melodious and mysterious voice at a moderate pace.",
+    "UGRASENA":  "Aman speaks in an old, tired and pained voice at a slow pace.",
+    "YOGMAYA":   "Rani speaks in a powerful, commanding and fierce voice with strong emphasis.",
+    "YASHODA":   "Rani speaks in a warm, joyful and loving voice with a bright tone.",
+    "NANDA":     "Aman speaks in a cheerful, happy and excited voice at a fast pace.",
+    "GUARD":     "Aman speaks in a panicked, fast and loud voice.",
+    "PUTANA":    "Divya speaks in a sweet but sinister, slow and seductive voice.",
+    "VILLAGERS": "Rohit speaks in a loud, joyful and energetic chanting voice."
+  },
+  "reverb": ["VISHNU", "AKASHVANI", "YOGMAYA"]
+}
