@@ -6,7 +6,8 @@ SEO metadata. Runs with **₹0 in API costs**.
 
 > Channel: *श्री कृष्ण लीला | AI एनिमेटेड सीरीज़* — Episode 1: श्री कृष्ण जन्म
 
-📌 **New machine?** → [SETUP_GUIDE.md](SETUP_GUIDE.md) · **Project status / next steps** → [HANDOFF.md](HANDOFF.md)
+📌 **Full documentation** → [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md) ·
+**New machine?** → [SETUP_GUIDE.md](SETUP_GUIDE.md) · **Status / next steps** → [HANDOFF.md](HANDOFF.md)
 
 ### v2 (in progress): cinematic pipeline
 Screenplay with 102 shots and 14 character voices → locked character designs (SDXL + IP-Adapter)

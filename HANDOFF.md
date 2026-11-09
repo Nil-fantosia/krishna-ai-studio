@@ -1,6 +1,8 @@
 # Project Handoff — where we are (updated 2026-11-09)
 
 Read this first when starting a new session (Claude Code or human). It replaces the chat history.
+Full details (architecture, formats, licences, roadmap, rules): [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md).
+GitHub: https://github.com/Nil-fantosia/krishna-ai-studio (private).
 
 ## Goal
 AI-made **cinematic Hindi animated series on Shri Krishna** for YouTube (+ Shorts/Reels on
