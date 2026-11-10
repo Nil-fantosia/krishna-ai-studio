@@ -58,7 +58,14 @@ Owner's goal: a niche-agnostic system — Director (trends → ideas → scripts
   Indic Parler-TTS voice works (3 test lines in `output/voice_test/`). IndicTrans2 runs AI4Bharat's
   remote model code — reviewed + approved by owner; safetensors only.
 - Ollama models on this PC: qwen3:8b, bge-m3 (needed); qwen3:14b, gemma3:12b (eval only, can delete).
-- **Next:** Phase 3 — trend data via YouTube Data API + SEO agent; platform agents per architecture.
+- **Phase 3 DONE:** `ai/trends.py` (Trend Scout, official YouTube Data API, key in git-ignored `.env`,
+  created on owner's personal Google account — move to a business account before launch),
+  `ai/seo.py` (YouTube/Instagram/Facebook packages), Director: trend-driven topics (explore/exploit),
+  Fact-Checker agent, family-safe filter. Notes: `docs/learn/PHASE3_TRENDS_SEO.md`.
+  Findings: 83% of top niche videos are Shorts; Hanuman > Shiv–Parvati > Ramayan > Mahabharat.
+- Gaps: no Shiva Purana / Bhagavata text; on-screen hook should come from SEO `cover_text`.
+- **Next: Phase 4 — Producer agent:** script + SEO → Pixar-style stills (9:16) → Hindi narration
+  (Parler, map Hindi tones to English) → subtitles (ass, Nirmala UI) → music → first real Short.
 - Video: Wan 2.2 5B ran in 8 GB mode but ~81 s/step (~1 h per clip) → model **deleted** 2026-11-10
   (32 GB) to clean up; re-download only on a 12 GB+ GPU or to try a Q8 GGUF build.
 - Character sheets (11 × 4, Pixar style) in `output/characters/`; Kansa good, Baby Krishna not blue,

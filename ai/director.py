@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "output" / "director"
 CHARS_PER_SEC = {"hi": 13.0, "en": 15.0}   # TTS speaking speed estimate per language
 TARGET_SECONDS = (40, 60)                   # Shorts / Reels sweet spot
-EN_WORDS = (75, 105)                        # English words before translation (see check_english)
+EN_WORDS = (70, 115)                        # English words before translation (see check_english)
 MIN_FAITHFUL = 7
 MAX_ROUNDS = 2
 
@@ -64,6 +64,7 @@ class Score(BaseModel):
     emotion: int = Field(ge=1, le=10, description="strength of emotion: devotion, shock, sacrifice")
     faithfulness: int = Field(ge=1, le=10, description="does the summary match the passage, nothing invented?")
     visual: int = Field(ge=1, le=10, description="easy to show with a few animated images?")
+    family_safe: bool = Field(description="false if the story's core is desire, sexuality or adult themes")
     reason: str = Field(description="one short English sentence")
 
     @property
@@ -87,6 +88,18 @@ class ShortScript(BaseModel):
     lesson: str = Field(description="one-line moral or twist, spoken at the end")
     hashtags: list[str] = Field(description="8-12 hashtags")
     source: str = ""
+
+
+class FactError(BaseModel):
+    shot: int = Field(description="1-based shot number (0 = title/hook/lesson)")
+    claim: str = Field(description="the statement, quoted from the script")
+    verdict: str = Field(description="'correct' if the passage supports it (or it is a fair simplification), "
+                                     "'wrong' only if it contradicts the passage or invents a fact")
+    correction: str = Field(description="if wrong: what the SOURCE PASSAGE actually says; else empty")
+
+
+class FactCheck(BaseModel):
+    checks: list[FactError] = Field(description="one entry per numbered line of the script")
 
 
 class LocalText(BaseModel):
@@ -213,9 +226,22 @@ class Director:
         return titles, used
 
     # --- steps 1-3: retrieve, mine, ground ---
+    def topic_queries(self, n: int) -> list[str]:
+        """Explore vs exploit: mostly topics that are trending NOW (Trend Scout brief), plus one random
+        evergreen theme so we keep discovering new winners instead of only copying the crowd."""
+        from .trends import latest
+        trend = latest(self.channel_key)
+        k = min(n, 4)
+        if not trend:
+            return random.sample(self.niche["seed_queries"], k=k)
+        trending = trend["brief"]["seed_queries"]
+        picked = random.sample(trending, k=min(k - 1, len(trending)))
+        print(f"[director] trend-driven topics (scan {trend['scanned_at'][:10]}) + 1 explore topic", flush=True)
+        return picked + random.sample(self.niche["seed_queries"], k=1)
+
     def find_passages(self, topic: str | None, n: int) -> list[dict]:
         _, used = self.memory()
-        queries = [topic] if topic else random.sample(self.niche["seed_queries"], k=min(n, 4))
+        queries = [topic] if topic else self.topic_queries(n)
         found, seen = [], set()
         for q in queries:
             for c in self.store.search(q, k=n if topic else 2, sources=self.niche["corpus"]):
@@ -250,7 +276,10 @@ class Director:
                f"freshness for the most famous stories told the usual way.\n\n{listing}")
         scores = self.llm.structured([self.system("critic"), {"role": "user", "content": ask}],
                                      Scores, temperature=0.2).scores
-        return sorted((s for s in scores if 0 <= s.index < len(ideas)), key=lambda s: -s.total)
+        for s in scores:
+            if not s.family_safe:
+                print(f"   ✗ not family-safe: {ideas[s.index].title if 0 <= s.index < len(ideas) else s.index}")
+        return sorted((s for s in scores if 0 <= s.index < len(ideas) and s.family_safe), key=lambda s: -s.total)
 
     # --- steps 6-8: write, localise, check ---
     ARCHAIC = re.compile(r"\b(thou|thee|thy|thine|hast|hath|didst|dost|art|wherefore|whence|ye|"
@@ -274,6 +303,8 @@ class Director:
 
     def check(self, script: ShortScript) -> list[str]:
         problems = []
+        if len(script.hook.split()) > 12 or re.search(r"(.)\1{5,}", script.hook):
+            problems.append("hook must be a short question (max 8-10 words)")
         if not 8 <= len(script.shots) <= 10:
             problems.append(f"needs 8-10 shots, has {len(script.shots)}")
         spoken = "".join(s.narration for s in script.shots) + script.lesson
@@ -304,6 +335,23 @@ class Director:
             "The hook must be a simple question about the story.")}]
         return self.llm.structured(msgs, ShortScript, temperature=0.5)
 
+    def fact_check(self, en: ShortScript, chunk_id: str) -> list[FactError]:
+        """Verification agent: checks the FINISHED script, shot by shot, against the source passage.
+        (The critic only judged the idea; writers can still swap names or invent details.)"""
+        context = self.store.neighbours(self.store_chunk(chunk_id), 1, 2)
+        lines = "\n".join(f"{i}. {s.narration}" for i, s in enumerate(en.shots, 1))
+        ask = ("You are a strict fact-checker. For EVERY numbered line of the script give a verdict against "
+               "the SOURCE PASSAGE: 'wrong' only for wrong names (who did what, who loved whom, whose son), "
+               "wrong events or invented facts; otherwise 'correct'. Simplifying is fine.\n\n"
+               f"SOURCE PASSAGE ({en.source}):\n{context}\n\nSCRIPT:\n0. {en.title} | {en.hook} | {en.lesson}\n"
+               f"{lines}")
+        checks = self.llm.structured([self.system("fact-checker"), {"role": "user", "content": ask}],
+                                     FactCheck, temperature=0.1).checks
+        # Act only on explicit 'wrong' verdicts with a real correction — an LLM judge without a verdict
+        # field listed every line as an "error" and wrote "this is accurate" as the correction.
+        return [c for c in checks if c.verdict.strip().lower().startswith("wrong")
+                and c.correction and "accurate" not in c.correction.lower()]
+
     def store_chunk(self, chunk_id: str) -> dict:
         return next(c for c in self.store.chunks if c["id"] == chunk_id)
 
@@ -320,6 +368,8 @@ class Director:
             mt.unload()
             if engine.endswith("+postedit"):
                 hi = postedit(self.llm, texts, hi, self.system("translation editor", self.channel["language_name"]))
+            # MT models sometimes get stuck repeating a character ("हो.........") → clean in code
+            hi = [re.sub(r"([.।!?,…-])\1{3,}", r"\1\1\1", h).strip() for h in hi]
             title, hook, *narr, lesson = hi
             shots = [Shot(visual=s.visual, narration=narr[i]) for i, s in enumerate(en.shots)]
             return ShortScript(title=title, hook=hook, shots=shots, lesson=lesson,
@@ -368,8 +418,14 @@ class Director:
         en = self.write_english(best)
         en.source = best.cite
         revisions = []
-        for _ in range(3):  # fix the English before translating — cheaper than fixing the Hindi
+        facts: list[FactError] = []
+        for rnd in range(3):  # fix the English before translating — cheaper than fixing the Hindi
             problems = self.check_english(en)
+            if rnd < 2:  # fact-check (an LLM call) on the first two rounds only
+                facts = self.fact_check(en, best.chunk_id)
+                problems += [f"shot {f.shot}: '{f.claim}' is wrong — source says: {f.correction}" for f in facts]
+                for f in facts:
+                    print(f"[fact-check] ✗ shot {f.shot}: {f.claim}  →  {f.correction}", flush=True)
             if not problems:
                 break
             revisions.append("; ".join(problems))

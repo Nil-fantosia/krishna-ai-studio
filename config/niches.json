@@ -9,9 +9,12 @@
     "rules": [
       "Stay faithful to the named scripture; never invent events about deities. If a detail is folk tradition, say 'कहा जाता है'.",
       "Respectful depiction of all deities; no mockery, no graphic violence, harm to children never shown.",
+      "Family-friendly for kids and elders: skip stories whose core is desire, sexuality, adultery or birth from seed.",
       "Every idea must name its source (text + book/chapter if known)."
     ],
     "corpus": ["ramayana", "mahabharata", "vishnu_purana"],
+    "trend_queries": ["krishna story hindi", "shiv ji ki katha", "hanuman ji ki kahani",
+                      "ramayan ki kahani", "mahabharat ki kahani", "pauranik katha hindi"],
     "seed_queries": [
       "a devotee tested by God", "a powerful curse and how it was broken", "a boon that backfired",
       "a demon defeated by a clever trick", "the childhood of Krishna in Gokula", "an angry sage",

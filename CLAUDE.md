@@ -26,7 +26,10 @@ python run_episode.py episodes/ep01_krishna_janm.json   # v1 draft
 # AI agents (needs Ollama with qwen3:8b + bge-m3) — learning notes in docs/learn/
 python -m ai.rag.ingest --download              # build scripture RAG index into data/ (git-ignored)
 python -m ai.rag.store "query"                  # try the hybrid search
+python -m ai.trends [--refresh|--rebrief]       # Trend Scout (YouTube Data API key in .env, git-ignored)
 python -m ai.director [--topic "..."]           # Director agent → output/director/*.json
+python -m ai.seo [run.json]                     # SEO agent: YouTube/Instagram/Facebook packages
+python -m ai.eval.hindi_eval --models ...       # Hindi translation eval
 ```
 Setup on a new PC: `setup/setup_windows.ps1` or `setup/setup_linux.sh` (see SETUP_GUIDE.md).
 
