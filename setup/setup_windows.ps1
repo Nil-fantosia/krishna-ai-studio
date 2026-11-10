@@ -19,7 +19,12 @@ git --version
 if ($LASTEXITCODE -ne 0) { throw "Install Git from git-scm.com (needed for parler-tts)." }
 
 Write-Host "== 2/5 Creating virtual environment in $Base\venv ==" -ForegroundColor Yellow
-if (-not (Test-Path "$Base\venv")) { python -m venv "$Base\venv" }
+# Prefer Python 3.12 (parler-tts / torch wheels lag behind the newest Python). Install it with: py install 3.12
+if (-not (Test-Path "$Base\venv")) {
+    $has312 = $false
+    try { py -3.12 --version *> $null; $has312 = ($LASTEXITCODE -eq 0) } catch { }
+    if ($has312) { py -3.12 -m venv "$Base\venv" } else { python -m venv "$Base\venv" }
+}
 $Py = "$Base\venv\Scripts\python.exe"
 $env:PIP_CACHE_DIR = "$Base\.cache\pip"
 $env:HF_HOME = "$Base\.cache\hf"

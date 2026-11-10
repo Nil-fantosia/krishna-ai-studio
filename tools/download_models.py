@@ -11,7 +11,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 os.environ.setdefault("HF_HOME", str(ROOT.parent / ".cache" / "hf"))
 
-from huggingface_hub import snapshot_download  # noqa: E402
+from huggingface_hub import constants, file_download, snapshot_download  # noqa: E402
+
+# Windows without Developer Mode cannot create symlinks (WinError 1314). huggingface_hub detects
+# that per repo folder, but its parallel download threads race the check and crash. Test once up
+# front and, if unsupported, force plain file copies everywhere.
+if os.name == "nt" and not file_download.are_symlinks_supported(constants.HF_HUB_CACHE):
+    file_download.are_symlinks_supported = lambda *a, **k: False
 
 SIZES = {"Lykon/dreamshaper-xl-lightning": "7 GB", "h94/IP-Adapter": "3.5 GB",
          "ai4bharat/indic-parler-tts": "4 GB", "Wan-AI/Wan2.2-TI2V-5B-Diffusers": "~35 GB",
