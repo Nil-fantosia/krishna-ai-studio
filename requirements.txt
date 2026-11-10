@@ -9,11 +9,12 @@ transformers>=4.46
 accelerate>=1.0
 safetensors
 peft
-sentencepiece
+sentencepiece==0.2.0    # 0.2.1+ needs protobuf>=5, but parler-tts deps keep protobuf 4.x
 protobuf
 ftfy
 imageio[ffmpeg]
 soundfile
 huggingface_hub
 pydantic>=2.8          # ai/ agents: structured LLM output (LLM itself runs in Ollama, installed separately)
+IndicTransToolkit>=1.1   # IndicTrans2 pre/post-processing (MIT); Hindi translation engine (ai/mt.py)
 parler-tts @ git+https://github.com/huggingface/parler-tts.git

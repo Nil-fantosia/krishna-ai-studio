@@ -5,6 +5,7 @@
     "niche": "hindu_mythology",
     "language": "hi",
     "language_name": "Hindi (Devanagari)",
+    "translator": "indictrans2-1B+postedit",
     "region": "IN",
     "audience": "India and Hindi-speaking diaspora",
     "post_times_local": ["12:00", "19:00", "21:00"],

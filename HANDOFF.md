@@ -46,9 +46,19 @@ Owner's goal: a niche-agnostic system — Director (trends → ideas → scripts
   grounded Director (quote-checked ideas, critic vs passage, English-first → Hindi). Faithfulness 9/10
   vs ≤6 before. Weakest link now: Hindi translation quality. Notes: `docs/learn/PHASE2_RAG.md`.
   Rebuild index on a new PC: `python -m ai.rag.ingest --download` (`data/` is git-ignored).
+- Architecture decided: ONE automation = shared core (Director, Producer, memory, Analyst) + one agent
+  per platform (YouTube long, YouTube Shorts, Instagram incl. carousels, Facebook) with its own
+  strategy/analytics; platform agents can request stories from the Director.
 - Channels decided: `config/channels.json` — `hi_mythology` active, `en_mythology` in 1-2 months.
-- **Next:** Hindi-quality eval harness (8B vs bigger models vs IndicTrans2), then Phase 3 (trend data
-  via YouTube Data API + SEO agent).
+- **Phase 2b DONE (eval):** `ai/eval/hindi_eval.py` (chrF from scratch + code checks + side-by-side).
+  Winner: IndicTrans2-1B + qwen3:8b glossary post-edit with a code guard (chrF 54.1 vs 38.1 baseline),
+  set in `config/channels.json` → `"translator"`. Writer now retells old translations in modern English
+  with an exact word budget. Notes: `docs/learn/PHASE2B_EVAL.md`.
+- Hugging Face login done (token in `~/.cache/huggingface/token`; code sets `HF_TOKEN_PATH`).
+  Indic Parler-TTS voice works (3 test lines in `output/voice_test/`). IndicTrans2 runs AI4Bharat's
+  remote model code — reviewed + approved by owner; safetensors only.
+- Ollama models on this PC: qwen3:8b, bge-m3 (needed); qwen3:14b, gemma3:12b (eval only, can delete).
+- **Next:** Phase 3 — trend data via YouTube Data API + SEO agent; platform agents per architecture.
 - Video: Wan 2.2 5B ran in 8 GB mode but ~81 s/step (~1 h per clip) → model **deleted** 2026-11-10
   (32 GB) to clean up; re-download only on a 12 GB+ GPU or to try a Q8 GGUF build.
 - Character sheets (11 × 4, Pixar style) in `output/characters/`; Kansa good, Baby Krishna not blue,

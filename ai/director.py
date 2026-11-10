@@ -35,6 +35,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "output" / "director"
 CHARS_PER_SEC = {"hi": 13.0, "en": 15.0}   # TTS speaking speed estimate per language
 TARGET_SECONDS = (40, 60)                   # Shorts / Reels sweet spot
+EN_WORDS = (75, 105)                        # English words before translation (see check_english)
 MIN_FAITHFUL = 7
 MAX_ROUNDS = 2
 
@@ -98,6 +99,56 @@ class LocalText(BaseModel):
 
 
 # ---------- helpers ----------
+
+class Lines(BaseModel):
+    lines: list[str]
+
+
+def postedit(llm: LLM, english: list[str], hindi: list[str], system: dict) -> list[str]:
+    """'Translate, then post-edit': a fluent MT draft (IndicTrans2) is corrected by the LLM, which only
+    swaps wrong mythology terms using our glossary — it must not rewrite good grammar."""
+    g = json.loads((ROOT / "config" / "glossary_hi.json").read_text(encoding="utf-8"))
+    if not english:
+        return hindi
+    pairs = "\n".join(f"{i + 1}. EN: {e}\n   HI: {h}" for i, (e, h) in enumerate(zip(english, hindi)))
+    ask = ("Below are English lines and their Hindi machine translations. The Hindi grammar is good. "
+           "Fix ONLY wrong or English-looking words for mythology terms, using this glossary; keep every "
+           "other word exactly as it is. Return the same number of lines.\nGlossary: " +
+           "; ".join(f"{k} = {v}" for k, v in g["glossary"].items()) + f"\n\n{pairs}")
+    fixed = llm.structured([system, {"role": "user", "content": ask}], Lines, temperature=0.1).lines
+    if len(fixed) != len(hindi):
+        return hindi  # never lose lines: fall back to the MT draft
+    # Guard (plain code): accept an edited line only if every NEW word is a glossary term (or its
+    # inflection). Anything else means the LLM "improved" good grammar or broke a word → keep MT line.
+    stems = {w[:3] for v in g["glossary"].values() for w in v.split() if len(w) >= 2}
+    out = []
+    for mt_line, ed_line in zip(hindi, fixed):
+        new_words = set(ed_line.replace("।", " ").split()) - set(mt_line.replace("।", " ").split())
+        ok = all(w[:3] in stems for w in new_words)
+        out.append(ed_line if ok else mt_line)
+    return out
+
+
+def translate(llm: LLM, src: LocalText, language_name: str, system: dict, feedback: str = "",
+              glossary: bool = True) -> LocalText:
+    """The production translation step (also measured by ai/eval/hindi_eval.py).
+
+    glossary=True adds domain terms + few-shot style examples from config/glossary_hi.json
+    (prompt engineering; its effect is measured by the eval, not assumed).
+    """
+    ask = (f"Translate this video script into simple, natural spoken {language_name} that "
+           "a 10-year-old understands. Keep the meaning exactly; do not add events. Write names the way "
+           "Hindi speakers say them (राम, सीता, भगीरथ, शिव). Keep the same number of narrations. "
+           "Hashtags: mix of Hindi and English.")
+    if glossary and language_name.lower().startswith("hindi"):
+        g = json.loads((ROOT / "config" / "glossary_hi.json").read_text(encoding="utf-8"))
+        ask += ("\nUse these Hindi words for these terms:\n" +
+                "; ".join(f"{k} = {v}" for k, v in g["glossary"].items()) +
+                "\nMatch the style of these examples (storyteller voice, short sentences, '...' pauses):\n" +
+                "\n".join(f"EN: {e}\nHI: {h}" for e, h in g["examples"]))
+    ask += (f"\nAlso fix: {feedback}" if feedback else "") + f"\n\n{src.model_dump_json(indent=1)}"
+    return llm.structured([system, {"role": "user", "content": ask}], LocalText, temperature=0.3)
+
 
 def _norm(s: str) -> list[str]:
     from .rag.store import normalise
@@ -202,6 +253,25 @@ class Director:
         return sorted((s for s in scores if 0 <= s.index < len(ideas)), key=lambda s: -s.total)
 
     # --- steps 6-8: write, localise, check ---
+    ARCHAIC = re.compile(r"\b(thou|thee|thy|thine|hast|hath|didst|dost|art|wherefore|whence|ye|"
+                         r"unto|o\s+bull|faggots?)\b", re.I)
+
+    def check_english(self, en: ShortScript) -> list[str]:
+        """The translator copies style 1:1, so old-fashioned English must be fixed before translating."""
+        problems = []
+        bad = sorted({m.group(0).lower() for s in en.shots for m in self.ARCHAIC.finditer(s.narration)})
+        if bad:
+            problems.append(f"narration uses old-fashioned words {bad}; retell in plain modern English")
+        # Length is fixed HERE, in English, with an exact number: small models ignore "make it shorter".
+        # ~6.3 Hindi characters per English word → 75-105 words ≈ 40-60 s of Hindi speech incl. pauses.
+        words = sum(len(s.narration.split()) for s in en.shots) + len(en.lesson.split())
+        lo, hi = EN_WORDS
+        if not lo <= words <= hi:
+            per_shot = (lo + hi) // 2 // max(len(en.shots), 1)
+            problems.append(f"narration has {words} words in total, it MUST be {lo}-{hi}: rewrite every shot's "
+                            f"narration as ONE sentence of about {per_shot} words")
+        return problems
+
     def check(self, script: ShortScript) -> list[str]:
         problems = []
         if not 8 <= len(script.shots) <= 10:
@@ -225,9 +295,13 @@ class Director:
             "Use ONLY events from the source passage; you may simplify, never invent.\n"
             f"Title: {idea.title}\nHook: {idea.hook}\nStory: {idea.story}\nSource: {idea.cite}\n"
             f"SOURCE PASSAGE:\n{context}\n\n"
-            "Rules: shot 1 narration starts with the hook; 8-10 shots; each narration 1-2 short, simple "
-            "sentences (about 110-140 words in total); visual prompts describe one clear scene each; "
-            "end with a one-line lesson.")}]
+            "Rules: shot 1 narration starts with the hook; 8-10 shots; each narration ONE short, simple "
+            f"sentence ({EN_WORDS[0]}-{EN_WORDS[1]} words in total for all narrations + lesson); visual prompts describe one clear scene each; "
+            "end with a one-line lesson.\n"
+            "LANGUAGE: the source is an old 19th-century translation. RETELL it in plain modern English a "
+            "child understands — never copy its old wording (no thee/thou/hast/art/didst/wherefore, no "
+            "odd epithets like 'bull among men'). Use characters' names often so their gender is clear. "
+            "The hook must be a simple question about the story.")}]
         return self.llm.structured(msgs, ShortScript, temperature=0.5)
 
     def store_chunk(self, chunk_id: str) -> dict:
@@ -236,15 +310,24 @@ class Director:
     def localise(self, en: ShortScript, feedback: str = "") -> ShortScript:
         if self.lang == "en":
             return en
+        engine = self.channel.get("translator", "llm")
+        if engine.startswith("indictrans2"):  # winner of ai/eval/hindi_eval.py
+            from .mt import IndicTrans2
+            texts = [en.title, en.hook, *[s.narration for s in en.shots], en.lesson]
+            self.llm.unload()  # 8 GB GPU: free the LLM before loading the translator
+            mt = IndicTrans2(engine.split("+")[0])
+            hi = mt.translate(texts, self.lang)
+            mt.unload()
+            if engine.endswith("+postedit"):
+                hi = postedit(self.llm, texts, hi, self.system("translation editor", self.channel["language_name"]))
+            title, hook, *narr, lesson = hi
+            shots = [Shot(visual=s.visual, narration=narr[i]) for i, s in enumerate(en.shots)]
+            return ShortScript(title=title, hook=hook, shots=shots, lesson=lesson,
+                               hashtags=en.hashtags, source=en.source)  # Hindi hashtags: SEO agent (Phase 3)
         src = LocalText(title=en.title, hook=en.hook, narrations=[s.narration for s in en.shots],
                         lesson=en.lesson, hashtags=en.hashtags)
-        ask = (f"Translate this video script into simple, natural spoken {self.channel['language_name']} that "
-               "a 10-year-old understands. Keep the meaning exactly; do not add events. Write names the way "
-               "Hindi speakers say them (राम, सीता, भगीरथ, शिव). Keep the same number of narrations. "
-               "Hashtags: mix of Hindi and English." + (f"\nAlso fix: {feedback}" if feedback else "") +
-               f"\n\n{src.model_dump_json(indent=1)}")
-        loc = self.llm.structured([self.system("translator", self.channel["language_name"]),
-                                   {"role": "user", "content": ask}], LocalText, temperature=0.3)
+        loc = translate(self.llm, src, self.channel["language_name"],
+                        self.system("translator", self.channel["language_name"]), feedback)
         shots = [Shot(visual=s.visual, narration=loc.narrations[i] if i < len(loc.narrations) else s.narration)
                  for i, s in enumerate(en.shots)]
         return ShortScript(title=loc.title, hook=loc.hook, shots=shots, lesson=loc.lesson,
@@ -284,7 +367,18 @@ class Director:
         print(f"[director] writing (English first): {best.title}\n           source: {best.cite}", flush=True)
         en = self.write_english(best)
         en.source = best.cite
-        script, revisions = self.localise(en), []
+        revisions = []
+        for _ in range(3):  # fix the English before translating — cheaper than fixing the Hindi
+            problems = self.check_english(en)
+            if not problems:
+                break
+            revisions.append("; ".join(problems))
+            print(f"[director] revising English: {revisions[-1]}", flush=True)
+            en = self.llm.structured([self.system("script writer"), {"role": "user", "content":
+                                      "Revise this script to fix: " + "; ".join(problems) +
+                                      "\n" + en.model_dump_json()}], ShortScript, temperature=0.4)
+            en.source = best.cite
+        script = self.localise(en)
         for _ in range(2):
             problems = self.check(script)
             if not problems:

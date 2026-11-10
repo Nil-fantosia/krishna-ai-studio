@@ -1,0 +1,40 @@
+{
+  "_note": "English narration → reference Hindi (written by Claude in the channel's narrator style; owner may correct). 5 scripts × 5 lines, translated one script at a time like in production.",
+  "scripts": [
+    {"id": "ganga", "lines": [
+      ["Did you know that the Ganga once fell from the sky?", "क्या आप जानते हैं कि गंगा कभी आकाश से गिरी थीं?"],
+      ["King Bhagiratha prayed for a thousand years to bring her down to earth.", "राजा भगीरथ ने उन्हें धरती पर लाने के लिए हज़ार वर्षों तक तपस्या की।"],
+      ["But her force was so great that the earth could not bear it.", "पर उनका वेग इतना प्रचंड था कि धरती उसे सह नहीं सकती थी।"],
+      ["So Lord Shiva caught the mighty river in his matted hair.", "तब भगवान शिव ने उस विशाल नदी को अपनी जटाओं में थाम लिया।"],
+      ["Bhagiratha led her to the sea, and his ancestors finally found peace.", "भगीरथ उन्हें समुद्र तक ले गए, और आखिरकार उनके पूर्वजों को शांति मिली।"]
+    ]},
+    {"id": "akashvani", "lines": [
+      ["Kansa himself took the reins of the chariot to please his sister.", "बहन को खुश करने के लिए कंस ने खुद रथ की लगाम संभाली।"],
+      ["Suddenly the sky turned dark and a voice thundered from above.", "अचानक आसमान काला पड़ गया और ऊपर से एक आवाज़ गरजी।"],
+      ["Foolish Kansa! The eighth child of this very sister will be your death!", "मूर्ख कंस! इसी बहन की आठवीं संतान तेरी मृत्यु का कारण बनेगी!"],
+      ["In one moment, his love turned into fear and anger.", "एक ही पल में उसका प्रेम डर और क्रोध में बदल गया।"],
+      ["Vasudeva calmly promised to hand over every child to Kansa.", "वसुदेव ने शांति से वचन दिया कि वे हर संतान कंस को सौंप देंगे।"]
+    ]},
+    {"id": "prahlad", "lines": [
+      ["Little Prahlad never stopped chanting the name of Lord Vishnu.", "नन्हे प्रह्लाद ने भगवान विष्णु का नाम जपना कभी नहीं छोड़ा।"],
+      ["His father, the demon king Hiranyakashipu, was furious.", "उनके पिता, असुरराज हिरण्यकशिपु, क्रोध से भर उठे।"],
+      ["He tried everything to stop him, but Prahlad's faith never broke.", "उसने उन्हें रोकने की हर कोशिश की, पर प्रह्लाद की आस्था कभी नहीं टूटी।"],
+      ["Where is your Vishnu? Is he in this pillar too?", "कहाँ है तेरा विष्णु? क्या वह इस खंभे में भी है?"],
+      ["The pillar burst open, and Lord Narasimha appeared with a mighty roar.", "खंभा फट गया, और भयंकर गर्जना के साथ भगवान नरसिंह प्रकट हुए।"]
+    ]},
+    {"id": "savitri", "lines": [
+      ["Savitri followed Yama, the god of death, without fear.", "सावित्री निडर होकर मृत्यु के देवता यमराज के पीछे-पीछे चलती रहीं।"],
+      ["Yama was pleased with her wisdom and offered her a boon.", "यमराज उनकी बुद्धिमानी से प्रसन्न हुए और उन्हें एक वरदान दिया।"],
+      ["She cleverly asked for a hundred sons for herself and Satyavan.", "उन्होंने चतुराई से अपने और सत्यवान के लिए सौ पुत्र माँग लिए।"],
+      ["Yama smiled, for he understood he had to give back Satyavan's life.", "यमराज मुस्कुराए, क्योंकि वे समझ गए कि अब उन्हें सत्यवान के प्राण लौटाने ही होंगे।"],
+      ["Love and wisdom can win even against death.", "प्रेम और बुद्धि मृत्यु पर भी विजय पा सकते हैं।"]
+    ]},
+    {"id": "janm", "lines": [
+      ["At midnight, a divine light filled the dark prison.", "आधी रात को अंधेरा कारागार दिव्य प्रकाश से भर गया।"],
+      ["The chains fell open and the iron doors opened by themselves.", "बेड़ियाँ खुल गईं और लोहे के दरवाज़े अपने आप खुल गए।"],
+      ["Vasudeva carried the baby across the flooded Yamuna in a basket.", "वसुदेव शिशु को टोकरी में रखकर उफनती यमुना के पार ले गए।"],
+      ["Sheshnag spread his hoods like an umbrella over the little one.", "शेषनाग ने नन्हे शिशु के ऊपर अपने फन छतरी की तरह फैला दिए।"],
+      ["Whoever trusts God is always protected by Him.", "जो भगवान पर भरोसा रखता है, भगवान सदा उसकी रक्षा करते हैं।"]
+    ]}
+  ]
+}

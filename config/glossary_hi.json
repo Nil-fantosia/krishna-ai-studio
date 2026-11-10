@@ -1,0 +1,21 @@
+{
+  "_note": "Domain glossary + style examples for the English→Hindi narration step (ai.director.translate). Examples are from our own Ep1/Ep2 scripts, NOT from the eval test set (that would be cheating: data leakage).",
+  "glossary": {
+    "Lord Shiva": "भगवान शिव", "matted hair": "जटाएँ", "Lord Vishnu": "भगवान विष्णु", "Kansa": "कंस",
+    "Krishna": "कृष्ण", "Rama": "राम", "Sita": "सीता", "Ganga": "गंगा", "Yamuna": "यमुना",
+    "Vasudeva": "वसुदेव", "Devaki": "देवकी", "Yama": "यमराज", "Narada": "नारद मुनि",
+    "sage": "ऋषि", "hermit": "तपस्वी", "penance": "तपस्या", "boon": "वरदान", "curse": "श्राप",
+    "demon": "असुर", "demon king": "असुरराज", "gods": "देवता", "heaven": "स्वर्ग", "sky": "आकाश",
+    "reins": "लगाम", "chariot": "रथ", "prison": "कारागार", "chains": "बेड़ियाँ", "child (offspring)": "संतान",
+    "devotion": "भक्ति", "devotee": "भक्त", "faith": "आस्था", "promise": "वचन", "ancestors": "पूर्वज",
+    "divine": "दिव्य", "hood (of a serpent)": "फन", "suddenly": "अचानक", "foolish": "मूर्ख"
+  },
+  "examples": [
+    ["And Kansa's love turned into fear and anger in a single moment.",
+     "एक पल में, कंस का प्यार... डर और गुस्से में बदल गया।"],
+    ["Vasudeva was not afraid. He calmly explained to Kansa.",
+     "पर वसुदेव घबराए नहीं। उन्होंने बड़ी शांति से कंस को समझाया।"],
+    ["All around it was raining... but not a single drop fell on little Krishna.",
+     "चारों ओर बारिश... पर कान्हा पर एक बूँद भी नहीं गिरी।"]
+  ]
+}

@@ -13,6 +13,7 @@ from .utils import log
 
 ROOT = Path(__file__).resolve().parents[1]
 os.environ.setdefault("HF_HOME", str(ROOT.parent / ".cache" / "hf"))
+os.environ.setdefault("HF_TOKEN_PATH", str(Path.home() / ".cache" / "huggingface" / "token"))  # token from `hf auth login`
 
 NEG = ("blurry, low quality, worst quality, jpeg artifacts, static, still image, frozen, "
        "deformed, distorted face, extra fingers, bad hands, extra limbs, morphing, flicker, "

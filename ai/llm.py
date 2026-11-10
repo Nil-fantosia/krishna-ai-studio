@@ -36,8 +36,10 @@ class LLM:
 
     def chat(self, messages: list[dict], temperature: float = 0.7, schema: dict | None = None,
              think: bool = False) -> str:
-        body = {"model": self.model, "messages": messages, "stream": False, "think": think,
+        body = {"model": self.model, "messages": messages, "stream": False,
                 "keep_alive": self.keep_alive, "options": {"temperature": temperature, "num_ctx": 8192}}
+        if "qwen3" in self.model:  # only "thinking" models accept this switch
+            body["think"] = think
         if schema:
             body["format"] = schema
         t = time.time()
@@ -68,6 +70,10 @@ class LLM:
                 msgs += [{"role": "assistant", "content": raw},
                          {"role": "user", "content": f"That JSON was invalid: {e}. Return corrected JSON only."}]
         raise RuntimeError("unreachable")
+
+    def unload(self):
+        """Free the GPU now (the image/video models need the same 8 GB)."""
+        requests.post(f"{OLLAMA_URL}/api/generate", json={"model": self.model, "keep_alive": 0}, timeout=60)
 
     def stats(self) -> str:
         s = sum(c["seconds"] for c in self.calls)

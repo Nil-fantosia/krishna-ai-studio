@@ -9,6 +9,7 @@ from .utils import log, run_ffmpeg
 
 ROOT = Path(__file__).resolve().parents[1]
 os.environ.setdefault("HF_HOME", str(ROOT.parent / ".cache" / "hf"))
+os.environ.setdefault("HF_TOKEN_PATH", str(Path.home() / ".cache" / "huggingface" / "token"))  # token from `hf auth login`
 MODEL = "ai4bharat/indic-parler-tts"
 
 

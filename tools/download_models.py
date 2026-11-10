@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 os.environ.setdefault("HF_HOME", str(ROOT.parent / ".cache" / "hf"))
+os.environ.setdefault("HF_TOKEN_PATH", str(Path.home() / ".cache" / "huggingface" / "token"))  # token from `hf auth login`
 
 from huggingface_hub import constants, file_download, snapshot_download  # noqa: E402
 
@@ -44,6 +45,8 @@ def main():
                            "sdxl_models/ip-adapter-plus-face_sdxl_vit-h.safetensors"])
     get(prof["voice_model"])
     get("google/flan-t5-large", ["*.json", "*.model", "*.safetensors"])  # Parler description encoder
+    # Hindi translation engine (ai/mt.py). Gated: needs `hf auth login`. Safetensors only, never the .bin.
+    get("ai4bharat/indictrans2-en-indic-1B", ["*.json", "*.py", "*.safetensors", "model.SRC", "model.TGT", "LICENSE"])
     if prof.get("video_model") and not args.skip_video:
         get(prof["video_model"])
     print("All models ready.")
