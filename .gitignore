@@ -14,3 +14,6 @@ __pycache__/
 venv/
 .venv/
 .env
+
+# RAG data (downloaded texts + built index; rebuild with python -m ai.rag.ingest)
+data/

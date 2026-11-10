@@ -1,25 +1,60 @@
 {
-  "style": "stylized 3D animated feature film character render, soft subsurface skin, expressive big eyes, cinematic rim lighting, highly detailed costume, plain soft warm gradient background",
+  "style": "Pixar style 3D character render, big expressive eyes, soft rim lighting, plain warm gradient background",
   "negative": "text, watermark, logo, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, cropped head, photo, realistic, ugly, scary, multiple people",
   "characters": {
     "BABY_KRISHNA": {
       "name": "बाल कृष्ण",
-      "design": "adorable chubby divine infant boy, soft sky-blue skin, big shining dark eyes, gentle smile, curly black hair with a small peacock feather, tiny golden crown, golden necklace and bangles, yellow silk cloth, soft glowing aura",
+      "design": "adorable chubby divine baby boy, sky-blue skin, big shining eyes, gentle smile, curly black hair with a peacock feather, tiny golden crown, yellow silk cloth, soft glow",
       "framing": "full body, sitting, front view"
     },
     "KANSA": {
       "name": "कंस",
-      "design": "muscular fearsome Indian tyrant king, thick curled black moustache, short black beard, fierce dark eyes, tall golden crown with red rubies, dark purple and black royal robes, golden shoulder armour, heavy gold jewellery",
+      "design": "muscular fearsome Indian tyrant king, thick curled black moustache, fierce eyes, tall golden crown with rubies, dark purple royal robes, golden shoulder armour",
       "framing": "half body portrait, front view"
     },
     "VASUDEVA": {
       "name": "वसुदेव",
-      "design": "kind noble Indian man around 35, short neat black beard, long wavy black hair, warm gentle eyes, white dhoti and cream shawl over one shoulder, simple rudraksha necklace, small gold earrings",
+      "design": "kind noble Indian man around 35, short neat black beard, long wavy black hair, warm gentle eyes, white dhoti and cream shawl, rudraksha necklace",
       "framing": "half body portrait, front view"
     },
     "DEVAKI": {
       "name": "देवकी",
       "design": "graceful beautiful young Indian princess around 25, long black braided hair with flowers, big kind eyes, deep red saree with gold border, elegant gold jewellery, small red bindi, gentle expression",
+      "framing": "half body portrait, front view"
+    },
+    "VISHNU": {
+      "name": "भगवान विष्णु",
+      "design": "serene Lord Vishnu with four arms holding conch, discus, mace and lotus, glowing blue skin, jewelled golden crown, yellow silk, gentle smile, golden halo",
+      "framing": "half body portrait, front view"
+    },
+    "YASHODA": {
+      "name": "यशोदा",
+      "design": "warm loving Indian village mother around 30, round kind face, big joyful eyes, black hair in a bun with flowers, yellow and orange cotton saree, silver anklets and simple gold nose ring",
+      "framing": "half body portrait, front view"
+    },
+    "NANDA": {
+      "name": "नंद बाबा",
+      "design": "cheerful chubby elderly Indian cowherd chief, white beard and moustache, big smile, orange turban, orange shawl over white kurta, wooden staff, kind twinkling eyes",
+      "framing": "half body portrait, front view"
+    },
+    "BHUMI": {
+      "name": "धरती माता (गाय)",
+      "design": "gentle beautiful white divine cow, big kind tearful eyes with long lashes, golden ornaments on horns and forehead, flower garland, soft green glow",
+      "framing": "full body, standing, three-quarter view"
+    },
+    "BRAHMA": {
+      "name": "ब्रह्मा जी",
+      "design": "wise elderly Lord Brahma with four bearded faces, long white beard, golden crowns, red and gold robes, holding palm-leaf Vedas and a water pot, calm kind eyes",
+      "framing": "half body portrait, front view"
+    },
+    "YOGMAYA": {
+      "name": "योगमाया",
+      "design": "powerful radiant goddess with eight arms holding a trident, sword, discus and bow, red silk saree, golden crown, fierce yet kind eyes, glowing golden aura",
+      "framing": "half body portrait, front view"
+    },
+    "NARADA": {
+      "name": "नारद मुनि",
+      "design": "cheerful sage Narada with white beard and topknot, saffron robes, holding a veena, rudraksha beads, playful smile, floating on a small cloud",
       "framing": "half body portrait, front view"
     }
   }

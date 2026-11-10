@@ -1,0 +1,48 @@
+{
+  "_note": "Niches the Director agent can work in. Add a new block to try a new niche — no code changes.",
+  "hindu_mythology": {
+    "name": "Hindu mythology stories (Hindi)",
+    "language": "Hindi (Devanagari) for everything spoken or shown; visual prompts in English",
+    "audience": "Indian families, devotees, kids and young adults on YouTube Shorts, Instagram Reels and Facebook",
+    "style": "Pixar-like 3D animation, warm colours, narrator-led storytelling with a few character lines",
+    "sources": ["Bhagavata Purana", "Valmiki Ramayana", "Mahabharata", "Shiva Purana", "Devi Bhagavata", "Vishnu Purana"],
+    "rules": [
+      "Stay faithful to the named scripture; never invent events about deities. If a detail is folk tradition, say 'कहा जाता है'.",
+      "Respectful depiction of all deities; no mockery, no graphic violence, harm to children never shown.",
+      "Every idea must name its source (text + book/chapter if known)."
+    ],
+    "corpus": ["ramayana", "mahabharata", "vishnu_purana"],
+    "seed_queries": [
+      "a devotee tested by God", "a powerful curse and how it was broken", "a boon that backfired",
+      "a demon defeated by a clever trick", "the childhood of Krishna in Gokula", "an angry sage",
+      "a promise kept at great cost", "a proud king humbled", "animals and birds who helped the gods",
+      "a mother's love and sacrifice", "the origin of a holy river", "a battle between gods and demons",
+      "a brave warrior's last stand", "a woman's courage and wisdom", "a divine weapon is revealed",
+      "a hermit's hospitality to a god in disguise"
+    ],
+    "viral_patterns": [
+      "A question hook in the first 2 seconds ('क्या आप जानते हैं...?', 'क्यों...?')",
+      "Lesser-known story or surprising fact about a famous character",
+      "Strong emotion: devotion, injustice, sacrifice, divine power reveal",
+      "Ends with a one-line lesson or a twist"
+    ]
+  },
+  "indian_history_mysteries": {
+    "name": "Indian history and mysteries (Hindi)",
+    "language": "Hindi (Devanagari) for everything spoken or shown; visual prompts in English",
+    "audience": "Indian youth (16-35) interested in history, forts, kings, unsolved mysteries",
+    "style": "cinematic 3D animation, dramatic lighting, narrator-led documentary storytelling",
+    "sources": ["well-documented historical records", "ASI publications", "standard history textbooks"],
+    "rules": [
+      "Only well-documented facts; clearly mark legends as legends.",
+      "No communal or political bias; no hate toward any community.",
+      "Every idea must name its source."
+    ],
+    "viral_patterns": [
+      "Mystery hook ('इस किले में रात को कोई क्यों नहीं रुकता?')",
+      "Unbelievable but true fact",
+      "Hero's sacrifice or clever strategy",
+      "Ends with a question to drive comments"
+    ]
+  }
+}

@@ -3,7 +3,7 @@
 Run this first on any new machine to see quality + speed before rendering a whole episode.
 
 Usage:
-    python tools/test_shots.py                      # default hero shots 21 57 68, auto profile
+    python tools/test_shots.py                      # default hero shots 11 40 72 of Ep1, auto profile
     python tools/test_shots.py --shots 9 51 86 --profile gpu_24gb
     python tools/test_shots.py --skip-video         # stills + voices only
 """
@@ -23,7 +23,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--screenplay", type=Path, default=ROOT / "episodes" / "ep01_screenplay.json")
-    ap.add_argument("--shots", type=int, nargs="+", default=[21, 57, 68])
+    ap.add_argument("--shots", type=int, nargs="+", default=[11, 40, 72])
     ap.add_argument("--profile", default=None)
     ap.add_argument("--skip-video", action="store_true")
     ap.add_argument("--skip-voice", action="store_true")

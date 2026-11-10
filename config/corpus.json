@@ -1,0 +1,37 @@
+{
+  "_note": "Public-domain scripture translations used for RAG. Downloaded from Project Gutenberg by python -m ai.rag.ingest --download. 'book_from' = how the book/part number is found: 'heading' (a BOOK N line) or 'reset' (chapter numbering restarts at I).",
+  "sources": [
+    {
+      "id": "ramayana",
+      "title": "Valmiki Ramayana (tr. Ralph T. H. Griffith, 1870-74)",
+      "files": [{"gutenberg": 24869}],
+      "book_from": "reset",
+      "chapter_re": "^Canto ([IVXLC]+)\\.\\s*(.*)$",
+      "chapter_word": "Canto",
+      "books": ["Bala Kanda", "Ayodhya Kanda", "Aranya Kanda", "Kishkindha Kanda", "Sundara Kanda", "Yuddha Kanda"]
+    },
+    {
+      "id": "mahabharata",
+      "title": "Mahabharata (tr. Kisari Mohan Ganguli, 1883-96)",
+      "files": [{"gutenberg": 15474}, {"gutenberg": 15475}, {"gutenberg": 15476}, {"gutenberg": 15477}],
+      "book_from": "heading",
+      "book_re": "^BOOK (\\d+)$",
+      "chapter_re": "^SECTION ([IVXLC]+)$",
+      "chapter_word": "Section",
+      "books": ["Adi Parva", "Sabha Parva", "Vana Parva", "Virata Parva", "Udyoga Parva", "Bhishma Parva",
+                "Drona Parva", "Karna Parva", "Shalya Parva", "Sauptika Parva", "Stri Parva", "Shanti Parva",
+                "Anushasana Parva", "Ashvamedhika Parva", "Ashramavasika Parva", "Mausala Parva",
+                "Mahaprasthanika Parva", "Svargarohana Parva"]
+    },
+    {
+      "id": "vishnu_purana",
+      "title": "Vishnu Purana (tr. Manmatha Nath Dutt, 1896)",
+      "files": [{"gutenberg": 66208}],
+      "book_from": "reset",
+      "chapter_re": "^SECTION ([IVXLC]+)\\.$",
+      "chapter_word": "Section",
+      "books": ["Part I (creation)", "Part II (the world)", "Part III (Manus, Vedas)", "Part IV (royal dynasties)",
+                "Part V (life of Krishna)", "Part VI (dissolution)"]
+    }
+  ]
+}

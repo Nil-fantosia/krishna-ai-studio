@@ -2,6 +2,7 @@
 
 Turns a shot still into a 3-5 s moving clip: characters move, cloth and hair sway,
 water flows, camera moves. Model size is picked by hardware profile:
+  gpu_8gb      → Wan2.2-TI2V-5B   (offload="group": weights stream from RAM block by block)
   gpu_12_16gb  → Wan2.2-TI2V-5B   (720p, 24 fps)
   gpu_24gb+    → Wan2.2-I2V-A14B  (480p on 24 GB, 720p on 48 GB+)
 """
@@ -46,8 +47,21 @@ class Animator:
         log(f"loading {model_id} (first run downloads the model)…")
         vae = AutoencoderKLWan.from_pretrained(model_id, subfolder="vae", torch_dtype=torch.float32)
         pipe = WanImageToVideoPipeline.from_pretrained(model_id, vae=vae, torch_dtype=torch.bfloat16)
+        if torch.cuda.get_device_capability()[0] < 8:
+            # Turing (RTX 20xx, T4) has no fast bf16. The UMT5 text encoder overflows in fp16,
+            # so only the transformer switches; the pipeline casts embeddings to its dtype.
+            pipe.transformer.to(torch.float16)
         if offload == "none":
             pipe.to("cuda")
+        elif offload == "group":
+            # 8 GB cards: the 5B transformer (~10 GB) can't fit, so stream it block by block
+            from diffusers.hooks import apply_group_offloading
+            cuda = torch.device("cuda")
+            # low_cpu_mem_usage: pin each block on the fly — pinning all ~10 GB up front fails on Windows
+            pipe.transformer.enable_group_offload(cuda, offload_type="block_level", num_blocks_per_group=1,
+                                                  use_stream=True, low_cpu_mem_usage=True)
+            apply_group_offloading(pipe.text_encoder, cuda, offload_type="leaf_level")
+            pipe.vae.to(cuda)  # no enable_tiling(): broken for the Wan 2.2 VAE (patchified input) in diffusers 0.35
         else:
             pipe.enable_model_cpu_offload()
         self.pipe = pipe

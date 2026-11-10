@@ -1,505 +1,440 @@
-# श्री कृष्ण जन्म | कारागार में प्रकट हुए भगवान | Krishna Leela Ep 1
+# भगवान क्यों आए? | कृष्ण अवतार का रहस्य | Krishna Leela Ep 1
 
-**आधार:** श्रीमद्भागवत पुराण, दशम स्कंध, अध्याय 1-5
+**आधार:** श्रीमद्भागवत पुराण, दशम स्कंध, अध्याय 1-2
 
-**102 shots · 75 dialogue lines · ~8.1 min**  
-Voices: सूत्रधार (32), कंस (13), देवकी (8), वसुदेव (6), आकाशवाणी (3), भगवान विष्णु (3), नारद मुनि (2), योगमाया (2), उग्रसेन (1), पहरेदार (1), यशोदा (1), नंद बाबा (1), गोकुलवासी (1), पूतना (1)
+**82 shots · 90 dialogue lines · ~8.5 min**  
+Voices: सूत्रधार (62), कंस (8), वसुदेव (5), भगवान विष्णु (4), ब्रह्मा जी (3), देवकी (2), नारद मुनि (2), धरती माता (1), आकाशवाणी (1), उग्रसेन (1), पहरेदार (1)
 
-## अंक 1: ठंडी शुरुआत — यमुना की वह रात
+## अंक 1: ठंडी शुरुआत — कारागार की रात
 
-**SHOT 1** — WIDE · push_in · ~5s  
-*raging flooded river at midnight, violent lightning storm, a lone man waist-deep carrying a woven basket on his head*  
-> **सूत्रधार** *(गंभीर, धीमा)*: आधी रात... उफनती यमुना... और एक पिता के सिर पर एक टोकरी।  
-🔊 thunder, heavy rain, roaring river · 🎵 low choir drone
+**SHOT 1** — WIDE · push_in · ~6s  
+*dark stone prison cell at night lit by a single oil lamp, iron chains on the wall*  
+> **सूत्रधार** *(रहस्यमय, धीमा)*: मथुरा का एक अंधेरा कारागार... जहाँ बस एक छोटा-सा दीपक जल रहा है।  
+🔊 dripping water, chains clink · 🎵 low drone
 
-**SHOT 2** — CLOSE · slow_zoom · ~6s  
-*inside a woven basket {BABY_KRISHNA} sleeping peacefully, rain falling all around but not touching him, giant cobra hoods above*  
-> **सूत्रधार** *(रहस्यमय)*: उस टोकरी में सो रहा था... वह, जिसके हाथों में सारे जगत की डोर है।  
-🔊 rain muffled · 🎵 choir swell
+**SHOT 2** — CLOSE · slow_zoom · ~7s  
+*{DEVAKI} in chains sitting on a stone floor, tears on her cheeks, warm lamp light on her face*  
+> **सूत्रधार** *(कोमल)*: यहाँ बंदी है एक माँ... देवकी। उसकी आँखों में आँसू हैं, पर दिल में एक आस भी।  
+🔊 soft sobbing · 🎵 sad flute
 
-**SHOT 3** — ECU · static · ~3s  
-*extreme close-up of {VASUDEVA} face drenched in rain, determined eyes, lightning reflected*  
-🔊 thunder crack · 🎵 hit
+**SHOT 3** — MEDIUM · static · ~5s  
+*{VASUDEVA} in chains beside his wife, holding her hand and comforting her in a dark prison*  
+> **वसुदेव** *(धीमा, सांत्वना देते हुए)*: धैर्य रखो देवकी... भगवान हमें कभी नहीं भूलेंगे।  
+🔊 chains clink · 🎵 sad flute
 
-**SHOT 4** — LOW · tilt_up · ~4s  
-*{SHESHNAG} rising over the river with hoods spread wide against a lightning-filled sky*  
-> **सूत्रधार** *(गंभीर)*: पर यह कथा यहाँ से शुरू नहीं होती...  
-🔊 deep serpent hiss, thunder · 🎵 choir peak then silence
+**SHOT 4** — LOW · tilt_up · ~5s  
+*{KANSA} standing at an iron prison gate, angry glowing eyes, burning torches behind him*  
+> **सूत्रधार** *(गंभीर)*: और बाहर पहरा दे रहा है... उसका अपना भाई, कंस।  
+🔊 thunder rumble · 🎵 dark drums
 
-**SHOT 5** — TITLE · slow_zoom · ~5s  
-*swirling golden clouds with a single glowing peacock feather floating in the centre, divine light*  
-> **सूत्रधार** *(भव्य)*: श्री कृष्ण लीला... एपिसोड एक... श्री कृष्ण जन्म।  
-🔊 whoosh, conch · 🎵 flute main theme
+**SHOT 5** — WIDE · crane_up · ~9s  
+*golden divine light breaking through dark storm clouds over an ancient Indian city*  
+> **सूत्रधार** *(भव्य)*: जब धरती पर अधर्म हद से बढ़ जाता है... तब स्वयं भगवान को आना पड़ता है। पर क्यों? आइए, शुरू से जानते हैं।  
+🔊 wind, choir breath · 🎵 choir swell
 
-## अंक 2: मथुरा और कंस
+**SHOT 6** — TITLE · slow_zoom · ~5s  
+*swirling golden clouds with a single glowing peacock feather in the centre, divine light*  
+> **सूत्रधार** *(भव्य)*: श्री कृष्ण लीला... एपिसोड एक... भगवान क्यों आए?  
+🔊 conch, whoosh · 🎵 flute main theme
 
-**SHOT 6** — AERIAL · drone_forward · ~6s  
-*ancient city of Mathura at sunset beside the Yamuna river, grand palaces, temples, smoke from homes*  
-> **सूत्रधार** *(कथावाचक)*: द्वापर युग। यमुना के तट पर बसी, यादवों की गौरवशाली नगरी... मथुरा।  
-🔊 birds, distant temple bells · 🎵 royal tense drums
+## अंक 2: धरती की पुकार
 
-**SHOT 7** — MEDIUM · pan_right · ~4s  
-*armoured soldiers pushing frightened villagers in an ancient Indian market, a merchant dropping clay pots*  
-> **सूत्रधार** *(गंभीर)*: पर इस नगरी पर एक काली छाया थी... युवराज कंस।  
-🔊 pots breaking, shouting · 🎵 tense
+**SHOT 7** — AERIAL · drone_forward · ~6s  
+*ancient India seen from the sky, rivers, forests and kingdoms, soft morning sun*  
+> **सूत्रधार** *(कथावाचक)*: बहुत समय पहले, द्वापर युग में... भारतवर्ष पर अनेक राजा राज करते थे।  
+🔊 wind, birds · 🎵 gentle theme
 
-**SHOT 8** — LOW · tracking · ~4s  
-*{KANSA} walking down grand palace steps, cape flowing, soldiers bowing on both sides*  
-> **सूत्रधार** *(गंभीर)*: बलशाली... अहंकारी... और असुरों का मित्र।  
-🔊 heavy footsteps, armour · 🎵 villain theme
+**SHOT 8** — WIDE · pan_right · ~7s  
+*huge dark armies marching with banners and war elephants, dust clouds, stormy sky*  
+> **सूत्रधार** *(गंभीर)*: पर उनमें से कई राजा असल में असुर थे। उनकी विशाल सेनाएँ अहंकार से भरी थीं।  
+🔊 marching drums, elephants · 🎵 tense drums
 
-**SHOT 9** — CLOSE · push_in · ~5s  
-*close-up of {KANSA} smirking arrogantly, torchlight on his face*  
-> **कंस** *(घमंड से)*: मथुरा में सिर्फ़ एक ही आवाज़ गूँजेगी... कंस की!  
-🎵 villain theme
+**SHOT 9** — MEDIUM · handheld · ~5s  
+*frightened villagers and sages running from burning fields, smoke in the sky*  
+> **सूत्रधार** *(गंभीर)*: वे गाँव जलाते, ऋषियों को सताते... और निर्दोषों को डराते।  
+🔊 fire crackle, distant shouts · 🎵 tense drums
 
-**SHOT 10** — MEDIUM · static · ~6s  
-*{KANSA} expression softening as {DEVAKI} in bridal jewellery walks toward him in a palace courtyard full of flowers*  
-> **सूत्रधार** *(कोमल)*: पर इस कठोर हृदय में एक कोमल कोना भी था... उसकी छोटी बहन, देवकी।  
-🔊 anklets, birds · 🎵 warm strings
+**SHOT 10** — WIDE · static · ~5s  
+*cracked dry earth with wilted trees under a heavy grey sky*  
+> **सूत्रधार** *(दुखी)*: इतने पाप का बोझ... धरती माता से अब सहा नहीं गया।  
+🔊 earth rumble · 🎵 sad strings
 
-**SHOT 11** — TWO-SHOT · slow_zoom · ~8s  
-*{DEVAKI} bending to touch the feet of {KANSA}, he places his hand on her head lovingly*  
-> **कंस** *(स्नेह से)*: मेरी प्यारी बहन! आज तेरे विवाह का दिन है। जो चाहिए, माँग ले!  
-> **देवकी** *(मुस्कुराकर)*: बस आपका आशीर्वाद, भैया।  
-🎵 warm strings
+**SHOT 11** — CLOSE · push_in · ~6s  
+*{BHUMI} standing alone on cracked earth, big tears falling from her eyes*  
+> **सूत्रधार** *(कोमल)*: तब धरती माता ने एक गाय का रूप लिया... और रोती हुई चल पड़ीं।  
+🔊 soft cow moo · 🎵 sad flute
 
-## अंक 3: विवाह और आकाशवाणी
+**SHOT 12** — TRACKING · tracking · ~6s  
+*{BHUMI} walking up glowing cloud steps toward the heavens, golden light above*  
+> **सूत्रधार** *(कथावाचक)*: वह पहुँचीं ब्रह्मलोक... सृष्टि के रचयिता, ब्रह्मा जी के पास।  
+🔊 wind chimes · 🎵 rising strings
 
-**SHOT 12** — WIDE · crane_down · ~6s  
-*grand royal Vedic wedding mandap with sacred fire, marigold flowers, {VASUDEVA} and {DEVAKI} seated, many guests*  
-> **सूत्रधार** *(उल्लास से)*: देवकी का विवाह हुआ यदुवंशी वसुदेव जी से। पूरी मथुरा उत्सव में डूब गई।  
-🔊 conch, bells, chanting · 🎵 shehnai festive
+**SHOT 13** — WIDE · crane_down · ~5s  
+*{BRAHMA} seated on a giant glowing pink lotus in a heavenly palace of clouds*  
+> **सूत्रधार** *(भव्य)*: ब्रह्मा जी ने धरती माता के आँसू देखे... और सब समझ गए।  
+🔊 divine chime · 🎵 divine choir
 
-**SHOT 13** — CLOSE · static · ~3s  
-*{VASUDEVA} and {DEVAKI} exchanging flower garlands, smiling shyly, petals falling*  
-🔊 cheering · 🎵 shehnai
-
-**SHOT 14** — WIDE · pan_left · ~6s  
-*royal wedding procession leaving the palace with decorated elephants, horses, many chariots, flower petals in the air*  
-> **सूत्रधार** *(कथावाचक)*: राजा देवक ने बेटी को सैकड़ों हाथी, हज़ारों घोड़े और रथ उपहार में दिए।  
-🔊 elephant trumpet, hooves · 🎵 festive
-
-**SHOT 15** — MEDIUM · static · ~6s  
-*{KANSA} laughing as he takes the reins on the driver's seat of a decorated wedding chariot, {DEVAKI} and {VASUDEVA} behind him*  
-> **देवकी** *(चकित होकर)*: भैया! आप स्वयं रथ हाँकेंगे?  
-> **कंस** *(हँसकर)*: आज कंस अपनी बहन का सारथी है! चलो!  
-🔊 reins snap, horse neigh · 🎵 festive
-
-**SHOT 16** — TRACKING · tracking · ~3s  
-*wedding chariot moving through cheering crowded streets of ancient Mathura, flower petals falling*  
-🔊 hooves, crowd cheering · 🎵 joyful peak
-
-**SHOT 17** — CLOSE · static · ~3s  
-*{DEVAKI} happily leaning her head on the shoulder of {VASUDEVA} in the moving chariot*  
-🎵 soft
-
-**SHOT 18** — WIDE · tilt_up · ~3s  
-*sky suddenly turning dark above the wedding procession, black clouds swirling, wind blowing petals away*  
-🔊 music cuts, rising wind · 🎵 silence
-
-**SHOT 19** — LOW · push_in · ~2s  
-*the dark sky splitting open with a blinding column of divine golden light*  
-> **आकाशवाणी** *(गूँजती, गंभीर)*: हे मूर्ख कंस!  
-🔊 deep boom · 🎵 divine hit
-
-**SHOT 20** — MEDIUM · static · ~5s  
-*the whole procession frozen looking up at the sky in fear, horses rearing*  
-> **आकाशवाणी** *(गूँजती)*: जिस बहन को तू इतने प्रेम से विदा कर रहा है...  
-🔊 horses neighing · 🎵 tension
-
-**SHOT 21** — ECU · push_in · ~4s  
-*extreme close-up of {KANSA} eyes widening in shock, divine light reflected in them*  
-> **आकाशवाणी** *(गूँजती)*: उसी की आठवीं संतान... तेरा काल बनेगी!  
-🔊 thunder · 🎵 dark hit
-
-**SHOT 22** — ECU · static · ~3s  
-*{KANSA} face slowly twisting from shock into furious rage, veins on forehead*  
-🔊 heartbeat · 🎵 dark drone
-
-**SHOT 23** — MEDIUM · handheld · ~1s  
-*{KANSA} grabbing {DEVAKI} by her hair and drawing his sword on the chariot, she screams*  
-> **देवकी** *(डर से चीखकर)*: भैया!  
-🔊 sword unsheathing · 🎵 action hit
-
-**SHOT 24** — CLOSE · static · ~4s  
-*sword raised high in {KANSA} hand, lightning reflecting on the blade*  
-> **कंस** *(क्रोध में)*: न रहेगी देवकी... न होगी उसकी आठवीं संतान!  
-🔊 thunder · 🎵 action
-
-**SHOT 25** — MEDIUM · static · ~6s  
-*{VASUDEVA} stepping forward calmly with folded hands in front of the raised sword*  
-> **वसुदेव** *(शांत, विनती से)*: रुकिए महाराज! यह आपकी छोटी बहन है... आज ही इसका विवाह हुआ है।  
-🎵 tension low
-
-**SHOT 26** — OTS · static · ~6s  
-*over the shoulder of {VASUDEVA}, {KANSA} breathing hard with sword still raised*  
-> **वसुदेव** *(समझाते हुए)*: आकाशवाणी ने आपको देवकी से नहीं, उसकी संतान से सावधान किया है।  
-🔊 heavy breathing · 🎵 tension
-
-**SHOT 27** — CLOSE · push_in · ~7s  
-*close-up of {VASUDEVA} with folded hands, honest eyes*  
-> **वसुदेव** *(दृढ़ता से)*: मैं वचन देता हूँ... देवकी की हर संतान, जन्म लेते ही, मैं स्वयं आपको सौंप दूँगा।  
-🎵 solemn
-
-**SHOT 28** — CLOSE · static · ~4s  
-*{KANSA} hesitating, slowly lowering the sword*  
-> **कंस** *(धीरे से)*: वसुदेव कभी झूठ नहीं बोलते... ठीक है।  
-🔊 sword sheathed · 🎵 release
-
-**SHOT 29** — CLOSE · slow_zoom · ~7s  
-*{DEVAKI} weeping into the chest of {VASUDEVA} as he holds her protectively*  
-> **सूत्रधार** *(दुःख से)*: उस दिन देवकी के प्राण तो बच गए... पर उसकी खुशियाँ हमेशा के लिए छिन गईं।  
-🔊 soft sobbing · 🎵 sad strings
-
-## अंक 4: कारागार
-
-**SHOT 30** — WIDE · tracking · ~9s  
-*{VASUDEVA} walking toward the palace at dawn holding a newborn baby wrapped in cloth*  
-> **सूत्रधार** *(कथावाचक)*: समय बीता। देवकी ने पहले पुत्र को जन्म दिया। अपना वचन निभाते हुए वसुदेव जी उसे लेकर स्वयं कंस के पास पहुँचे।  
-🔊 morning birds · 🎵 solemn
-
-**SHOT 31** — MEDIUM · static · ~8s  
-*{KANSA} on his throne looking at the newborn in surprise, {VASUDEVA} standing before him*  
-> **कंस** *(प्रभावित होकर)*: तुम सच में अपने वचन के पक्के हो, वसुदेव। जाओ... मुझे तो आठवीं संतान से डर है। इसे ले जाओ।  
-🎵 relief
-
-**SHOT 32** — WIDE · push_in · ~3s  
-*sage Narada with white beard holding a veena appearing in a glow of light in the royal court*  
-> **नारद मुनि** *(मधुर)*: नारायण... नारायण...  
-🔊 veena strings, chime · 🎵 mystic
-
-**SHOT 33** — TWO-SHOT · static · ~8s  
-*sage Narada whispering into the ear of {KANSA}, Kansa listening suspiciously*  
-> **नारद मुनि** *(रहस्यमय ढंग से)*: महाराज, ये सारे यदुवंशी देवताओं के अंश हैं। और आठवीं संतान... गिनती कहाँ से शुरू होगी, कौन जाने?  
-🎵 suspense
-
-**SHOT 34** — ECU · push_in · ~5s  
-*extreme close-up of {KANSA} eyes narrowing with paranoia, shadows over his face*  
-> **सूत्रधार** *(गंभीर)*: नारद जी के शब्दों ने कंस के मन में संदेह की आग भड़का दी।  
-🔊 heartbeat · 🎵 dark
-
-**SHOT 35** — WIDE · handheld · ~5s  
-*soldiers dragging {VASUDEVA} and {DEVAKI} into a dark stone dungeon, heavy iron doors*  
-> **कंस** *(गरजकर)*: डाल दो इन्हें कारागार में! और जकड़ दो ज़ंजीरों में!  
-🔊 chains, door slam echo · 🎵 dark action
-
-**SHOT 36** — MEDIUM · static · ~10s  
-*old King Ugrasena with white beard in chains being dragged by soldiers, looking back at {KANSA}*  
-> **उग्रसेन** *(दुःख से)*: कंस! अपने ही पिता को बंदी बनाएगा तू?  
-> **कंस** *(ठंडी हँसी)*: पिताश्री, मथुरा को अब एक शक्तिशाली राजा चाहिए। और वह राजा... मैं हूँ।  
-🔊 chains dragging · 🎵 villain theme
-
-**SHOT 37** — LOW · crane_up · ~6s  
-*{KANSA} placing the royal crown on his own head and sitting on the massive golden throne, red ominous light*  
-> **सूत्रधार** *(गंभीर)*: अपने पिता उग्रसेन को बंदी बनाकर, कंस मथुरा का राजा बन बैठा।  
-🔊 drums · 🎵 villain theme peak
-
-**SHOT 38** — CLOSE · static · ~3s  
-*in a dark prison cell lit by one oil lamp, {DEVAKI} clutching a newborn tightly, terrified, looking at the door*  
-🔊 footsteps approaching · 🎵 dread
-
-**SHOT 39** — MEDIUM · static · ~6s  
-*a huge menacing shadow of a crowned king falling across a prison wall as an oil lamp flickers out*  
-> **सूत्रधार** *(धीमा, दुःख से)*: एक-एक करके... देवकी की छह संतानें कंस की क्रूरता की भेंट चढ़ गईं।  
-🔊 lamp blown out, silence · 🎵 silence then sad flute
-
-**SHOT 40** — CLOSE · slow_zoom · ~3s  
-*{DEVAKI} weeping in chains as {VASUDEVA} holds her, pale moonlight through prison bars*  
-> **देवकी** *(टूटी आवाज़ में)*: प्रभु... और कितनी परीक्षा लोगे?  
+**SHOT 14** — MEDIUM · static · ~7s  
+*{BHUMI} bowing her head before Lord Brahma on a lotus, tears on her face*  
+> **धरती माता** *(रोते हुए)*: हे ब्रह्मदेव! असुर राजाओं के पाप से मैं दबी जा रही हूँ... मेरी रक्षा कीजिए।  
 🎵 sad flute
 
-**SHOT 41** — WIDE · drone_forward · ~9s  
-*cosmic ocean of milk, {VISHNU} reclining on {SHESHNAG}, speaking to a glowing goddess of light*  
-> **भगवान विष्णु** *(शांत, दिव्य)*: योगमाया, देवकी के सातवें गर्भ को रोहिणी के गर्भ में स्थापित करो। और फिर तुम यशोदा की पुत्री बनकर जन्म लेना।  
-🔊 cosmic hum · 🎵 divine chant
-
-**SHOT 42** — MEDIUM · tilt_down · ~9s  
-*a glowing goddess bowing, then a stream of golden light flying down toward a village on earth*  
-> **सूत्रधार** *(कथावाचक)*: योगमाया ने देवकी का सातवाँ गर्भ, गोकुल में रोहिणी जी के गर्भ में पहुँचा दिया। वही आगे चलकर बलराम कहलाए।  
-🔊 magic whoosh · 🎵 divine
-
-**SHOT 43** — MEDIUM · push_in · ~8s  
-*pregnant {DEVAKI} sitting in the prison cell glowing with soft divine radiance that fills the dark cell*  
-> **सूत्रधार** *(रहस्यमय)*: और फिर... देवकी ने आठवीं बार गर्भ धारण किया। इस बार कारागार में एक अद्भुत प्रकाश रहने लगा।  
-🔊 soft chime · 🎵 hope
-
-**SHOT 44** — CLOSE · static · ~4s  
-*{KANSA} peering through iron prison bars, golden light on his uneasy face*  
-> **कंस** *(बेचैनी से)*: यह तेज... यह कोई साधारण बालक नहीं।  
-🎵 suspense
-
-**SHOT 45** — WIDE · pan_right · ~5s  
-*{KANSA} commanding many armed guards in a torch-lit prison corridor, heavy locks on doors*  
-> **कंस** *(आदेश देते हुए)*: पहरा दुगना कर दो! एक मक्खी भी अंदर-बाहर नहीं जानी चाहिए!  
-🔊 locks clanking, marching · 🎵 tension
-
-**SHOT 46** — HIGH · crane_down · ~7s  
-*gods Brahma and Shiva with many devas standing on clouds above a dark prison at night, praying with folded hands*  
-> **सूत्रधार** *(श्रद्धा से)*: उधर आकाश में, ब्रह्मा जी, शिव जी और सारे देवता, प्रभु के आगमन की स्तुति कर रहे थे।  
-🔊 conch, chanting · 🎵 divine chant
-
-## अंक 5: भगवान का प्राकट्य
-
-**SHOT 47** — WIDE · slow_zoom · ~6s  
-*ancient Mathura at night under a starry sky, calm and silent, crescent moon*  
-> **सूत्रधार** *(धीमा, भव्य)*: भाद्रपद मास... कृष्ण पक्ष की अष्टमी... रोहिणी नक्षत्र... आधी रात।  
-🔊 crickets, soft wind · 🎵 anticipation
-
-**SHOT 48** — MEDIUM · pan_right · ~6s  
-*pink lotuses blooming in a moonlit pond, clear river water, peacocks on a branch, gentle breeze*  
-> **सूत्रधार** *(कोमल)*: उस रात नदियाँ निर्मल हो गईं, कमल खिल उठे, और मंद-मंद पवन बहने लगा।  
-🔊 water, peacock call · 🎵 flute
-
-**SHOT 49** — CLOSE · static · ~3s  
-*prison guards with spears yawning and drowsy beside a single burning torch*  
-🔊 yawn, crickets · 🎵 anticipation
-
-**SHOT 50** — WIDE · static · ~3s  
-*inside a stone prison cell a brilliant burst of golden divine light exploding outward*  
-🔊 divine chime, choir swell · 🎵 build
-
-**SHOT 51** — LOW · tilt_up · ~6s  
-*{VISHNU} appearing in a blaze of light inside the prison cell, lotus petals floating*  
-> **सूत्रधार** *(भव्य)*: और उस अंधेरे कारागार में प्रकट हुए... स्वयं भगवान श्री विष्णु!  
-🔊 conch · 🎵 grand divine theme
-
-**SHOT 52** — MEDIUM · static · ~4s  
-*{DEVAKI} and {VASUDEVA} kneeling in awe with folded hands and tears, bathed in golden light*  
-> **वसुदेव** *(भावविभोर)*: प्रभु! आप... हमारे पुत्र बनकर आए हैं?  
-🎵 divine soft
-
-**SHOT 53** — CLOSE · push_in · ~6s  
-*close-up of {DEVAKI} with folded hands, eyes full of love and fear*  
-> **देवकी** *(काँपती आवाज़)*: प्रभु, अपना यह चतुर्भुज रूप छिपा लीजिए। कंस को पता चला तो...  
-🎵 divine soft
-
-**SHOT 54** — CLOSE · static · ~8s  
-*close-up of {VISHNU} smiling gently with compassion, halo glowing*  
-> **भगवान विष्णु** *(करुणा से)*: माता, डरो मत। पिछले जन्मों में भी तुमने मुझे पुत्र रूप में माँगा था। आज वह वरदान पूरा हुआ।  
-🎵 divine theme
-
-**SHOT 55** — MEDIUM · static · ~9s  
-*{VISHNU} raising one hand in blessing toward {VASUDEVA}*  
-> **भगवान विष्णु** *(शांत आदेश)*: वसुदेव जी, मुझे गोकुल में नंद बाबा के घर पहुँचा दीजिए। और वहाँ यशोदा जी के पास जो कन्या है, उसे यहाँ ले आइए।  
-🎵 divine theme
-
-**SHOT 56** — WIDE · push_in · ~3s  
-*a radiant divine figure dissolving into swirling golden light that condenses into a glowing baby*  
-🔊 magical shimmer · 🎵 swell
-
-**SHOT 57** — CLOSE · slow_zoom · ~4s  
-*{DEVAKI} holding {BABY_KRISHNA} in her arms, the baby opening his eyes and smiling*  
-> **सूत्रधार** *(कोमल)*: और भगवान... एक नन्हे से बालक बन गए।  
-🔊 baby coo · 🎵 Krishna flute theme
-
-**SHOT 58** — ECU · static · ~2s  
-*a single tear falling from {DEVAKI} onto the cheek of {BABY_KRISHNA}*  
-> **देवकी** *(फुसफुसाते हुए)*: मेरा लाल...  
-🎵 flute theme
-
-## अंक 6: यमुना पार
-
-**SHOT 59** — CLOSE · static · ~3s  
-*heavy iron chains on a man's wrists cracking and falling apart with golden sparks*  
-🔊 metal snapping, chime · 🎵 magic
-
-**SHOT 60** — WIDE · tracking · ~3s  
-*massive prison doors swinging open one after another down a long dark corridor*  
-🔊 doors creaking, echo · 🎵 magic build
-
-**SHOT 61** — MEDIUM · pan_left · ~6s  
-*armoured prison guards collapsing into deep sleep against the walls, spears falling*  
-> **सूत्रधार** *(रहस्यमय)*: ज़ंजीरें टूट गईं, द्वार खुल गए, और सारे पहरेदार गहरी नींद में सो गए।  
-🔊 spears clatter, snoring · 🎵 magic
-
-**SHOT 62** — CLOSE · static · ~3s  
-*{DEVAKI} kissing the forehead of {BABY_KRISHNA} lying in a woven basket, {VASUDEVA} beside her*  
-> **देवकी** *(रोते हुए)*: जाइए... मेरे लाल को बचा लीजिए।  
-🎵 emotional
-
-**SHOT 63** — MEDIUM · tracking · ~3s  
-*{VASUDEVA} carrying the basket on his head walking past sleeping guards out of the prison gate*  
-🔊 soft footsteps, rain starting · 🎵 tense
-
-**SHOT 64** — WIDE · static · ~3s  
-*violent storm over ancient Mathura at night, heavy rain, lightning bolts striking*  
-🔊 thunder, heavy rain · 🎵 storm drums
-
-**SHOT 65** — WIDE · pan_right · ~4s  
-*the Yamuna river in furious flood with huge waves under lightning*  
-> **सूत्रधार** *(गंभीर)*: बाहर भयंकर तूफ़ान था। यमुना उफान पर थी।  
-🔊 roaring river · 🎵 storm
-
-**SHOT 66** — MEDIUM · push_in · ~4s  
-*{VASUDEVA} standing at the flooded riverbank with the basket on his head, hesitating, then stepping in*  
-> **वसुदेव** *(दृढ़ता से)*: हे नारायण... अब आप ही सहारा हैं।  
-🔊 splash · 🎵 heroic build
-
-**SHOT 67** — MEDIUM · handheld · ~3s  
-*{VASUDEVA} wading waist-deep through crashing waves holding the basket high on his head*  
-🔊 waves crashing · 🎵 storm
-
-**SHOT 68** — LOW · tilt_up · ~6s  
-*{SHESHNAG} rising behind {VASUDEVA} and spreading its hoods like an umbrella over the basket*  
-> **सूत्रधार** *(भव्य)*: तभी शेषनाग प्रकट हुए, और अपने फनों का छत्र बनाकर प्रभु पर तान दिया।  
-🔊 serpent hiss · 🎵 heroic choir
-
-**SHOT 69** — CLOSE · static · ~3s  
-*raindrops bouncing off giant cobra hoods while {BABY_KRISHNA} lies dry and smiling in the basket below*  
-🔊 rain on hood · 🎵 flute theme
-
-**SHOT 70** — MEDIUM · handheld · ~3s  
-*river water rising to the neck of {VASUDEVA}, struggling against the current*  
-🔊 roaring water · 🎵 peak tension
-
-**SHOT 71** — ECU · static · ~3s  
-*the tiny glowing blue foot of a baby slipping out of a basket and touching dark river water*  
-🔊 soft drop · 🎵 sudden hush
-
-**SHOT 72** — TOP · crane_up · ~8s  
-*river water glowing golden around a baby's foot, waves calming and parting into a path*  
-> **सूत्रधार** *(श्रद्धा से)*: यमुना मैया प्रभु के चरण छूने को आतुर थीं। चरण छूते ही वे शांत हो गईं... और रास्ता दे दिया।  
-🔊 whoosh, chime · 🎵 divine swell
-
-**SHOT 73** — WIDE · tracking · ~3s  
-*{VASUDEVA} walking across a parted river path, {SHESHNAG} hoods above him, lightning in the sky, epic*  
-🔊 water walls · 🎵 heroic theme
-
-**SHOT 74** — WIDE · drone_forward · ~5s  
-*peaceful Gokul village at night after rain, mist, sleeping mud huts, cows resting, oil lamps*  
-> **सूत्रधार** *(कोमल)*: वसुदेव जी गोकुल पहुँचे। पूरा गाँव गहरी नींद में था।  
-🔊 dripping water, cow bell · 🎵 gentle
-
-**SHOT 75** — MEDIUM · push_in · ~3s  
-*inside a cozy village hut lit by an oil lamp, {YASHODA} sleeping with a newborn baby girl glowing faintly*  
-🔊 soft breathing · 🎵 gentle
-
-**SHOT 76** — CLOSE · static · ~6s  
-*{VASUDEVA} laying {BABY_KRISHNA} beside the sleeping {YASHODA}, gently touching the baby's head*  
-> **वसुदेव** *(भरी आवाज़ में)*: मेरे लाल... तुम्हें यहाँ छोड़कर जा रहा हूँ। मुझे क्षमा करना।  
-🎵 emotional
-
-**SHOT 77** — ECU · static · ~3s  
-*tiny blue hand of {BABY_KRISHNA} grabbing the finger of {VASUDEVA}, baby smiling*  
-🔊 baby coo · 🎵 emotional swell
-
-**SHOT 78** — MEDIUM · static · ~3s  
-*{VASUDEVA} holding a baby girl, looking back one last time from the doorway of the hut*  
-🎵 emotional
-
-**SHOT 79** — WIDE · static · ~7s  
-*{VASUDEVA} placing the baby girl with {DEVAKI} in the prison as doors close by themselves and chains re-lock*  
-> **सूत्रधार** *(कथावाचक)*: वसुदेव जी कन्या को लेकर लौट आए। द्वार फिर बंद हो गए... ज़ंजीरें फिर जकड़ गईं।  
-🔊 doors slamming, chains clinking · 🎵 tension return
-
-## अंक 7: योगमाया
-
-**SHOT 80** — CLOSE · static · ~3s  
-*a newborn baby girl crying loudly in {DEVAKI} arms in the prison cell*  
-🔊 baby crying · 🎵 tension
-
-**SHOT 81** — MEDIUM · handheld · ~5s  
-*prison guards jolting awake in panic, one running down the corridor*  
-> **पहरेदार** *(घबराकर)*: महाराज को ख़बर करो! आठवीं संतान का जन्म हो गया!  
-🔊 armour clatter, running · 🎵 alarm
-
-**SHOT 82** — WIDE · tracking · ~3s  
-*{KANSA} storming down a torch-lit prison corridor with sword in hand, hair loose, furious*  
-🔊 thunder, fast footsteps · 🎵 aggressive
-
-**SHOT 83** — MEDIUM · static · ~6s  
-*{DEVAKI} on her knees clutching the baby girl, pleading with {KANSA}*  
-> **देवकी** *(गिड़गिड़ाते हुए)*: भैया! यह तो कन्या है! एक कन्या आपका क्या बिगाड़ेगी? इसे छोड़ दीजिए!  
-🎵 desperate
-
-**SHOT 84** — CLOSE · static · ~3s  
-*{KANSA} snatching the baby girl from {DEVAKI}, cruel expression*  
-> **कंस** *(निर्दयता से)*: आकाशवाणी झूठी नहीं हो सकती!  
-🎵 dark
-
-**SHOT 85** — MEDIUM · static · ~3s  
-*the baby girl slipping out of {KANSA} hands and flying upward into the air, glowing*  
-🔊 whoosh · 🎵 hit
-
-**SHOT 86** — LOW · tilt_up · ~3s  
-*{YOGMAYA} manifesting in the stormy night sky above the prison, blazing divine light, lightning*  
-🔊 thunder, divine boom · 🎵 powerful choir
-
-**SHOT 87** — CLOSE · push_in · ~4s  
-*close-up of {YOGMAYA} fierce yet divine face, glowing eyes, golden crown*  
-> **योगमाया** *(गरजती आवाज़)*: अरे मूर्ख कंस! मुझे मारकर तुझे क्या मिलेगा?  
-🎵 choir
-
-**SHOT 88** — ECU · static · ~4s  
-*extreme close-up of {KANSA} terrified face looking up, rain on his face*  
-> **योगमाया** *(गरजती आवाज़)*: तुझे मारने वाला तो कहीं और जन्म ले चुका है!  
-🔊 thunder · 🎵 choir peak
-
-**SHOT 89** — WIDE · crane_up · ~3s  
-*the goddess vanishing into a flash of light in the sky while {KANSA} falls to his knees in the rain*  
-🔊 thunder fading · 🎵 fade
-
-**SHOT 90** — CLOSE · slow_zoom · ~3s  
-*{KANSA} kneeling in rain, whispering in fear, eyes darting*  
-> **कंस** *(डरते हुए, फुसफुसाकर)*: कहीं और... कहाँ? कहाँ है वह?  
-🔊 rain · 🎵 dread
-
-## अंक 8: नंद उत्सव
-
-**SHOT 91** — WIDE · drone_forward · ~3s  
-*Gokul village at sunrise, golden light, cows grazing, birds flying, smoke from huts*  
-🔊 birds, cow bells · 🎵 bright flute
-
-**SHOT 92** — CLOSE · static · ~5s  
-*{YASHODA} waking up and seeing {BABY_KRISHNA} smiling beside her, overjoyed*  
-> **यशोदा** *(खुशी से)*: मेरा लाल! कितना सुंदर है... बिल्कुल नीले आकाश जैसा!  
-🔊 baby giggle · 🎵 joyful
-
-**SHOT 93** — MEDIUM · static · ~4s  
-*{NANDA} lifting {BABY_KRISHNA} high in the air with tears of joy in a village courtyard*  
-> **नंद बाबा** *(आनंद से)*: गोकुल वालो! नंद के घर लाला आया है!  
-🔊 cheering begins · 🎵 celebration
-
-**SHOT 94** — WIDE · pan_right · ~3s  
-*villagers running into the courtyard cheering, women singing, men dancing with dhol drums*  
-🔊 dhol, cheering, singing · 🎵 celebration
-
-**SHOT 95** — MEDIUM · handheld · ~3s  
-*joyful villagers splashing curd, milk and butter on each other, laughing, colourful festival*  
-🔊 laughter, splashes · 🎵 celebration peak
-
-**SHOT 96** — WIDE · tracking · ~6s  
-*cows decorated with flower garlands, {NANDA} giving gifts and sweets to villagers and priests*  
-> **सूत्रधार** *(उल्लास से)*: नंद बाबा ने खुले हाथों से दान दिया। पूरा गोकुल उत्सव में झूम उठा।  
-🔊 cow bells · 🎵 celebration
-
-**SHOT 97** — WIDE · crane_up · ~4s  
-*huge joyful crowd of Gokul villagers raising hands and chanting, flower petals in the air*  
-> **गोकुलवासी** *(सब मिलकर, जोश से)*: नंद के आनंद भयो, जय कन्हैया लाल की!  
-🔊 crowd chant · 🎵 celebration
-
-**SHOT 98** — CLOSE · slow_zoom · ~6s  
-*{YASHODA} rocking a wooden cradle, {BABY_KRISHNA} smiling, a peacock feather landing softly near the cradle*  
-> **सूत्रधार** *(कोमल)*: गोकुल को अभी नहीं पता था, कि उनके आँगन में स्वयं भगवान खेल रहे हैं।  
-🔊 soft cradle creak · 🎵 lullaby flute
-
-**SHOT 99** — MEDIUM · push_in · ~5s  
-*dark palace chamber, {KANSA} giving orders to sinister ministers and demons in red torchlight*  
-> **कंस** *(क्रूर फैसले के साथ)*: पिछले दस दिनों में जन्मे हर बालक को खोजो... और मार डालो!  
-🔊 thunder · 🎵 villain theme
-
-**SHOT 100** — MEDIUM · static · ~4s  
-*a beautiful but sinister woman in dark robes stepping out of the shadows, smiling coldly*  
-> **पूतना** *(मीठी, ज़हरीली आवाज़)*: यह काम मुझ पर छोड़ दीजिए, महाराज।  
-🔊 sinister chime · 🎵 dark
-
-**SHOT 101** — ECU · push_in · ~5s  
-*extreme close-up of a woman's eyes glowing red in darkness*  
-> **सूत्रधार** *(रहस्यमय)*: अगले एपिसोड में... राक्षसी पूतना का गोकुल में प्रवेश।  
-🔊 dark hit · 🎵 cliffhanger
-
-**SHOT 102** — END · slow_zoom · ~5s  
-*{BABY_KRISHNA} smiling in a golden cradle surrounded by flowers and soft divine light*  
-> **सूत्रधार** *(स्नेह से)*: कथा अच्छी लगी तो सब्सक्राइब ज़रूर करें। जय श्री कृष्ण!  
-🎵 flute theme outro
+**SHOT 15** — CLOSE · slow_zoom · ~8s  
+*{BRAHMA} with a kind worried expression, white beard, soft golden glow*  
+> **ब्रह्मा जी** *(गंभीर, शांत)*: धरती माता, इस संकट को केवल भगवान विष्णु ही दूर कर सकते हैं। चलो, उन्हीं की शरण में चलते हैं।  
+🎵 divine choir
+
+**SHOT 16** — WIDE · tracking · ~6s  
+*{BRAHMA} and {SHIVA} with many shining gods flying over clouds beside a white divine cow*  
+> **सूत्रधार** *(कथावाचक)*: ब्रह्मा जी, भगवान शिव और सारे देवता... धरती माता के साथ चल पड़े।  
+🔊 wind whoosh · 🎵 rising strings
+
+**SHOT 17** — AERIAL · drone_forward · ~6s  
+*vast shining ocean of milk glowing white under a golden sky*  
+> **सूत्रधार** *(भव्य, धीमा)*: वे पहुँचे क्षीर सागर के तट पर... जहाँ भगवान विष्णु निवास करते हैं।  
+🔊 gentle waves · 🎵 ethereal choir
+
+**SHOT 18** — WIDE · static · ~5s  
+*gods standing with folded hands on the shore of a glowing milk ocean, praying*  
+> **सूत्रधार** *(श्रद्धा से)*: सबने हाथ जोड़े... और पुरुष सूक्त से भगवान की स्तुति की।  
+🔊 vedic chanting · 🎵 ethereal choir
+
+**SHOT 19** — CLOSE · push_in · ~7s  
+*{BRAHMA} in deep meditation, eyes closed, golden glow around his heads*  
+> **सूत्रधार** *(रहस्यमय)*: ब्रह्मा जी ध्यान में बैठ गए... और तभी उनके हृदय में एक दिव्य वाणी गूँजी।  
+🔊 deep om · 🎵 choir hush
+
+**SHOT 20** — LOW · crane_up · ~6s  
+*{VISHNU} glowing in the sky above a milk ocean, serene smile, divine light rays*  
+> **भगवान विष्णु** *(शांत, दिव्य)*: ब्रह्मदेव, मैं धरती का दुःख जानता हूँ। मैं स्वयं धरती पर अवतार लूँगा।  
+🔊 divine chime · 🎵 choir swell
+
+**SHOT 21** — CLOSE · slow_zoom · ~10s  
+*{VISHNU} close-up with a gentle smile, golden crown shining, blue skin glowing*  
+> **भगवान विष्णु** *(शांत, दिव्य)*: मैं यदुवंश में, वसुदेव और देवकी के पुत्र के रूप में जन्म लूँगा। सभी देवता भी यदुवंश में जन्म लेकर मेरा साथ दें।  
+🎵 flute main theme soft
+
+**SHOT 22** — WIDE · static · ~8s  
+*{SHESHNAG} coiled in a glowing milk ocean, many hoods shining*  
+> **भगवान विष्णु** *(शांत, दिव्य)*: मेरे शेषनाग मुझसे पहले जन्म लेंगे, बड़े भाई बनकर। और मेरी योगमाया हर कदम पर मेरी सहायता करेगी।  
+🔊 serpent hiss soft · 🎵 flute main theme soft
+
+**SHOT 23** — MEDIUM · push_in · ~8s  
+*{BRAHMA} opening his eyes and smiling, happy gods around him on the shore*  
+> **सूत्रधार** *(आनंदित)*: ब्रह्मा जी ने यह शुभ संदेश सबको सुनाया।  
+> **ब्रह्मा जी** *(आनंदित)*: धरती माता, चिंता छोड़ दो... स्वयं भगवान आ रहे हैं!  
+🔊 conch · 🎵 joyful flute
+
+**SHOT 24** — CLOSE · slow_zoom · ~4s  
+*{BHUMI} with happy tearful eyes, flower petals falling around her*  
+> **सूत्रधार** *(कोमल)*: धरती माता की आँखों में खुशी के आँसू आ गए।  
+🔊 soft chimes · 🎵 joyful flute
+
+## अंक 3: मथुरा और कंस
+
+**SHOT 25** — AERIAL · drone_forward · ~6s  
+*ancient city of Mathura at sunset beside the Yamuna river, grand palaces and temples*  
+> **सूत्रधार** *(कथावाचक)*: अब चलते हैं धरती पर... यमुना किनारे बसी यादवों की सुंदर नगरी, मथुरा।  
+🔊 birds, temple bells · 🎵 royal theme
+
+**SHOT 26** — WIDE · push_in · ~6s  
+*{UGRASENA} on a golden throne in a royal hall with tall pillars*  
+> **सूत्रधार** *(कथावाचक)*: यहाँ के राजा थे बूढ़े और दयालु उग्रसेन। और उनका बेटा था... कंस।  
+🔊 court murmur · 🎵 royal theme
+
+**SHOT 27** — LOW · tilt_up · ~5s  
+*{KANSA} standing proudly with arms crossed in a royal hall, torches burning*  
+> **सूत्रधार** *(गंभीर)*: कंस बहुत बलवान था... पर उतना ही घमंडी और क्रूर भी।  
+🔊 fire crackle · 🎵 villain drums
+
+**SHOT 28** — MEDIUM · handheld · ~5s  
+*{KANSA} wrestling a huge warrior in an arena, crowd watching in fear*  
+> **सूत्रधार** *(गंभीर)*: उसकी ताकत के आगे बड़े-बड़े योद्धा हार मान लेते थे।  
+🔊 crowd gasp, thud · 🎵 villain drums
+
+**SHOT 29** — MEDIUM · static · ~7s  
+*frightened townspeople bowing low as {KANSA} walks through a market street*  
+> **सूत्रधार** *(गंभीर)*: मथुरा के लोग उससे थर-थर काँपते थे।  
+> **कंस** *(घमंड से हँसते हुए)*: इस धरती पर मुझसे बड़ा कोई नहीं! कोई नहीं!  
+🔊 evil laugh echo · 🎵 villain drums
+
+**SHOT 30** — WIDE · slow_zoom · ~6s  
+*royal palace garden with flowers and fountains, young princess {DEVAKI} smiling*  
+> **सूत्रधार** *(कोमल)*: पर इस कठोर कंस के दिल में एक कोमल कोना भी था... उसकी चचेरी बहन, देवकी।  
+🔊 fountain, birds · 🎵 soft flute
+
+**SHOT 31** — TWO-SHOT · static · ~8s  
+*{KANSA} smiling warmly and giving a flower garland to young {DEVAKI} in a garden*  
+> **सूत्रधार** *(कोमल)*: कंस देवकी से बहुत प्यार करता था।  
+> **कंस** *(स्नेह से)*: मेरी प्यारी बहन के लिए तो मैं कुछ भी कर सकता हूँ!  
+🎵 soft flute
+
+**SHOT 32** — CLOSE · push_in · ~6s  
+*{DEVAKI} smiling shyly, bridal jewellery sparkling, warm palace lights*  
+> **सूत्रधार** *(उत्साहित)*: और जल्द ही देवकी का विवाह तय हुआ... यदुवंशी वीर, वसुदेव के साथ।  
+🔊 bangles · 🎵 festive shehnai
+
+**SHOT 33** — MEDIUM · static · ~4s  
+*{VASUDEVA} in groom attire with a turban and flower garland, kind smile*  
+> **सूत्रधार** *(कथावाचक)*: वसुदेव सच्चे, शांत और धर्म पर चलने वाले थे।  
+🎵 festive shehnai
+
+## अंक 4: विवाह और आकाशवाणी
+
+**SHOT 34** — WIDE · crane_down · ~5s  
+*grand wedding mandap decorated with marigold flowers and a sacred fire, happy guests*  
+> **सूत्रधार** *(उत्साहित)*: मथुरा में धूमधाम से विवाह हुआ। शंख बजे, फूल बरसे।  
+🔊 conch, shehnai, crowd · 🎵 festive
+
+**SHOT 35** — CLOSE · slow_zoom · ~6s  
+*{DEVAKI} and {VASUDEVA} walking around a sacred fire holding hands, flower petals*  
+> **सूत्रधार** *(कोमल)*: अग्नि के सात फेरे लेकर... देवकी और वसुदेव पति-पत्नी बन गए।  
+🔊 fire crackle, mantras · 🎵 festive soft
+
+**SHOT 36** — WIDE · pan_right · ~7s  
+*royal procession with decorated elephants, horses, chariots and dancers in the street*  
+> **सूत्रधार** *(उत्साहित)*: देवकी के पिता ने दहेज में चार सौ हाथी, पंद्रह हज़ार घोड़े और अठारह सौ रथ दिए।  
+🔊 elephant trumpet, drums · 🎵 festive
+
+**SHOT 37** — MEDIUM · tracking · ~6s  
+*{KANSA} happily driving a golden chariot, a bride and groom seated behind him*  
+> **सूत्रधार** *(कथावाचक)*: और बहन को खुश करने के लिए... कंस ने खुद रथ की लगाम संभाली।  
+🔊 hooves, wheels · 🎵 festive
+
+**SHOT 38** — CLOSE · static · ~4s  
+*{KANSA} laughing while holding the reins of white horses, flower petals flying*  
+> **कंस** *(खुश होकर)*: चलो! आज मैं अपनी बहन का सारथी बनूँगा!  
+🔊 horse neigh · 🎵 festive
+
+**SHOT 39** — WIDE · static · ~4s  
+*sky suddenly turning dark with thunder clouds above a royal wedding procession, lightning*  
+> **सूत्रधार** *(अचानक, गंभीर)*: तभी... अचानक आसमान काला पड़ गया।  
+🔊 thunder crack · 🎵 music stops, hit
+
+**SHOT 40** — LOW · crane_up · ~8s  
+*blazing golden light and lightning bursting from dark clouds, divine voice from the sky*  
+> **आकाशवाणी** *(गरजती हुई)*: अरे मूर्ख कंस! जिस बहन को तू इतने प्यार से ले जा रहा है... उसी की आठवीं संतान तेरा काल बनेगी!  
+🔊 thunder, echo · 🎵 choir hit
+
+**SHOT 41** — ECU · push_in · ~3s  
+*extreme close-up of {KANSA} eyes widening in shock, lightning reflected in them*  
+🔊 heartbeat · 🎵 hit
+
+**SHOT 42** — CLOSE · handheld · ~5s  
+*{KANSA} face turning furious, teeth clenched, wind blowing his hair*  
+> **सूत्रधार** *(तनाव भरा)*: एक पल में, कंस का प्यार... डर और गुस्से में बदल गया।  
+🔊 wind howl · 🎵 villain drums
+
+**SHOT 43** — MEDIUM · handheld · ~4s  
+*{KANSA} drawing a shining sword on a chariot, a frightened bride behind him*  
+> **कंस** *(गुस्से में चिल्लाते हुए)*: न रहेगी देवकी... न होगी आठवीं संतान!  
+🔊 sword unsheathe · 🎵 villain drums
+
+**SHOT 44** — CLOSE · static · ~3s  
+*{DEVAKI} terrified in bridal clothes, hands raised, jewellery shaking*  
+> **देवकी** *(डरी हुई)*: भैया! यह आप क्या कर रहे हैं?  
+🔊 gasp · 🎵 tense strings
+
+**SHOT 45** — MEDIUM · static · ~6s  
+*{VASUDEVA} stepping calmly in front of his bride with raised open palms*  
+> **सूत्रधार** *(शांत)*: पर वसुदेव घबराए नहीं। उन्होंने बड़ी शांति से कंस को समझाया।  
+🎵 tense strings soft
+
+**SHOT 46** — TWO-SHOT · static · ~8s  
+*{VASUDEVA} speaking calmly to {KANSA} who is holding a raised sword*  
+> **वसुदेव** *(शांत, गंभीर)*: हे राजन! आप वीर हैं। अपनी ही बहन को, उसके विवाह के दिन मारना... आपको शोभा नहीं देता।  
+🎵 tense strings soft
+
+**SHOT 47** — CLOSE · push_in · ~7s  
+*{VASUDEVA} looking sincere and wise, one hand on his heart*  
+> **वसुदेव** *(शांत)*: जो जन्म लेता है, उसकी मृत्यु तो निश्चित है। और देवकी से तो आपको कोई डर नहीं है न?  
+🎵 tense strings soft
+
+**SHOT 48** — CLOSE · static · ~7s  
+*{VASUDEVA} making a solemn promise with hand on heart, soft light behind him*  
+> **वसुदेव** *(दृढ़)*: मैं वचन देता हूँ... देवकी की हर संतान, जन्म लेते ही, मैं स्वयं आपको सौंप दूँगा।  
+🎵 promise motif
+
+**SHOT 49** — MEDIUM · slow_zoom · ~9s  
+*{KANSA} slowly lowering his sword, thinking, suspicious eyes*  
+> **सूत्रधार** *(कथावाचक)*: कंस जानता था कि वसुदेव कभी झूठ नहीं बोलते। उसने तलवार नीचे कर ली।  
+> **कंस** *(कठोर)*: ठीक है वसुदेव... अपना वचन याद रखना।  
+🔊 sword sheathe · 🎵 low drone
+
+**SHOT 50** — CLOSE · slow_zoom · ~7s  
+*{DEVAKI} crying softly in her husband's arms on a chariot at dusk*  
+> **सूत्रधार** *(कोमल, दुखी)*: उस दिन देवकी की जान तो बच गई... पर उनकी खुशियों पर एक काला साया पड़ चुका था।  
+🔊 soft sobbing · 🎵 sad flute
+
+## अंक 5: सत्य का वचन
+
+**SHOT 51** — WIDE · slow_zoom · ~6s  
+*{DEVAKI} holding a newborn baby wrapped in white cloth in a palace room at dawn*  
+> **सूत्रधार** *(कोमल)*: समय बीता। देवकी ने अपने पहले पुत्र को जन्म दिया... कीर्तिमान।  
+🔊 baby coo · 🎵 soft flute
+
+**SHOT 52** — CLOSE · static · ~5s  
+*{VASUDEVA} holding a baby wrapped in cloth, looking at it sadly, tears in his eyes*  
+> **सूत्रधार** *(दुखी)*: वसुदेव का दिल टूट रहा था... पर उन्होंने वचन दिया था।  
+🎵 sad strings
+
+**SHOT 53** — TRACKING · tracking · ~4s  
+*{VASUDEVA} walking down a long palace corridor carrying a baby wrapped in cloth*  
+> **सूत्रधार** *(कथावाचक)*: वे बच्चे को लेकर स्वयं कंस के महल पहुँचे।  
+🔊 footsteps echo · 🎵 sad strings
+
+**SHOT 54** — MEDIUM · static · ~5s  
+*{VASUDEVA} offering a wrapped baby to {KANSA} seated on a throne, courtiers watching*  
+> **वसुदेव** *(भारी मन से)*: राजन... यह देवकी का पहला पुत्र है। मैंने अपना वचन निभाया।  
+🔊 court silence · 🎵 low drone
+
+**SHOT 55** — CLOSE · push_in · ~10s  
+*{KANSA} looking surprised, expression softening, looking down at a baby*  
+> **सूत्रधार** *(कथावाचक)*: वसुदेव की सच्चाई देखकर कंस भी पिघल गया।  
+> **कंस** *(नरम पड़ते हुए)*: मुझे इससे कोई डर नहीं, वसुदेव। मेरा काल तो आठवीं संतान है। इसे वापस ले जाओ।  
+🎵 soft strings
+
+**SHOT 56** — MEDIUM · static · ~6s  
+*{VASUDEVA} walking out of a palace gate holding a baby, relieved but worried*  
+> **सूत्रधार** *(कथावाचक)*: वसुदेव बच्चे को वापस ले आए... पर उन्हें कंस पर भरोसा नहीं था।  
+🔊 footsteps · 🎵 soft strings
+
+**SHOT 57** — WIDE · crane_down · ~6s  
+*{NARADA} descending from glowing clouds into a royal palace, playing a veena*  
+> **सूत्रधार** *(रहस्यमय)*: तभी कंस के महल में आए... नारद मुनि।  
+> **नारद मुनि** *(मधुर)*: नारायण... नारायण!  
+🔊 veena strum · 🎵 mystery theme
+
+**SHOT 58** — TWO-SHOT · static · ~10s  
+*{NARADA} talking to {KANSA} in a throne room, mysterious smile*  
+> **नारद मुनि** *(रहस्यमय)*: राजन, सावधान! ये यदुवंशी, ये नंद और गोकुल के ग्वाले... सब देवता हैं। और भगवान विष्णु भी आने वाले हैं... तुम्हें मारने।  
+🎵 mystery theme
+
+**SHOT 59** — CLOSE · handheld · ~7s  
+*{KANSA} furious and afraid, fists clenched, flickering torch light*  
+> **सूत्रधार** *(तनाव भरा)*: कंस का डर फिर से जाग उठा।  
+> **कंस** *(चिल्लाते हुए)*: पहरेदारो! वसुदेव और देवकी को कारागार में डाल दो!  
+🔊 thunder · 🎵 villain drums
+
+**SHOT 60** — MEDIUM · static · ~6s  
+*soldiers locking {VASUDEVA} and his wife in iron chains inside a dark prison cell*  
+> **सूत्रधार** *(दुखी)*: देवकी और वसुदेव को बेड़ियों में जकड़कर कारागार में बंद कर दिया गया।  
+🔊 chains, iron door slam · 🎵 low drone
+
+**SHOT 61** — MEDIUM · push_in · ~11s  
+*guards leading old {UGRASENA} away in chains from a royal hall*  
+> **सूत्रधार** *(दुखी)*: कंस ने अपने ही पिता, राजा उग्रसेन को भी बंदी बना लिया... और स्वयं मथुरा का राजा बन बैठा।  
+> **उग्रसेन** *(दर्द से)*: कंस! अपने ही पिता के साथ ऐसा अन्याय?  
+🔊 chains · 🎵 sad strings
+
+## अंक 6: कारागार का अंधेरा
+
+**SHOT 62** — WIDE · static · ~3s  
+*dark prison cell with a small barred window, a couple in chains, seasons changing outside*  
+> **सूत्रधार** *(धीमा)*: कारागार में साल बीतते गए।  
+🔊 wind, rain, birds · 🎵 sad flute
+
+**SHOT 63** — CLOSE · slow_zoom · ~6s  
+*a row of six small oil lamps in a dark prison, one lamp going out with a wisp of smoke*  
+> **सूत्रधार** *(बहुत धीमा, दुखी)*: हर साल देवकी की गोद भरती... और हर बार कंस आकर उसे सूना कर जाता।  
+🔊 lamp blown out · 🎵 sad strings
+
+**SHOT 64** — ECU · static · ~5s  
+*the last of six oil lamps going out in darkness, a thin line of smoke rising*  
+> **सूत्रधार** *(बहुत धीमा, दुखी)*: एक... दो... तीन... छह पुत्र। कंस ने किसी को नहीं छोड़ा।  
+🔊 lamp blown out · 🎵 sad strings
+
+**SHOT 65** — CLOSE · push_in · ~5s  
+*{DEVAKI} praying with folded hands and tears in a dark prison, one lamp glowing*  
+> **देवकी** *(रोते हुए)*: हे प्रभु... अब और नहीं सहा जाता। मेरी संतान की रक्षा करो।  
+🔊 soft sobbing · 🎵 sad flute
+
+**SHOT 66** — WIDE · slow_zoom · ~6s  
+*frightened families leaving an ancient city at night with bullock carts and cows*  
+> **सूत्रधार** *(गंभीर)*: कंस के अत्याचार से डरकर बहुत से यदुवंशी मथुरा छोड़कर दूर चले गए।  
+🔊 cart wheels, cows · 🎵 sad strings
+
+**SHOT 67** — MEDIUM · crane_down · ~9s  
+*{VISHNU} speaking to {YOGMAYA} in a glowing starry heavenly sky*  
+> **भगवान विष्णु** *(शांत, दिव्य)*: योगमाया! देवकी के सातवें गर्भ में मेरे शेषनाग हैं। उन्हें गोकुल में रोहिणी के गर्भ में पहुँचा दो।  
+🔊 divine chime · 🎵 mystery theme
+
+**SHOT 68** — WIDE · static · ~8s  
+*a glowing ball of golden light flying from a dark prison over a river toward a village at night*  
+> **सूत्रधार** *(रहस्यमय)*: योगमाया ने चुपचाप उस गर्भ को... गोकुल में वसुदेव की दूसरी पत्नी, रोहिणी के पास पहुँचा दिया।  
+🔊 magical whoosh · 🎵 mystery theme
+
+**SHOT 69** — MEDIUM · slow_zoom · ~5s  
+*{ROHINI} smiling in a village hut with a soft golden glow around her, cows outside*  
+> **सूत्रधार** *(आनंदित)*: वही बालक आगे चलकर बने... बलराम! शेषनाग के अवतार।  
+🔊 cow bells · 🎵 gentle theme
+
+**SHOT 70** — MEDIUM · static · ~7s  
+*a guard kneeling and reporting to {KANSA} in a dark throne room, Kansa puzzled*  
+> **पहरेदार** *(घबराया हुआ)*: महाराज! देवकी का सातवाँ गर्भ... अपने आप नष्ट हो गया!  
+> **सूत्रधार** *(कथावाचक)*: मथुरा में सबने यही समझा।  
+🎵 low drone
+
+## अंक 7: देवताओं की स्तुति
+
+**SHOT 71** — WIDE · crane_down · ~7s  
+*a beam of divine blue light descending from the night sky into a dark stone prison*  
+> **सूत्रधार** *(भव्य, धीमा)*: और फिर... आठवीं बार, स्वयं भगवान विष्णु ने देवकी के गर्भ में प्रवेश किया।  
+🔊 deep om, chime · 🎵 choir swell
+
+**SHOT 72** — CLOSE · slow_zoom · ~6s  
+*{DEVAKI} glowing with soft golden divine light in a dark prison, peaceful face*  
+> **सूत्रधार** *(कोमल)*: देवकी का चेहरा सूरज की तरह चमकने लगा। अंधेरा कारागार भी रोशन हो उठा।  
+🔊 shimmer · 🎵 flute main theme soft
+
+**SHOT 73** — MEDIUM · push_in · ~3s  
+*{KANSA} peeking through prison bars, fearful eyes lit by a golden glow*  
+> **कंस** *(डरा हुआ, फुसफुसाते हुए)*: यह तेज... यही है... मेरा काल!  
+🔊 heartbeat · 🎵 tense strings
+
+**SHOT 74** — MEDIUM · handheld · ~6s  
+*{KANSA} alone at night in his palace, seeing glowing blue shadows everywhere, sweating*  
+> **सूत्रधार** *(रहस्यमय)*: उस दिन से कंस खाते, सोते, चलते... हर जगह बस विष्णु को ही देखने लगा।  
+🔊 whispers · 🎵 tense strings
+
+**SHOT 75** — WIDE · crane_down · ~7s  
+*{BRAHMA} and {SHIVA} with gods appearing as glowing spirits inside a dark prison*  
+> **सूत्रधार** *(भव्य)*: तब ब्रह्मा जी, भगवान शिव और सारे देवता... अदृश्य रूप में कारागार में आए।  
+🔊 divine chime · 🎵 divine choir
+
+**SHOT 76** — MEDIUM · static · ~7s  
+*glowing gods with folded hands praying before a woman in chains in a prison*  
+> **ब्रह्मा जी** *(श्रद्धा से)*: हे माता! आप धन्य हैं। डरिए मत... स्वयं भगवान आपकी गोद में आने वाले हैं।  
+🎵 divine choir
+
+**SHOT 77** — CLOSE · slow_zoom · ~5s  
+*{DEVAKI} smiling with hope, hand on her heart, lamp light and falling flower petals*  
+> **सूत्रधार** *(कोमल)*: बरसों बाद... पहली बार देवकी के होंठों पर मुस्कान आई।  
+🔊 soft chimes · 🎵 flute main theme
+
+## अंक 8: तीन सीख
+
+**SHOT 78** — WIDE · slow_zoom · ~8s  
+*{VASUDEVA} standing honest and strong in warm sunrise light*  
+> **सूत्रधार** *(प्रेरक)*: इस कथा की पहली सीख — सत्य का साथ कभी मत छोड़ो। वसुदेव ने कठिन समय में भी अपना वचन निभाया।  
+🎵 inspiring flute
+
+**SHOT 79** — MEDIUM · static · ~9s  
+*{KANSA} sitting alone on a dark throne surrounded by shadows, worried face*  
+> **सूत्रधार** *(प्रेरक)*: दूसरी सीख — अहंकार और डर इंसान को अंदर से खोखला कर देते हैं। कंस के पास सब कुछ था... पर चैन नहीं।  
+🎵 inspiring flute
+
+**SHOT 80** — MEDIUM · slow_zoom · ~6s  
+*{BHUMI} smiling under a bright sky, flowers blooming around her*  
+> **सूत्रधार** *(प्रेरक)*: और तीसरी सीख — सच्चे मन की पुकार भगवान तक ज़रूर पहुँचती है।  
+🔊 birds · 🎵 inspiring flute
+
+**SHOT 81** — WIDE · push_in · ~7s  
+*stormy night over a stone prison beside a river, a golden light glowing inside*  
+> **सूत्रधार** *(रहस्यमय)*: अगले एपिसोड में देखिए... वह पावन रात, जब कारागार में प्रकट हुए स्वयं भगवान!  
+🔊 thunder · 🎵 teaser hit
+
+**SHOT 82** — END · static · ~6s  
+*glowing peacock feather and golden flute on soft golden clouds, divine light*  
+> **सूत्रधार** *(आत्मीय)*: अगर आपको यह कथा अच्छी लगी, तो चैनल को सब्सक्राइब करें। जय श्री कृष्ण!  
+🔊 conch · 🎵 flute main theme

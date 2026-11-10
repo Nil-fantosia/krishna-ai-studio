@@ -1,0 +1,1497 @@
+{
+  "format": "screenplay-v2",
+  "episode": 2,
+  "slug": "ep02_janm_leela",
+  "title": "श्री कृष्ण जन्म लीला | कारागार में प्रकट हुए भगवान | Krishna Leela Ep 2",
+  "title_short": "श्री कृष्ण जन्म लीला",
+  "source": "श्रीमद्भागवत पुराण, दशम स्कंध, अध्याय 3-5",
+  "target_minutes": 10,
+  "style_reference": "https://www.youtube.com/watch?v=AWUM2hSW6TI",
+  "cast": {
+    "NARRATOR": {
+      "name": "सूत्रधार",
+      "voice": "deep calm male storyteller"
+    },
+    "VISHNU": {
+      "name": "भगवान विष्णु",
+      "voice": "serene, divine male with slight reverb"
+    },
+    "KANSA": {
+      "name": "कंस",
+      "voice": "deep, harsh, arrogant male"
+    },
+    "DEVAKI": {
+      "name": "देवकी",
+      "voice": "soft, gentle young female"
+    },
+    "VASUDEVA": {
+      "name": "वसुदेव",
+      "voice": "calm, warm middle-aged male"
+    },
+    "YOGMAYA": {
+      "name": "योगमाया",
+      "voice": "powerful commanding female with reverb"
+    },
+    "YASHODA": {
+      "name": "यशोदा",
+      "voice": "warm, joyful motherly female"
+    },
+    "NANDA": {
+      "name": "नंद बाबा",
+      "voice": "cheerful elderly male"
+    },
+    "GUARD": {
+      "name": "पहरेदार",
+      "voice": "panicked male"
+    },
+    "VILLAGERS": {
+      "name": "गोकुलवासी",
+      "voice": "crowd chant"
+    }
+  },
+  "acts": [
+    {
+      "title": "पिछली कथा",
+      "shots": [
+        {
+          "n": 1,
+          "shot": "WIDE",
+          "move": "push_in",
+          "anim": "full",
+          "visual": "{BHUMI} weeping on cracked dry earth under a grey sky",
+          "lines": [
+            [
+              "NARRATOR",
+              "कथावाचक",
+              "पिछले एपिसोड में आपने देखा... धरती माता की पुकार पर, भगवान विष्णु ने अवतार लेने का वचन दिया।"
+            ]
+          ],
+          "sfx": "wind",
+          "music": "recap theme"
+        },
+        {
+          "n": 2,
+          "shot": "LOW",
+          "move": "crane_up",
+          "anim": "full",
+          "visual": "lightning bursting from dark clouds above a royal wedding chariot",
+          "lines": [
+            [
+              "NARRATOR",
+              "गंभीर",
+              "आकाशवाणी ने कंस को चेताया... कि देवकी की आठवीं संतान ही उसका काल बनेगी।"
+            ]
+          ],
+          "sfx": "thunder",
+          "music": "recap theme"
+        },
+        {
+          "n": 3,
+          "shot": "CLOSE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{DEVAKI} glowing with soft golden light in a dark prison",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "और अब... देवकी के गर्भ में स्वयं भगवान विराजमान थे।"
+            ]
+          ],
+          "sfx": "shimmer",
+          "music": "recap theme"
+        },
+        {
+          "n": 4,
+          "shot": "TITLE",
+          "move": "slow_zoom",
+          "anim": "motion",
+          "visual": "swirling golden clouds with a single glowing peacock feather in the centre, divine light",
+          "lines": [
+            [
+              "NARRATOR",
+              "भव्य",
+              "श्री कृष्ण लीला... एपिसोड दो... श्री कृष्ण जन्म।"
+            ]
+          ],
+          "sfx": "conch, whoosh",
+          "music": "flute main theme"
+        }
+      ]
+    },
+    {
+      "title": "वह पावन रात",
+      "shots": [
+        {
+          "n": 5,
+          "shot": "AERIAL",
+          "move": "drone_forward",
+          "anim": "full",
+          "visual": "peaceful moonlit ancient city beside a calm river at night, bright stars",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल, धीमा",
+              "भादों का महीना... कृष्ण पक्ष की अष्टमी... और आकाश में रोहिणी नक्षत्र।"
+            ]
+          ],
+          "sfx": "crickets, soft wind",
+          "music": "night flute"
+        },
+        {
+          "n": 6,
+          "shot": "WIDE",
+          "move": "pan_right",
+          "anim": "full",
+          "visual": "lotus flowers blooming on a calm moonlit lake, glowing fireflies",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "उस रात सारी प्रकृति खुश थी। नदियाँ शांत हो गईं, तालाबों में कमल खिल उठे।"
+            ]
+          ],
+          "sfx": "water ripples",
+          "music": "night flute"
+        },
+        {
+          "n": 7,
+          "shot": "MEDIUM",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "peacocks dancing with open feathers in a moonlit forest",
+          "lines": [
+            [
+              "NARRATOR",
+              "आनंदित",
+              "मोर नाचने लगे... शीतल हवा बहने लगी।"
+            ]
+          ],
+          "sfx": "peacock call",
+          "music": "night flute"
+        },
+        {
+          "n": 8,
+          "shot": "WIDE",
+          "move": "crane_up",
+          "anim": "full",
+          "visual": "a full moon rising over the eastern horizon, glowing sky above a dark prison",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "जैसे पूरब में पूरा चाँद उगता है... वैसे ही उस रात, देवकी की गोद में उदित होने वाले थे स्वयं भगवान।"
+            ]
+          ],
+          "sfx": "soft wind",
+          "music": "night flute"
+        },
+        {
+          "n": 9,
+          "shot": "WIDE",
+          "move": "crane_down",
+          "anim": "full",
+          "visual": "gods on glowing clouds showering flower petals and playing drums, celestial light",
+          "lines": [
+            [
+              "NARRATOR",
+              "आनंदित",
+              "स्वर्ग में देवता नगाड़े बजाने लगे... और फूल बरसाने लगे।"
+            ]
+          ],
+          "sfx": "celestial drums",
+          "music": "divine choir"
+        },
+        {
+          "n": 10,
+          "shot": "LOW",
+          "move": "tilt_up",
+          "anim": "full",
+          "visual": "dark stone prison fortress at midnight, guards with spears and torches",
+          "lines": [
+            [
+              "NARRATOR",
+              "गंभीर",
+              "पर मथुरा के कारागार में... कड़ा पहरा था।"
+            ]
+          ],
+          "sfx": "torch crackle, footsteps",
+          "music": "tense drums"
+        },
+        {
+          "n": 11,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{KANSA} pacing nervously in his palace at night, sleepless, torches burning",
+          "lines": [
+            [
+              "KANSA",
+              "बेचैन, गुस्से में",
+              "आज की रात कोई गलती नहीं होनी चाहिए! पहरा दुगना कर दो!"
+            ]
+          ],
+          "sfx": "footsteps",
+          "music": "tense drums"
+        },
+        {
+          "n": 12,
+          "shot": "CLOSE",
+          "move": "push_in",
+          "anim": "full",
+          "visual": "{DEVAKI} and {VASUDEVA} in chains beside a single oil lamp at midnight",
+          "lines": [
+            [
+              "NARRATOR",
+              "रहस्यमय",
+              "और फिर... आधी रात हुई।"
+            ]
+          ],
+          "sfx": "bell tolls twelve",
+          "music": "silence"
+        }
+      ]
+    },
+    {
+      "title": "प्राकट्य",
+      "shots": [
+        {
+          "n": 13,
+          "shot": "WIDE",
+          "move": "static",
+          "anim": "full",
+          "visual": "brilliant blue divine light suddenly filling a dark prison cell",
+          "lines": [
+            [
+              "NARRATOR",
+              "भव्य",
+              "तभी पूरा कारागार दिव्य प्रकाश से भर गया!"
+            ]
+          ],
+          "sfx": "divine chime burst",
+          "music": "choir swell"
+        },
+        {
+          "n": 14,
+          "shot": "LOW",
+          "move": "crane_up",
+          "anim": "full",
+          "visual": "{VISHNU} with four arms holding conch, discus, mace and lotus, glowing inside a prison",
+          "lines": [
+            [
+              "NARRATOR",
+              "भव्य",
+              "उनके सामने प्रकट हुए... चार भुजाओं वाले भगवान विष्णु। शंख, चक्र, गदा और कमल लिए हुए।"
+            ]
+          ],
+          "sfx": "conch",
+          "music": "choir peak"
+        },
+        {
+          "n": 15,
+          "shot": "CLOSE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{VISHNU} gentle smile, shining jewel on his chest, yellow silk, golden crown",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "गले में कौस्तुभ मणि, पीले वस्त्र... और चेहरे पर मधुर मुस्कान।"
+            ]
+          ],
+          "sfx": "",
+          "music": "flute main theme"
+        },
+        {
+          "n": 16,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{VASUDEVA} and {DEVAKI} kneeling with folded hands, amazed, bathed in blue light",
+          "lines": [
+            [
+              "NARRATOR",
+              "श्रद्धा से",
+              "वसुदेव और देवकी हाथ जोड़कर बैठ गए। आँखों से खुशी के आँसू बहने लगे।"
+            ]
+          ],
+          "sfx": "",
+          "music": "flute main theme"
+        },
+        {
+          "n": 17,
+          "shot": "CLOSE",
+          "move": "push_in",
+          "anim": "full",
+          "visual": "{VASUDEVA} praying with folded hands, eyes full of tears, divine light on face",
+          "lines": [
+            [
+              "VASUDEVA",
+              "श्रद्धा से",
+              "हे प्रभु! आप तो सारे जगत के स्वामी हैं... और आज हमारे पुत्र बनकर आए हैं!"
+            ]
+          ],
+          "sfx": "",
+          "music": "devotional strings"
+        },
+        {
+          "n": 18,
+          "shot": "CLOSE",
+          "move": "static",
+          "anim": "full",
+          "visual": "{DEVAKI} with folded hands, worried yet loving face, blue light",
+          "lines": [
+            [
+              "DEVAKI",
+              "कोमल, चिंतित",
+              "प्रभु, कंस आपको देखते ही मारने आ जाएगा। कृपा करके यह दिव्य रूप छिपा लीजिए।"
+            ]
+          ],
+          "sfx": "",
+          "music": "devotional strings"
+        },
+        {
+          "n": 19,
+          "shot": "MEDIUM",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{VISHNU} smiling kindly down at a kneeling couple, soft light rays",
+          "lines": [
+            [
+              "VISHNU",
+              "शांत, दिव्य",
+              "माँ, यह पहली बार नहीं है जब मैं आपका पुत्र बनकर आया हूँ।"
+            ]
+          ],
+          "sfx": "",
+          "music": "flute main theme"
+        },
+        {
+          "n": 20,
+          "shot": "WIDE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "a couple meditating in a forest for ages, vines growing around them, golden light",
+          "lines": [
+            [
+              "NARRATOR",
+              "रहस्यमय",
+              "बहुत पहले, देवकी और वसुदेव थे पृश्नि और सुतपा। उन्होंने हज़ारों वर्षों तक कठोर तप किया।"
+            ]
+          ],
+          "sfx": "forest ambience",
+          "music": "mystery theme"
+        },
+        {
+          "n": 21,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{VISHNU} appearing before a meditating couple in a forest, granting a boon",
+          "lines": [
+            [
+              "VISHNU",
+              "शांत, दिव्य",
+              "तब मैंने आपको वर दिया था... और मैं पृश्निगर्भ बनकर आपका पुत्र बना।"
+            ]
+          ],
+          "sfx": "divine chime",
+          "music": "mystery theme"
+        },
+        {
+          "n": 22,
+          "shot": "MEDIUM",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "a radiant little brahmin boy holding an umbrella and a water pot, divine glow",
+          "lines": [
+            [
+              "VISHNU",
+              "शांत, दिव्य",
+              "अगले जन्म में आप बने अदिति और कश्यप, और मैं आया वामन बनकर। और अब... तीसरी बार, मैं आपका कृष्ण बनकर आया हूँ।"
+            ]
+          ],
+          "sfx": "",
+          "music": "flute main theme"
+        },
+        {
+          "n": 23,
+          "shot": "CLOSE",
+          "move": "static",
+          "anim": "full",
+          "visual": "{VISHNU} raising one hand in blessing, glowing",
+          "lines": [
+            [
+              "VISHNU",
+              "शांत, दिव्य",
+              "पिताजी, मुझे गोकुल में नंद बाबा के घर पहुँचा दीजिए। और वहाँ जन्मी कन्या को यहाँ ले आइए।"
+            ]
+          ],
+          "sfx": "",
+          "music": "flute main theme"
+        },
+        {
+          "n": 24,
+          "shot": "WIDE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "a glowing divine figure dissolving into a small ball of golden light inside a prison",
+          "lines": [
+            [
+              "NARRATOR",
+              "रहस्यमय",
+              "इतना कहकर भगवान ने... एक छोटे से शिशु का रूप ले लिया।"
+            ]
+          ],
+          "sfx": "magical shimmer",
+          "music": "choir soft"
+        },
+        {
+          "n": 25,
+          "shot": "CLOSE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{BABY_KRISHNA} lying on a soft cloth, opening his eyes and smiling, gentle glow",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "और देवकी की गोद में आ गए... नन्हे कन्हैया।"
+            ]
+          ],
+          "sfx": "baby coo",
+          "music": "lullaby flute"
+        },
+        {
+          "n": 26,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{DEVAKI} holding {BABY_KRISHNA} close, crying with joy, kissing his forehead",
+          "lines": [
+            [
+              "DEVAKI",
+              "खुशी के आँसुओं के साथ",
+              "मेरा लल्ला... मेरा कान्हा!"
+            ]
+          ],
+          "sfx": "",
+          "music": "lullaby flute"
+        },
+        {
+          "n": 27,
+          "shot": "CLOSE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{VASUDEVA} looking at {BABY_KRISHNA} with joy and folded hands, golden glow",
+          "lines": [
+            [
+              "NARRATOR",
+              "आनंदित",
+              "वसुदेव इतने खुश हुए कि उन्होंने मन ही मन ब्राह्मणों को दस हज़ार गायें दान कर दीं।"
+            ]
+          ],
+          "sfx": "soft cow bells",
+          "music": "lullaby flute"
+        }
+      ]
+    },
+    {
+      "title": "चमत्कार",
+      "shots": [
+        {
+          "n": 28,
+          "shot": "WIDE",
+          "move": "crane_down",
+          "anim": "full",
+          "visual": "peaceful village of Gokul at night, cowsheds and mud huts with small lamps",
+          "lines": [
+            [
+              "NARRATOR",
+              "कथावाचक",
+              "उसी समय... यमुना पार गोकुल में, नंद बाबा के घर, माता यशोदा ने एक कन्या को जन्म दिया।"
+            ]
+          ],
+          "sfx": "crickets, cow bells",
+          "music": "mystery theme"
+        },
+        {
+          "n": 29,
+          "shot": "CLOSE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{YASHODA} sleeping peacefully beside a glowing newborn baby girl",
+          "lines": [
+            [
+              "NARRATOR",
+              "रहस्यमय",
+              "वह कन्या कोई और नहीं... स्वयं योगमाया थीं। उन्होंने पूरे गोकुल को गहरी नींद में सुला दिया।"
+            ]
+          ],
+          "sfx": "soft chime",
+          "music": "mystery theme"
+        },
+        {
+          "n": 30,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "prison guards falling asleep against stone walls, spears slipping from their hands",
+          "lines": [
+            [
+              "NARRATOR",
+              "रहस्यमय",
+              "इधर मथुरा में... सारे पहरेदार गहरी नींद में सो गए।"
+            ]
+          ],
+          "sfx": "snoring, spear clatter",
+          "music": "mystery theme"
+        },
+        {
+          "n": 31,
+          "shot": "ECU",
+          "move": "static",
+          "anim": "full",
+          "visual": "iron chains on a man's wrists opening by themselves with golden sparks",
+          "lines": [
+            [
+              "NARRATOR",
+              "आश्चर्य से",
+              "वसुदेव की बेड़ियाँ... अपने आप खुल गईं!"
+            ]
+          ],
+          "sfx": "chains fall",
+          "music": "magic rise"
+        },
+        {
+          "n": 32,
+          "shot": "WIDE",
+          "move": "push_in",
+          "anim": "full",
+          "visual": "huge iron prison doors slowly opening by themselves, moonlight pouring in",
+          "lines": [
+            [
+              "NARRATOR",
+              "आश्चर्य से",
+              "कारागार के भारी लोहे के दरवाज़े... एक-एक करके अपने आप खुलते चले गए।"
+            ]
+          ],
+          "sfx": "creaking doors",
+          "music": "magic rise"
+        },
+        {
+          "n": 33,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{VASUDEVA} gently placing {BABY_KRISHNA} in a woven basket with soft cloth",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "वसुदेव ने कान्हा को एक टोकरी में लिटाया..."
+            ]
+          ],
+          "sfx": "",
+          "music": "lullaby flute"
+        },
+        {
+          "n": 34,
+          "shot": "TWO-SHOT",
+          "move": "static",
+          "anim": "full",
+          "visual": "{DEVAKI} touching {BABY_KRISHNA} in a basket one last time, tearful goodbye",
+          "lines": [
+            [
+              "DEVAKI",
+              "रोते हुए",
+              "जाओ मेरे लाल... जहाँ भी रहो, सुखी रहो।"
+            ]
+          ],
+          "sfx": "soft sobbing",
+          "music": "sad flute"
+        },
+        {
+          "n": 35,
+          "shot": "TRACKING",
+          "move": "tracking",
+          "anim": "full",
+          "visual": "{VASUDEVA} walking past sleeping guards carrying a basket on his head",
+          "lines": [
+            [
+              "NARRATOR",
+              "कथावाचक",
+              "और टोकरी सिर पर रखकर... सोते हुए पहरेदारों के बीच से बाहर निकल पड़े।"
+            ]
+          ],
+          "sfx": "footsteps, snoring",
+          "music": "tense strings soft"
+        }
+      ]
+    },
+    {
+      "title": "यमुना पार",
+      "shots": [
+        {
+          "n": 36,
+          "shot": "WIDE",
+          "move": "handheld",
+          "anim": "full",
+          "visual": "heavy rain and lightning storm over a dark ancient city at night",
+          "lines": [
+            [
+              "NARRATOR",
+              "गंभीर",
+              "बाहर भयंकर तूफ़ान था। बादल गरज रहे थे, मूसलाधार बारिश हो रही थी।"
+            ]
+          ],
+          "sfx": "thunder, heavy rain",
+          "music": "storm drums"
+        },
+        {
+          "n": 37,
+          "shot": "WIDE",
+          "move": "push_in",
+          "anim": "full",
+          "visual": "raging flooded river at midnight, huge waves, lightning flashes",
+          "lines": [
+            [
+              "NARRATOR",
+              "गंभीर",
+              "और सामने थी... उफनती हुई यमुना।"
+            ]
+          ],
+          "sfx": "roaring river",
+          "music": "storm drums"
+        },
+        {
+          "n": 38,
+          "shot": "CLOSE",
+          "move": "static",
+          "anim": "full",
+          "visual": "{VASUDEVA} at a river bank in pouring rain, determined face, basket on his head",
+          "lines": [
+            [
+              "VASUDEVA",
+              "दृढ़",
+              "हे प्रभु... अब आप ही रास्ता दिखाइए।"
+            ]
+          ],
+          "sfx": "rain, thunder",
+          "music": "storm drums"
+        },
+        {
+          "n": 39,
+          "shot": "MEDIUM",
+          "move": "tracking",
+          "anim": "full",
+          "visual": "{VASUDEVA} stepping into a flooded river carrying a basket on his head, rain",
+          "lines": [
+            [
+              "NARRATOR",
+              "कथावाचक",
+              "वसुदेव ने भगवान का नाम लिया... और नदी में उतर गए।"
+            ]
+          ],
+          "sfx": "splashing water",
+          "music": "rising strings"
+        },
+        {
+          "n": 40,
+          "shot": "MEDIUM",
+          "move": "handheld",
+          "anim": "full",
+          "visual": "{VASUDEVA} wading through a flooded river, water up to his chest, holding a basket high",
+          "lines": [
+            [
+              "NARRATOR",
+              "तनाव भरा",
+              "पानी कमर तक आया... फिर छाती तक। पर वसुदेव ने टोकरी को और ऊँचा उठा लिया।"
+            ]
+          ],
+          "sfx": "rushing water, rain",
+          "music": "storm drums"
+        },
+        {
+          "n": 41,
+          "shot": "LOW",
+          "move": "tilt_up",
+          "anim": "full",
+          "visual": "{SHESHNAG} rising behind a man in a river, spreading his hoods like an umbrella",
+          "lines": [
+            [
+              "NARRATOR",
+              "भव्य",
+              "तभी पीछे से प्रकट हुए... शेषनाग! उन्होंने अपने फन फैलाकर छतरी बना दी।"
+            ]
+          ],
+          "sfx": "serpent hiss, thunder",
+          "music": "choir peak"
+        },
+        {
+          "n": 42,
+          "shot": "CLOSE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{BABY_KRISHNA} sleeping safely in a basket under giant cobra hoods, rain all around",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "चारों ओर बारिश... पर कान्हा पर एक बूँद भी नहीं गिरी।"
+            ]
+          ],
+          "sfx": "muffled rain",
+          "music": "lullaby flute"
+        },
+        {
+          "n": 43,
+          "shot": "WIDE",
+          "move": "static",
+          "anim": "full",
+          "visual": "river water rising around a man carrying a basket under serpent hoods, lightning",
+          "lines": [
+            [
+              "NARRATOR",
+              "रहस्यमय",
+              "यमुना का पानी बढ़ता गया... मानो वह भी प्रभु के दर्शन करना चाहती हो।"
+            ]
+          ],
+          "sfx": "rushing water",
+          "music": "rising strings"
+        },
+        {
+          "n": 44,
+          "shot": "WIDE",
+          "move": "crane_up",
+          "anim": "full",
+          "visual": "a flooded river parting to make a path, a man walking through with a basket",
+          "lines": [
+            [
+              "NARRATOR",
+              "भव्य",
+              "और फिर... यमुना ने रास्ता दे दिया! जैसे कभी समुद्र ने श्रीराम को दिया था।"
+            ]
+          ],
+          "sfx": "water parting whoosh",
+          "music": "choir swell"
+        },
+        {
+          "n": 45,
+          "shot": "TRACKING",
+          "move": "tracking",
+          "anim": "full",
+          "visual": "{VASUDEVA} walking on a path between glowing walls of river water, serpent hoods above",
+          "lines": [],
+          "sfx": "rushing water",
+          "music": "flute main theme"
+        },
+        {
+          "n": 46,
+          "shot": "WIDE",
+          "move": "static",
+          "anim": "full",
+          "visual": "{VASUDEVA} reaching the far river bank, the storm calming, moonlight appearing",
+          "lines": [
+            [
+              "NARRATOR",
+              "राहत भरा",
+              "वसुदेव सुरक्षित दूसरे किनारे पहुँच गए।"
+            ]
+          ],
+          "sfx": "rain easing",
+          "music": "flute main theme"
+        },
+        {
+          "n": 47,
+          "shot": "CLOSE",
+          "move": "static",
+          "anim": "full",
+          "visual": "{VASUDEVA} looking back at a calm moonlit river with gratitude, folded hands",
+          "lines": [
+            [
+              "VASUDEVA",
+              "कृतज्ञ",
+              "धन्यवाद, यमुना मैया... धन्यवाद, शेषनाग देव।"
+            ]
+          ],
+          "sfx": "gentle water",
+          "music": "flute main theme"
+        }
+      ]
+    },
+    {
+      "title": "गोकुल",
+      "shots": [
+        {
+          "n": 48,
+          "shot": "WIDE",
+          "move": "drone_forward",
+          "anim": "full",
+          "visual": "sleeping village of Gokul in moonlight, cows resting, everything silent",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "गोकुल में सब सो रहे थे। गायें भी... ग्वाले भी।"
+            ]
+          ],
+          "sfx": "crickets",
+          "music": "night flute"
+        },
+        {
+          "n": 49,
+          "shot": "MEDIUM",
+          "move": "tracking",
+          "anim": "full",
+          "visual": "{VASUDEVA} quietly entering a village hut carrying a basket, small oil lamp",
+          "lines": [
+            [
+              "NARRATOR",
+              "कथावाचक",
+              "वसुदेव चुपचाप नंद बाबा के घर पहुँचे।"
+            ]
+          ],
+          "sfx": "door creak soft",
+          "music": "night flute"
+        },
+        {
+          "n": 50,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{VASUDEVA} placing {BABY_KRISHNA} beside a sleeping mother on a bed",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "उन्होंने कान्हा को यशोदा माँ के पास लिटा दिया..."
+            ]
+          ],
+          "sfx": "",
+          "music": "lullaby flute"
+        },
+        {
+          "n": 51,
+          "shot": "CLOSE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{VASUDEVA} gently lifting a glowing baby girl from a bed, moist eyes",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "और कन्या को उठाकर टोकरी में रख लिया।"
+            ]
+          ],
+          "sfx": "",
+          "music": "lullaby flute"
+        },
+        {
+          "n": 52,
+          "shot": "CLOSE",
+          "move": "static",
+          "anim": "full",
+          "visual": "{BABY_KRISHNA} sleeping beside {YASHODA}, moonlight on his smiling face",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "अब कान्हा का नया घर था... गोकुल।"
+            ]
+          ],
+          "sfx": "",
+          "music": "flute main theme soft"
+        },
+        {
+          "n": 53,
+          "shot": "MEDIUM",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{ROHINI} sleeping in a village hut beside a fair-skinned baby boy, moonlight",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "पास के घर में सो रही थीं रोहिणी माँ... और उनके पास, कान्हा के बड़े भाई — बलराम।"
+            ]
+          ],
+          "sfx": "crickets",
+          "music": "lullaby flute"
+        },
+        {
+          "n": 54,
+          "shot": "TRACKING",
+          "move": "tracking",
+          "anim": "full",
+          "visual": "{VASUDEVA} walking back through moonlit fields carrying a basket",
+          "lines": [
+            [
+              "NARRATOR",
+              "कथावाचक",
+              "वसुदेव उसी रास्ते से वापस मथुरा लौट आए।"
+            ]
+          ],
+          "sfx": "footsteps, crickets",
+          "music": "night flute"
+        },
+        {
+          "n": 55,
+          "shot": "ECU",
+          "move": "static",
+          "anim": "full",
+          "visual": "iron chains closing back around a man's wrists, prison doors shutting",
+          "lines": [
+            [
+              "NARRATOR",
+              "रहस्यमय",
+              "जैसे ही वे कारागार पहुँचे... दरवाज़े बंद हो गए, और बेड़ियाँ फिर से लग गईं।"
+            ]
+          ],
+          "sfx": "door slam, chains",
+          "music": "hit"
+        }
+      ]
+    },
+    {
+      "title": "योगमाया",
+      "shots": [
+        {
+          "n": 56,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "a baby girl crying in {DEVAKI} arms in a dark prison",
+          "lines": [
+            [
+              "NARRATOR",
+              "तनाव भरा",
+              "तभी कन्या रोने लगी।"
+            ]
+          ],
+          "sfx": "baby crying",
+          "music": "tense strings"
+        },
+        {
+          "n": 57,
+          "shot": "MEDIUM",
+          "move": "handheld",
+          "anim": "full",
+          "visual": "prison guards waking up startled, grabbing their spears",
+          "lines": [
+            [
+              "GUARD",
+              "घबराया हुआ",
+              "बच्चे के रोने की आवाज़! जल्दी, महाराज को खबर करो!"
+            ]
+          ],
+          "sfx": "spears, running",
+          "music": "tense drums"
+        },
+        {
+          "n": 58,
+          "shot": "TRACKING",
+          "move": "handheld",
+          "anim": "full",
+          "visual": "{KANSA} running through a dark palace corridor holding a sword, messy hair",
+          "lines": [
+            [
+              "NARRATOR",
+              "तनाव भरा",
+              "कंस नंगे पैर, तलवार लेकर दौड़ता हुआ आया।"
+            ]
+          ],
+          "sfx": "running footsteps",
+          "music": "villain drums"
+        },
+        {
+          "n": 59,
+          "shot": "CLOSE",
+          "move": "static",
+          "anim": "full",
+          "visual": "{DEVAKI} holding a baby girl protectively, pleading with tears",
+          "lines": [
+            [
+              "DEVAKI",
+              "गिड़गिड़ाते हुए",
+              "भैया! यह तो कन्या है... यह आपको क्या मारेगी? मेरी यह आखिरी संतान तो छोड़ दो!"
+            ]
+          ],
+          "sfx": "",
+          "music": "sad strings"
+        },
+        {
+          "n": 60,
+          "shot": "LOW",
+          "move": "push_in",
+          "anim": "full",
+          "visual": "{KANSA} looming in a prison doorway with cruel eyes, torchlight behind",
+          "lines": [
+            [
+              "KANSA",
+              "क्रूर",
+              "नहीं! आठवीं संतान... कोई भी हो, बचेगी नहीं!"
+            ]
+          ],
+          "sfx": "thunder",
+          "music": "villain drums"
+        },
+        {
+          "n": 61,
+          "shot": "MEDIUM",
+          "move": "handheld",
+          "anim": "full",
+          "visual": "a glowing baby girl slipping upward out of {KANSA} hands into the air",
+          "lines": [
+            [
+              "NARRATOR",
+              "आश्चर्य से",
+              "कंस ने कन्या को छीना... पर वह उसके हाथों से फिसलकर आकाश में उड़ गई!"
+            ]
+          ],
+          "sfx": "magical whoosh",
+          "music": "choir hit"
+        },
+        {
+          "n": 62,
+          "shot": "LOW",
+          "move": "crane_up",
+          "anim": "full",
+          "visual": "{YOGMAYA} appearing in the sky with eight arms holding weapons, glowing, fierce",
+          "lines": [
+            [
+              "NARRATOR",
+              "भव्य",
+              "और प्रकट हुईं... आठ भुजाओं वाली देवी योगमाया!"
+            ]
+          ],
+          "sfx": "thunder, bells",
+          "music": "goddess theme"
+        },
+        {
+          "n": 63,
+          "shot": "CLOSE",
+          "move": "push_in",
+          "anim": "full",
+          "visual": "{YOGMAYA} fierce face pointing downward, lightning behind her",
+          "lines": [
+            [
+              "YOGMAYA",
+              "गरजती हुई",
+              "अरे मूर्ख कंस! मुझे मारकर तुझे क्या मिलेगा? तुझे मारने वाला तो कहीं और जन्म ले चुका है! अब निर्दोषों को मत सता।"
+            ]
+          ],
+          "sfx": "echo, thunder",
+          "music": "goddess theme"
+        },
+        {
+          "n": 64,
+          "shot": "ECU",
+          "move": "static",
+          "anim": "full",
+          "visual": "{KANSA} face pale with fear, his sword falling from his hand",
+          "lines": [
+            [
+              "NARRATOR",
+              "धीमा",
+              "कंस के हाथ से तलवार गिर गई।"
+            ]
+          ],
+          "sfx": "metal clang",
+          "music": "silence"
+        },
+        {
+          "n": 65,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{KANSA} bowing guiltily before a couple and removing their chains",
+          "lines": [
+            [
+              "NARRATOR",
+              "कथावाचक",
+              "डर और पछतावे में कंस ने देवकी-वसुदेव की बेड़ियाँ खोल दीं।"
+            ],
+            [
+              "KANSA",
+              "पछतावे से",
+              "बहन, मुझे क्षमा कर दो... मैंने बहुत पाप किए हैं।"
+            ]
+          ],
+          "sfx": "chains fall",
+          "music": "sad strings"
+        },
+        {
+          "n": 66,
+          "shot": "TWO-SHOT",
+          "move": "static",
+          "anim": "full",
+          "visual": "{DEVAKI} and {VASUDEVA} calmly forgiving a remorseful king in a prison",
+          "lines": [
+            [
+              "VASUDEVA",
+              "शांत",
+              "राजन, जो हुआ, वह विधि का विधान था। अब अपने मन से डर निकाल दीजिए।"
+            ],
+            [
+              "NARRATOR",
+              "कथावाचक",
+              "देवकी और वसुदेव ने बड़े मन से कंस को क्षमा कर दिया।"
+            ]
+          ],
+          "sfx": "",
+          "music": "soft strings"
+        },
+        {
+          "n": 67,
+          "shot": "MEDIUM",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{KANSA} with sly ministers whispering in a dark council hall",
+          "lines": [
+            [
+              "NARRATOR",
+              "गंभीर",
+              "पर अगली सुबह, दुष्ट मंत्रियों की बातों में आकर... कंस फिर से क्रूर बन गया। अब उसकी नज़र थी... हर नवजात बालक पर।"
+            ]
+          ],
+          "sfx": "whispers",
+          "music": "villain drums"
+        }
+      ]
+    },
+    {
+      "title": "नंद उत्सव और तीन सीख",
+      "shots": [
+        {
+          "n": 68,
+          "shot": "WIDE",
+          "move": "crane_down",
+          "anim": "full",
+          "visual": "Gokul village at sunrise decorated with flowers and rangoli, people waking up",
+          "lines": [
+            [
+              "NARRATOR",
+              "आनंदित",
+              "उधर गोकुल में सुबह हुई... और खबर फैल गई — नंद बाबा के घर लल्ला हुआ है!"
+            ]
+          ],
+          "sfx": "rooster, cow bells",
+          "music": "festive flute"
+        },
+        {
+          "n": 69,
+          "shot": "CLOSE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{YASHODA} waking up and seeing {BABY_KRISHNA}, joyful tears",
+          "lines": [
+            [
+              "YASHODA",
+              "खुशी से",
+              "मेरा लल्ला! कितना सुंदर है... बिलकुल चाँद जैसा!"
+            ]
+          ],
+          "sfx": "baby giggle",
+          "music": "festive flute"
+        },
+        {
+          "n": 70,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{NANDA} laughing with joy and hugging villagers outside his house",
+          "lines": [
+            [
+              "NANDA",
+              "उत्साहित",
+              "आज मेरे घर बेटा हुआ है! सबको मिठाई बाँटो!"
+            ]
+          ],
+          "sfx": "cheering",
+          "music": "festive"
+        },
+        {
+          "n": 71,
+          "shot": "WIDE",
+          "move": "pan_right",
+          "anim": "full",
+          "visual": "villagers dancing joyfully, throwing yogurt and butter, colourful festival",
+          "lines": [
+            [
+              "VILLAGERS",
+              "गाते हुए",
+              "नंद के आनंद भयो... जय कन्हैया लाल की!"
+            ]
+          ],
+          "sfx": "dhol, cheering",
+          "music": "festive"
+        },
+        {
+          "n": 72,
+          "shot": "MEDIUM",
+          "move": "tracking",
+          "anim": "full",
+          "visual": "village women in colourful sarees carrying gifts and butter pots to a house",
+          "lines": [
+            [
+              "NARRATOR",
+              "आनंदित",
+              "गोपियाँ सज-धजकर उपहार लाईं। दही-माखन की होली हुई।"
+            ]
+          ],
+          "sfx": "bangles, laughter",
+          "music": "festive"
+        },
+        {
+          "n": 73,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{NANDA} giving decorated cows to priests who bless him",
+          "lines": [
+            [
+              "NARRATOR",
+              "आनंदित",
+              "नंद बाबा ने ब्राह्मणों को गायें दान कीं। पूरा गोकुल आनंद में डूब गया।"
+            ]
+          ],
+          "sfx": "cow moo, bells",
+          "music": "festive"
+        },
+        {
+          "n": 74,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{ROHINI} holding a baby boy and smiling among celebrating villagers",
+          "lines": [
+            [
+              "NARRATOR",
+              "आनंदित",
+              "रोहिणी माँ भी अपने लाल बलराम को लेकर उत्सव में आईं।"
+            ]
+          ],
+          "sfx": "laughter",
+          "music": "festive"
+        },
+        {
+          "n": 75,
+          "shot": "WIDE",
+          "move": "tracking",
+          "anim": "full",
+          "visual": "{NANDA} travelling on a bullock cart toward a city with baskets of gifts",
+          "lines": [
+            [
+              "NARRATOR",
+              "कथावाचक",
+              "कुछ दिन बाद नंद बाबा, कंस का वार्षिक कर चुकाने मथुरा गए।"
+            ]
+          ],
+          "sfx": "cart wheels, bells",
+          "music": "gentle theme"
+        },
+        {
+          "n": 76,
+          "shot": "TWO-SHOT",
+          "move": "static",
+          "anim": "full",
+          "visual": "{NANDA} and {VASUDEVA} embracing warmly like brothers in a city street",
+          "lines": [
+            [
+              "NARRATOR",
+              "कथावाचक",
+              "वहाँ उनकी भेंट हुई अपने प्रिय मित्र वसुदेव से।"
+            ],
+            [
+              "NANDA",
+              "प्रसन्न",
+              "वसुदेव भैया! बड़ी खुशखबरी है... मेरे घर लल्ला हुआ है!"
+            ]
+          ],
+          "sfx": "",
+          "music": "gentle theme"
+        },
+        {
+          "n": 77,
+          "shot": "CLOSE",
+          "move": "push_in",
+          "anim": "full",
+          "visual": "{VASUDEVA} smiling but worried, hand on his friend's shoulder",
+          "lines": [
+            [
+              "VASUDEVA",
+              "मुस्कुराते हुए, चिंतित",
+              "बहुत बधाई हो नंद भैया! पर अब देर मत कीजिए, जल्दी गोकुल लौट जाइए। वहाँ उत्पात होने वाले हैं।"
+            ]
+          ],
+          "sfx": "",
+          "music": "tense strings soft"
+        },
+        {
+          "n": 78,
+          "shot": "MEDIUM",
+          "move": "tracking",
+          "anim": "full",
+          "visual": "{NANDA} hurrying home on a bullock cart at dusk, worried face",
+          "lines": [
+            [
+              "NARRATOR",
+              "रहस्यमय",
+              "नंद बाबा चिंता में पड़ गए... और जल्दी-जल्दी गोकुल की ओर चल पड़े।"
+            ]
+          ],
+          "sfx": "cart wheels",
+          "music": "mystery theme"
+        },
+        {
+          "n": 79,
+          "shot": "CLOSE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{BABY_KRISHNA} smiling in a decorated wooden cradle, flowers around",
+          "lines": [
+            [
+              "NARRATOR",
+              "कोमल",
+              "और पालने में मुस्कुरा रहे थे... सारे जगत के पालनहार।"
+            ]
+          ],
+          "sfx": "cradle creak, giggle",
+          "music": "flute main theme"
+        },
+        {
+          "n": 80,
+          "shot": "WIDE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "iron chains breaking open with golden light in a dark prison",
+          "lines": [
+            [
+              "NARRATOR",
+              "प्रेरक",
+              "इस कथा की पहली सीख — भक्ति और विश्वास से हर बंधन टूट जाता है।"
+            ]
+          ],
+          "sfx": "",
+          "music": "inspiring flute"
+        },
+        {
+          "n": 81,
+          "shot": "MEDIUM",
+          "move": "static",
+          "anim": "full",
+          "visual": "{VASUDEVA} carrying a basket through a stormy river with courage",
+          "lines": [
+            [
+              "NARRATOR",
+              "प्रेरक",
+              "दूसरी सीख — कितना भी बड़ा तूफ़ान हो, अपना कर्तव्य निभाते रहो।"
+            ]
+          ],
+          "sfx": "",
+          "music": "inspiring flute"
+        },
+        {
+          "n": 82,
+          "shot": "CLOSE",
+          "move": "slow_zoom",
+          "anim": "full",
+          "visual": "{SHESHNAG} hoods protecting a baby in a basket from the rain",
+          "lines": [
+            [
+              "NARRATOR",
+              "प्रेरक",
+              "और तीसरी सीख — जो भगवान पर भरोसा रखता है, भगवान उसकी रक्षा ज़रूर करते हैं।"
+            ]
+          ],
+          "sfx": "",
+          "music": "inspiring flute"
+        },
+        {
+          "n": 83,
+          "shot": "WIDE",
+          "move": "push_in",
+          "anim": "full",
+          "visual": "a mysterious woman in a beautiful saree walking toward a village at dusk, dark shadow behind her",
+          "lines": [
+            [
+              "NARRATOR",
+              "रहस्यमय",
+              "अगले एपिसोड में... कंस भेजता है एक मायावी राक्षसी — पूतना!"
+            ]
+          ],
+          "sfx": "eerie wind",
+          "music": "teaser hit"
+        },
+        {
+          "n": 84,
+          "shot": "END",
+          "move": "static",
+          "anim": "motion",
+          "visual": "glowing peacock feather and golden flute on soft golden clouds, divine light",
+          "lines": [
+            [
+              "NARRATOR",
+              "आत्मीय",
+              "अगर आपको यह कथा अच्छी लगी, तो चैनल को सब्सक्राइब करें। बोलिए... जय श्री कृष्ण!"
+            ]
+          ],
+          "sfx": "conch",
+          "music": "flute main theme"
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "slug": "e2_s1_prakatya",
+      "hook": "जेल में प्रकट हुए भगवान",
+      "shots": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        23,
+        24,
+        25,
+        26
+      ],
+      "post": "जेल में प्रकट हुए भगवान ✨🙏 पूरी कथा YouTube पर! #Krishna #Janmashtami #जयश्रीकृष्ण"
+    },
+    {
+      "slug": "e2_s2_sheshnag_chhatri",
+      "hook": "शेषनाग बने छतरी",
+      "shots": [
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        44,
+        45,
+        46
+      ],
+      "post": "शेषनाग बने छतरी 🐍🌧️ पूरी कथा YouTube पर! #Krishna #Vasudeva #जयश्रीकृष्ण"
+    },
+    {
+      "slug": "e2_s3_yogmaya",
+      "hook": "कंस के हाथ से फिसल गई देवी!",
+      "shots": [
+        56,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "post": "कंस के हाथ से फिसल गई देवी! ⚡ पूरी कथा YouTube पर! #Krishna #Yogmaya #जयश्रीकृष्ण"
+    }
+  ]
+}

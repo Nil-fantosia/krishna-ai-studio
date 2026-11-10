@@ -16,9 +16,13 @@ Reference video: https://www.youtube.com/watch?v=E4QhenSrFTQ (Hidden Sanatan, Go
 music + SFX. Our v1 (Ken Burns over stills, single narrator) was rejected as not good enough.
 
 ## Approved plan (v2)
-1. **Screenplay** — DONE: `episodes/ep01_screenplay.json` (102 shots, 75 dialogue lines,
-   14 voices, ~8–10 min, Bhagavata Purana 10.1–10.5). Readable: `episodes/SCREENPLAY_EP01.md`
-   (regenerate with `python tools/screenplay_report.py episodes/ep01_screenplay.json`).
+1. **Screenplay** — DONE (rewritten 2026-11-10 for the new style reference
+   https://www.youtube.com/watch?v=AWUM2hSW6TI — Pixar-like 3D, narrator-led, "3 सीख" ending):
+   - Ep1 `episodes/ep01_screenplay.json` "भगवान क्यों आए?" — 82 shots, ~9.5 min, Bhagavata 10.1–10.2
+   - Ep2 `episodes/ep02_screenplay.json` "श्री कृष्ण जन्म लीला" — 84 shots, ~9 min, Bhagavata 10.3–10.5
+   - Each has 3 Insta/FB/YT shorts under the `shorts` key (hook, shot list, post text).
+   - Readable: `episodes/SCREENPLAY_EP01.md` / `_EP02.md` (`python tools/screenplay_report.py <json>`).
+   - Old 102-shot combined draft archived in `episodes/archive/`.
 2. **Character lock** — IN PROGRESS: `tools/character_sheets.py` makes 4 design options each for
    BABY_KRISHNA, KANSA, VASUDEVA, DEVAKI (DreamShaper XL Lightning). **User must pick one per
    character** → save as `output/characters/<NAME>/chosen.png` (these are committed to git).
@@ -28,6 +32,27 @@ music + SFX. Our v1 (Ken Burns over stills, single narrator) was rejected as not
    per-character descriptions in `config/voices.json`).
 5. **Finish** — TODO: full v2 episode renderer (stills → animate → voices → music/SFX →
    effects/grade → subtitles), music via ACE-Step (Apache 2.0), RIFE interpolation, Real-ESRGAN.
+
+## New direction (2026-11-10): multi-agent AI automation, built from scratch to learn
+Owner's goal: a niche-agnostic system — Director (trends → ideas → scripts) → Producer (video, shorts)
+→ SEO (titles, tags, timing) → owner approval → Publisher (calendar, YouTube/Instagram/Facebook upload)
+→ Analyst (metrics → lessons → back to Director), with shared RAG memory. Hindu mythology is niche #1.
+- **Phase 1 DONE:** Ollama 0.40.16 + `qwen3:8b`; `ai/llm.py` (client from scratch, structured JSON),
+  `ai/director.py` (brainstorm → critic → writer → self-check, quality gate), `config/niches.json`.
+  Notes + results: `docs/learn/PHASE1_LLM_AND_FIRST_AGENT.md`. Finding: architecture works, but the 8B
+  model invents scripture details and writes weak Hindi → gate refuses.
+- **Phase 2 DONE:** RAG from scratch — `ai/rag/ingest.py` (Gutenberg Ramayana, Mahabharata, Vishnu
+  Purana → 13,674 cited chunks, bge-m3 embeddings via Ollama), `ai/rag/store.py` (cosine + BM25 + RRF),
+  grounded Director (quote-checked ideas, critic vs passage, English-first → Hindi). Faithfulness 9/10
+  vs ≤6 before. Weakest link now: Hindi translation quality. Notes: `docs/learn/PHASE2_RAG.md`.
+  Rebuild index on a new PC: `python -m ai.rag.ingest --download` (`data/` is git-ignored).
+- Channels decided: `config/channels.json` — `hi_mythology` active, `en_mythology` in 1-2 months.
+- **Next:** Hindi-quality eval harness (8B vs bigger models vs IndicTrans2), then Phase 3 (trend data
+  via YouTube Data API + SEO agent).
+- Video: Wan 2.2 5B ran in 8 GB mode but ~81 s/step (~1 h per clip) → model **deleted** 2026-11-10
+  (32 GB) to clean up; re-download only on a 12 GB+ GPU or to try a Q8 GGUF build.
+- Character sheets (11 × 4, Pixar style) in `output/characters/`; Kansa good, Baby Krishna not blue,
+  Vishnu not four-armed → prompt weighting / LoRA later.
 
 ## Next steps
 - [ ] `ai4bharat/indic-parler-tts` is a **gated** Hugging Face model: owner accepts its terms on

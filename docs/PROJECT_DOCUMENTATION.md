@@ -56,7 +56,7 @@ The owner **rejected v1** (Ken Burns zoom over still images + one narrator) as n
 | Part | Status |
 |---|---|
 | v1 pipeline (stills + edge-tts + Ken Burns + Shorts + SEO) | ✅ Working, tested: 4:26 1080p episode + 3 Shorts + thumbnail + metadata |
-| Ep 1 screenplay v2 (102 shots, 75 lines, 14 voices) | ✅ Done — `episodes/ep01_screenplay.json` |
+| Ep 1 + Ep 2 screenplays (82 + 84 shots, ~10 min each, 3 shorts each) | ✅ Done — `episodes/ep01_screenplay.json`, `ep02_screenplay.json` |
 | Character design sheets (4 chars × 4 options) | 🔄 Generating on laptop; **owner must pick one per character** |
 | Shot stills with identity lock (SDXL + IP-Adapter) | 📝 Code written, not tested |
 | Animation (Wan 2.2 image-to-video) | 📝 Code written, not tested — needs 12 GB+ GPU |
@@ -105,8 +105,10 @@ krishna-ai-studio/
 │   └── hardware_profiles.json  model/settings per GPU class
 ├── episodes/
 │   ├── ep01_krishna_janm.json  v1 script (12 scenes, narration only)
-│   ├── ep01_screenplay.json    v2 screenplay (102 shots)  ← current
-│   └── SCREENPLAY_EP01.md      readable version (generated)
+│   ├── ep01_screenplay.json    Ep1 "भगवान क्यों आए?" (82 shots)  ← current
+│   ├── ep02_screenplay.json    Ep2 "श्री कृष्ण जन्म लीला" (84 shots)
+│   ├── SCREENPLAY_EP0N.md      readable versions (generated)
+│   └── archive/                old 102-shot combined draft
 ├── studio/
 │   ├── stills.py  animate.py  voices.py        v2 engines
 │   ├── images.py  local_images.py  voice.py     v1 image/TTS

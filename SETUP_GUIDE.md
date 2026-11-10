@@ -60,7 +60,7 @@ Activate the venv first: `..\venv\Scripts\activate` (Windows) or `source ../venv
 
 ```
 config/        series_bible.json · characters.json · voices.json · hardware_profiles.json
-episodes/      ep01_screenplay.json (102 shots) · SCREENPLAY_EP01.md (readable)
+episodes/      ep01_screenplay.json · ep02_screenplay.json · SCREENPLAY_EP0N.md (readable)
 studio/        stills.py (SDXL+IP-Adapter) · animate.py (Wan 2.2) · voices.py (Indic Parler-TTS)
                assemble.py · subtitles.py · shorts.py · seo.py   (v1 pipeline, FFmpeg)
 tools/         gpu_check · download_models · character_sheets · test_shots · screenplay_report

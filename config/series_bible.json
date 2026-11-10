@@ -11,11 +11,17 @@
     "pitch": "-2Hz"
   },
 
-  "visual_style": "cinematic 3D animated film still, ancient India, divine golden light, rich colors, highly detailed",
+  "visual_style": "Pixar style 3D animated movie still, cute stylized characters, big expressive eyes, soft warm lighting, vibrant colors, ancient India",
   "negative_style": "no text",
 
   "characters": {
-    "BABY_KRISHNA": "a glowing blue-skinned newborn baby in yellow silk",
+    "BABY_KRISHNA": "cute chubby blue-skinned baby Krishna in yellow silk, glowing",
+    "BHUMI": "Bhumi Devi as a gentle white divine cow with golden ornaments",
+    "BRAHMA": "four-headed Lord Brahma with white beard and golden crown",
+    "SHIVA": "Lord Shiva with blue throat, matted hair, crescent moon and trident",
+    "NARADA": "sage Narada with white beard and saffron robes holding a veena",
+    "UGRASENA": "old King Ugrasena with long white beard and simple crown",
+    "ROHINI": "Rohini, a kind village woman in green saree",
     "VISHNU": "four-armed blue-skinned Lord Vishnu with conch, discus, mace and lotus, golden crown",
     "VASUDEVA": "bearded man Vasudeva in white dhoti",
     "DEVAKI": "Devaki, a gentle woman in red saree",

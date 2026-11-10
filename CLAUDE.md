@@ -8,7 +8,9 @@ Portfolio project for the owner's AI-dev career; later a SaaS. **Budget ₹0** �
 2. [`docs/PROJECT_DOCUMENTATION.md`](docs/PROJECT_DOCUMENTATION.md) — full project info, architecture, formats, roadmap, rules
 
 ## Quick facts
-- Current episode: `episodes/ep01_screenplay.json` (screenplay-v2, 102 shots). Quality bar: https://www.youtube.com/watch?v=E4QhenSrFTQ
+- Current episodes: `episodes/ep01_screenplay.json` (why Krishna came, 82 shots) and `episodes/ep02_screenplay.json`
+  (birth leela, 84 shots), ~10 min each, 3 Insta/FB shorts each (`shorts` key). Plan: `episodes/PLAN_EP01_EP02.md`.
+  Style reference: https://www.youtube.com/watch?v=AWUM2hSW6TI (Pixar-like 3D, narrator-led, "3 सीख" ending)
 - Engines: `studio/stills.py` (SDXL + IP-Adapter), `studio/animate.py` (Wan 2.2 I2V), `studio/voices.py` (Indic Parler-TTS)
 - v1 renderer `run_episode.py` works (still images + edge-tts); v2 renderer `run_episode_v2.py` is TODO
 - Venv at `../venv`, models at `../.cache/hf` (set via `HF_HOME` in code), outputs in `output/` (git-ignored)
@@ -20,6 +22,11 @@ python tools/character_sheets.py                # character design options
 python tools/test_shots.py                      # benchmark hero shots 21 57 68
 python tools/screenplay_report.py episodes/ep01_screenplay.json
 python run_episode.py episodes/ep01_krishna_janm.json   # v1 draft
+
+# AI agents (needs Ollama with qwen3:8b + bge-m3) — learning notes in docs/learn/
+python -m ai.rag.ingest --download              # build scripture RAG index into data/ (git-ignored)
+python -m ai.rag.store "query"                  # try the hybrid search
+python -m ai.director [--topic "..."]           # Director agent → output/director/*.json
 ```
 Setup on a new PC: `setup/setup_windows.ps1` or `setup/setup_linux.sh` (see SETUP_GUIDE.md).
 

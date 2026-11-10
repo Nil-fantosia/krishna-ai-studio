@@ -12,6 +12,17 @@
     "offload": "model"
   },
 
+  "gpu_8gb": {
+    "min_vram_gb": 7.5, "min_ram_gb": 24,
+    "examples": "RTX 2070/2080 Super, RTX 3060 Ti/3070, RTX 4060 — slow: weights stream from RAM",
+    "image_model": "Lykon/dreamshaper-xl-lightning",
+    "image": {"width": 1344, "height": 768, "steps": 6, "guidance": 2.0},
+    "video_model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "video": {"max_area": 901120, "num_frames": 121, "fps": 24, "steps": 40, "guidance": 5.0},
+    "voice_model": "ai4bharat/indic-parler-tts",
+    "offload": "group"
+  },
+
   "gpu_12_16gb": {
     "min_vram_gb": 11, "min_ram_gb": 32,
     "examples": "RTX 3080 12GB, RTX 4070 Ti / 4070 Ti Super, RTX 4080, RTX 5070 Ti, RTX A4000",
