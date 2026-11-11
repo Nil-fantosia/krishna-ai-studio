@@ -41,6 +41,25 @@ Add `-SkipVideoModel` / `--skip-video` to skip the huge video model on a first t
 | `gpu_24gb` | 24 GB | Wan 2.2 I2V-A14B, 480p |
 | `gpu_48gb_plus` | 40 GB+ | Wan 2.2 I2V-A14B, 720p |
 
+## 2b. AI agents setup (Director, SEO, Producer, Dashboard)
+
+1. **Ollama** (runs the local AI): `winget install Ollama.Ollama`, then
+   `ollama pull qwen3:8b` (writer, ~5 GB) and `ollama pull bge-m3` (search, ~1.2 GB).
+2. **Hugging Face login** (Hindi voice + Hindi translator are gated, free):
+   accept the terms on `ai4bharat/indic-parler-tts` and `ai4bharat/indictrans2-en-indic-1B`,
+   create a Read token, then run `..\venv\Scripts\hf.exe auth login` (paste with right-click).
+3. **Scripture search index** (once, ~25 min): `python -m ai.rag.ingest --download`
+4. **YouTube API key** (read-only, for trends + channel coach): Google Cloud → enable
+   *YouTube Data API v3* → Credentials → API key → restrict it → put one line in `.env`:
+   `YOUTUBE_API_KEY=...` (the `.env` file is never uploaded to GitHub).
+5. **Uploading to a channel** (OAuth): Google Cloud → OAuth consent screen (add the channel's
+   Gmail as test user) → OAuth client ID → *Desktop app* → save as `client_secret.json`, then
+   `python -m ai.platforms.youtube login` and click Allow with the channel account.
+6. **Dashboard**: `python -m ai.dashboard` → open the printed link (with `?pin=`) on PC or phone.
+
+Daily flow: `python -m ai.trends` → `python -m ai.director` → `python -m ai.seo` →
+`python -m ai.producer` → approve in the dashboard → `python -m ai.platforms.youtube upload output/shorts/<id>`.
+
 ## 3. Morning test plan (on the big machine)
 
 Activate the venv first: `..\venv\Scripts\activate` (Windows) or `source ../venv/bin/activate`.

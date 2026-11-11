@@ -4,6 +4,7 @@ AI pipeline for a cinematic **Hindi animated series on Lord Krishna** (YouTube +
 Portfolio project for the owner's AI-dev career; later a SaaS. **Budget ₹0** — local open-source models only.
 
 **Read before any work:**
+0. [`REPORT.md`](REPORT.md) — short status for whichever PC you are on (office or home)
 1. [`HANDOFF.md`](HANDOFF.md) — live status and next steps
 2. [`docs/PROJECT_DOCUMENTATION.md`](docs/PROJECT_DOCUMENTATION.md) — full project info, architecture, formats, roadmap, rules
 
@@ -42,4 +43,7 @@ Setup on a new PC: `setup/setup_windows.ps1` or `setup/setup_linux.sh` (see SETU
 - Hindi subtitles: FFmpeg `ass` filter + font "Nirmala UI" (never Pillow for Devanagari). Final video `yuv420p`.
 - Windows: keep paths short. Never commit `output/` (except `output/characters/*/chosen.png`), models or venv.
 - At the end of a session update `HANDOFF.md`; commit + push to `origin main` when the owner asks.
+- **Before EVERY push, update `REPORT.md`** (status table, decisions, next steps, what is not in git) —
+  the owner works on two PCs (office + home) and reads REPORT.md first on whichever PC they open.
+- Money: never pay or start a subscription; the owner approves every payment (see REPORT.md "Decisions").
 - Owner writes in simple English/Hinglish — reply simply with clear steps.

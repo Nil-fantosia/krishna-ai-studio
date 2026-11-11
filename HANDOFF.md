@@ -71,7 +71,31 @@ Owner's goal: a niche-agnostic system — Director (trends → ideas → scripts
   character per shot, name→fixed adult design via bible `aliases`). Notes: `docs/learn/PHASE4_PRODUCER.md`.
   First Shorts: Ganga (Mahabharata) v3 + Hanuman/Mainaka. No music yet.
 
-## Phase 5 plan (start next session) — approval + auto-posting
+## Phase 5 status (2026-11-11)
+- Brand decided: **MythoLogic** (umbrella: stories, rahasya, science/history angles). Owner created a new
+  dedicated Gmail + 2SV + YouTube Brand channel. Studio-wide Google Cloud project stays on the owner's
+  personal account (API key there). Hindi first; English later via YouTube multi-language audio on the
+  SAME channel; playlists by topic.
+- Built: `ai/approve.py` (phone review page, PIN, tested) and `ai/platforms/youtube.py` (OAuth+PKCE from
+  scratch, resumable upload, captions, scheduling; untested until `client_secret.json` exists).
+  Notes: `docs/learn/PHASE5_PUBLISHING.md`.
+- **Waiting on owner:** OAuth consent screen (External, MythoLogic Gmail as test user) + OAuth client
+  "Desktop app" in the studio project → `client_secret.json` in project root. Then
+  `python -m ai.platforms.youtube login` with the MythoLogic account.
+- YouTube OAuth connected to **MythoLogic** (@mythologicdecoded, UCTnl6Y0io_rX4hAsqmeHR_w); token in
+  `data/secrets/` (git-ignored). Upload NOT tested: owner rated the 2 Shorts 2/10 → publishing paused
+  until a quality sprint reaches ≥7/10 (story template, FLUX + Art-Director image check, Chatterbox voice,
+  music/SFX, 2.5D parallax; then free-trial tests of Kling/Hailuo/ElevenLabs + optional ~₹500 GPU test).
+- Budget rules (owner, 2026-11-11): small budget OK; approval before ANY payment; NO subscriptions /
+  auto-renew; free trials first; cap ₹5,000 for the first 3 months. Free tiers of Kling/Hailuo/ElevenLabs
+  are not licensed for commercial use (testing only).
+- **Studio dashboard built** (owner's SaaS idea): `python -m ai.dashboard` — channel switcher, Overview,
+  Content/approval, Coach (any channel's public data → report), Assistant chatbot (install help + channel
+  advice, local LLM). Demo lead: `lead_rojjekkahani`. Notes in `docs/learn/PHASE5_PUBLISHING.md`.
+- Still to build: calendar/queue, Instagram + Facebook agents (needs Page + IG Professional + Meta app),
+  apply for YouTube API audit (uploads are private-locked until then).
+
+## Phase 5 plan (original) — approval + auto-posting
 Owner does at home (message given 2026-11-10): business Google account + 2-Step Verification, YouTube
 Brand channel, Google Cloud OAuth **Desktop** client JSON (secret — bring on USB, put in project root as
 `client_secret.json`, git-ignore it), Instagram Professional account linked to a Facebook Page,

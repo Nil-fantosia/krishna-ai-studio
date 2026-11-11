@@ -1,6 +1,9 @@
 {
   "_note": "One AI engine, several channels. A channel = niche + language + audience region + posting times. Agents read this. Owner decision 2026-11-10: Hindi channel first, English channel 1-2 months later with proven stories.",
   "hi_mythology": {
+    "display_name": "MythoLogic",
+    "owner": "studio",
+    "youtube_channel_id": "UCTnl6Y0io_rX4hAsqmeHR_w",
     "status": "active",
     "niche": "hindu_mythology",
     "language": "hi",
@@ -8,22 +11,43 @@
     "translator": "indictrans2-1B+postedit",
     "region": "IN",
     "audience": "India and Hindi-speaking diaspora",
-    "post_times_local": ["12:00", "19:00", "21:00"],
+    "post_times_local": [
+      "12:00",
+      "19:00",
+      "21:00"
+    ],
     "timezone": "Asia/Kolkata",
     "long_videos_per_week": 2,
     "shorts_per_day": 1
   },
   "en_mythology": {
+    "display_name": "MythoLogic (English audio)",
+    "owner": "studio",
     "status": "planned",
     "niche": "hindu_mythology",
     "language": "en",
     "language_name": "English",
     "region": "US",
     "audience": "Indian diaspora and Western viewers curious about Indian mythology (US, UK, Canada, Australia)",
-    "post_times_local": ["12:00", "18:00"],
+    "post_times_local": [
+      "12:00",
+      "18:00"
+    ],
     "timezone": "America/New_York",
     "long_videos_per_week": 2,
     "shorts_per_day": 1,
     "later": "add Greek / Norse / Egyptian myths from public-domain texts"
+  },
+  "lead_rojjekkahani": {
+    "display_name": "रोज एक कहानी",
+    "owner": "prospect",
+    "youtube_channel_id": "UC5XRwWyzqWK7pU3tlcGhP8Q",
+    "status": "lead",
+    "niche": "hindu_mythology",
+    "language": "hi",
+    "language_name": "Hindi (Devanagari)",
+    "region": "US",
+    "timezone": "Asia/Kolkata",
+    "audience": ""
   }
 }
