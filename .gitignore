@@ -17,3 +17,7 @@ venv/
 
 # RAG data (downloaded texts + built index; rebuild with python -m ai.rag.ingest)
 data/
+
+# OAuth secrets / tokens (Phase 5)
+client_secret*.json
+token*.json

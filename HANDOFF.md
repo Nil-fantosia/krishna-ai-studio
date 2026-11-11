@@ -64,8 +64,26 @@ Owner's goal: a niche-agnostic system — Director (trends → ideas → scripts
   Fact-Checker agent, family-safe filter. Notes: `docs/learn/PHASE3_TRENDS_SEO.md`.
   Findings: 83% of top niche videos are Shorts; Hanuman > Shiv–Parvati > Ramayan > Mahabharat.
 - Gaps: no Shiva Purana / Bhagavata text; on-screen hook should come from SEO `cover_text`.
-- **Next: Phase 4 — Producer agent:** script + SEO → Pixar-style stills (9:16) → Hindi narration
-  (Parler, map Hindi tones to English) → subtitles (ass, Nirmala UI) → music → first real Short.
+- **Phase 4 DONE:** `ai/producer.py` — Director run → 9:16 stills (SDXL) → Hindi narrator (Parler) →
+  Ken Burns → Hindi subtitles → `output/shorts/<run>/short.mp4` + `cover.jpg` + `captions.srt` +
+  `post.json` (status `waiting_for_approval`). ~7 min per 50 s Short. `ai/safety.py`: every image
+  NSFW-checked (v2 had a merged topless Shiva/Ganga figure — deleted; fixes: modesty negatives, one
+  character per shot, name→fixed adult design via bible `aliases`). Notes: `docs/learn/PHASE4_PRODUCER.md`.
+  First Shorts: Ganga (Mahabharata) v3 + Hanuman/Mainaka. No music yet.
+
+## Phase 5 plan (start next session) — approval + auto-posting
+Owner does at home (message given 2026-11-10): business Google account + 2-Step Verification, YouTube
+Brand channel, Google Cloud OAuth **Desktop** client JSON (secret — bring on USB, put in project root as
+`client_secret.json`, git-ignore it), Instagram Professional account linked to a Facebook Page,
+Meta developer app (Business type), channel name options, OK on 1 Short/day.
+Build:
+1. `ai/approve.py` — local web review page (phone on same Wi-Fi): video + texts, Approve / Reject / edit.
+2. `ai/platforms/youtube.py` — OAuth (token cached, git-ignored), resumable upload, `publishAt` schedule,
+   captions.srt upload. New API projects upload as private until Google's audit → apply early.
+3. `ai/platforms/instagram.py`, `facebook.py` — Graph API Reels publishing (needs Page token in `.env`).
+4. `ai/calendar.py` — queue of approved posts, best hours from trends (7–9 AM / 1 PM IST), 1 Short/day.
+Also before launch: move YouTube API key to the business account; add `client_secret*.json`,
+`token*.json` to `.gitignore`.
 - Video: Wan 2.2 5B ran in 8 GB mode but ~81 s/step (~1 h per clip) → model **deleted** 2026-11-10
   (32 GB) to clean up; re-download only on a 12 GB+ GPU or to try a Q8 GGUF build.
 - Character sheets (11 × 4, Pixar style) in `output/characters/`; Kansa good, Baby Krishna not blue,

@@ -2,46 +2,156 @@
   "series_title": "श्री कृष्ण लीला | AI एनिमेटेड सीरीज़",
   "series_title_en": "Shri Krishna Leela - Animated Series",
   "language": "hi",
-  "source_texts": ["श्रीमद्भागवत पुराण (दशम स्कंध)", "महाभारत", "हरिवंश पुराण"],
-
+  "source_texts": [
+    "श्रीमद्भागवत पुराण (दशम स्कंध)",
+    "महाभारत",
+    "हरिवंश पुराण"
+  ],
   "voice": {
     "narrator": "hi-IN-MadhurNeural",
     "narrator_female": "hi-IN-SwaraNeural",
     "rate": "-8%",
     "pitch": "-2Hz"
   },
-
-  "visual_style": "Pixar style 3D animated movie still, cute stylized characters, big expressive eyes, soft warm lighting, vibrant colors, ancient India",
+  "visual_style": "Pixar style 3D animated movie still, expressive faces, soft warm cinematic lighting, vibrant colors, ancient India",
   "negative_style": "no text",
-
   "characters": {
     "BABY_KRISHNA": "cute chubby blue-skinned baby Krishna in yellow silk, glowing",
     "BHUMI": "Bhumi Devi as a gentle white divine cow with golden ornaments",
-    "BRAHMA": "four-headed Lord Brahma with white beard and golden crown",
-    "SHIVA": "Lord Shiva with blue throat, matted hair, crescent moon and trident",
+    "BRAHMA": "old four-faced Lord Brahma, white beard, golden crown",
+    "SHIVA": "adult Lord Shiva, blue skin, matted hair bun with crescent moon, snake on neck, trident",
     "NARADA": "sage Narada with white beard and saffron robes holding a veena",
     "UGRASENA": "old King Ugrasena with long white beard and simple crown",
     "ROHINI": "Rohini, a kind village woman in green saree",
-    "VISHNU": "four-armed blue-skinned Lord Vishnu with conch, discus, mace and lotus, golden crown",
+    "VISHNU": "adult four-armed Lord Vishnu, blue skin, conch, discus, mace, lotus, golden crown",
     "VASUDEVA": "bearded man Vasudeva in white dhoti",
     "DEVAKI": "Devaki, a gentle woman in red saree",
     "KANSA": "evil King Kansa with curled black moustache, golden crown, purple robes",
     "YASHODA": "Yashoda, a village mother in yellow saree",
     "NANDA": "white-bearded cowherd chief Nanda in orange shawl",
     "YOGMAYA": "eight-armed goddess Yogmaya in red saree",
-    "SHESHNAG": "giant many-headed divine cobra Sheshnag"
+    "SHESHNAG": "giant many-headed divine cobra Sheshnag",
+    "PARVATI": "adult goddess Parvati in red saree with golden jewellery",
+    "GANGA": "adult river goddess Ganga, graceful woman made of flowing water",
+    "BHAGIRATHA": "adult King Bhagiratha, bearded ascetic king in saffron robes",
+    "HANUMAN": "strong adult Hanuman, monkey-faced god, orange fur, golden mace and crown",
+    "RAMA": "adult Lord Rama, blue skin, bow and arrows, yellow dhoti, golden crown",
+    "SITA": "adult Sita in simple yellow saree, gentle face",
+    "LAKSHMANA": "adult Lakshmana, fair warrior with bow, golden crown",
+    "RAVANA": "ten-headed demon king Ravana, golden armour, dark crown",
+    "SUGRIVA": "adult monkey king Sugriva with crown",
+    "KRISHNA": "young adult Lord Krishna, blue skin, peacock feather crown, flute, yellow dhoti"
   },
-
   "brand": {
     "cta_hi": "अगर आपको यह कथा अच्छी लगी तो चैनल को सब्सक्राइब करें और अगला एपिसोड ज़रूर देखें। जय श्री कृष्ण!",
-    "hashtags": ["#Krishna", "#KrishnaLeela", "#HinduMythology", "#जयश्रीकृष्ण", "#Bhagavatam", "#Animation"],
-    "base_tags": ["krishna", "shri krishna", "krishna leela", "krishna story in hindi", "hindu mythology", "bhagavat katha", "krishna animation", "कृष्ण लीला", "श्री कृष्ण कथा"]
+    "hashtags": [
+      "#Krishna",
+      "#KrishnaLeela",
+      "#HinduMythology",
+      "#जयश्रीकृष्ण",
+      "#Bhagavatam",
+      "#Animation"
+    ],
+    "base_tags": [
+      "krishna",
+      "shri krishna",
+      "krishna leela",
+      "krishna story in hindi",
+      "hindu mythology",
+      "bhagavat katha",
+      "krishna animation",
+      "कृष्ण लीला",
+      "श्री कृष्ण कथा"
+    ]
   },
-
   "video": {
     "width": 1920,
     "height": 1080,
     "fps": 30,
     "scene_tail_seconds": 0.7
+  },
+  "aliases": {
+    "SHIVA": [
+      "Lord Shiva",
+      "Shiva",
+      "Siva",
+      "Mahadeva",
+      "Mahadev",
+      "Shankar",
+      "Rudra"
+    ],
+    "PARVATI": [
+      "Parvati",
+      "Uma"
+    ],
+    "GANGA": [
+      "goddess Ganga",
+      "Ganga",
+      "Ganges"
+    ],
+    "BHAGIRATHA": [
+      "King Bhagiratha",
+      "Bhagiratha",
+      "Bhagirath"
+    ],
+    "HANUMAN": [
+      "Hanuman",
+      "Hanumana",
+      "Anjaneya",
+      "Maruti"
+    ],
+    "RAMA": [
+      "Lord Rama",
+      "Rama",
+      "Ram",
+      "Raghava"
+    ],
+    "SITA": [
+      "Sita",
+      "Janaki",
+      "Vaidehi"
+    ],
+    "LAKSHMANA": [
+      "Lakshmana",
+      "Lakshman"
+    ],
+    "RAVANA": [
+      "Ravana",
+      "Ravan",
+      "Dashanan"
+    ],
+    "SUGRIVA": [
+      "Sugriva",
+      "Sugreeva"
+    ],
+    "KRISHNA": [
+      "Lord Krishna",
+      "Krishna"
+    ],
+    "VISHNU": [
+      "Lord Vishnu",
+      "Vishnu",
+      "Narayana"
+    ],
+    "BRAHMA": [
+      "Lord Brahma",
+      "Brahma"
+    ],
+    "NARADA": [
+      "Narada"
+    ],
+    "KANSA": [
+      "Kansa",
+      "Kamsa"
+    ],
+    "DEVAKI": [
+      "Devaki"
+    ],
+    "VASUDEVA": [
+      "Vasudeva"
+    ],
+    "YASHODA": [
+      "Yashoda"
+    ]
   }
 }

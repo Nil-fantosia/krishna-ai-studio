@@ -14,8 +14,9 @@ ROOT = Path(__file__).resolve().parents[1]
 os.environ.setdefault("HF_HOME", str(ROOT.parent / ".cache" / "hf"))
 os.environ.setdefault("HF_TOKEN_PATH", str(Path.home() / ".cache" / "huggingface" / "token"))  # token from `hf auth login`
 
-NEG = ("text, watermark, logo, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, "
-       "duplicate faces, ugly, photo, realistic")
+NEG = ("nude, naked, nsfw, topless, nipples, cleavage, revealing clothes, lingerie, sexy, "  # always: family channel
+       "text, watermark, logo, blurry, lowres, deformed, extra limbs, extra fingers, bad hands, "
+       "duplicate faces, merged bodies, ugly, photo, realistic")
 FRAMING = {"WIDE": "wide establishing shot", "AERIAL": "aerial view", "MEDIUM": "medium shot",
            "CLOSE": "close-up shot", "ECU": "extreme close-up", "LOW": "low angle shot",
            "HIGH": "high angle shot", "OTS": "over-the-shoulder shot", "TWO-SHOT": "two-shot",
@@ -53,7 +54,7 @@ class StillGenerator:
         framing = FRAMING.get(shot["shot"], "")
         return f"{framing + ', ' if framing else ''}{body}. {self.bible['visual_style']}"
 
-    def generate(self, shot: dict, out: Path, seed: int, ip_scale: float = 0.55) -> Path:
+    def generate(self, shot: dict, out: Path, seed: int, ip_scale: float = 0.55, extra_neg: str = "") -> Path:
         if out.exists():
             log(f"still cached: {out.name}")
             return out
@@ -63,7 +64,8 @@ class StillGenerator:
             from PIL import Image
             ref = Image.new("RGB", (224, 224), (128, 128, 128))
         g = self.torch.Generator("cpu").manual_seed(seed)
-        img = self.pipe(prompt=self.prompt(shot), negative_prompt=NEG, ip_adapter_image=ref,
+        img = self.pipe(prompt=self.prompt(shot), negative_prompt=NEG + (", " + extra_neg if extra_neg else ""),
+                        ip_adapter_image=ref,
                         num_inference_steps=self.cfg["steps"], guidance_scale=self.cfg["guidance"],
                         width=self.cfg["width"], height=self.cfg["height"], generator=g).images[0]
         img.save(out)
