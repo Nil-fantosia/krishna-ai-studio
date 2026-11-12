@@ -92,6 +92,11 @@ Owner's goal: a niche-agnostic system — Director (trends → ideas → scripts
 - **Studio dashboard built** (owner's SaaS idea): `python -m ai.dashboard` — channel switcher, Overview,
   Content/approval, Coach (any channel's public data → report), Assistant chatbot (install help + channel
   advice, local LLM). Demo lead: `lead_rojjekkahani`. Notes in `docs/learn/PHASE5_PUBLISHING.md`.
+- **Dashboard redesign (2026-11-12, to sell the platform):** UI moved to `ai/static/dashboard.html`
+  (sidebar, light/dark, plain SVG charts, no libraries). Pages: All channels (portfolio), Overview (6 KPIs,
+  every-video log-scale chart, computed insights, top videos), Analytics (best hour/day, hit distribution,
+  upload rhythm, top/weak videos, title words), Content (cover cards), AI Coach, Assistant. Each refresh
+  appends `data/channels/<key>/history.jsonl` → growth line after 2+ snapshots. Every chart has a Table view.
 - Still to build: calendar/queue, Instagram + Facebook agents (needs Page + IG Professional + Meta app),
   apply for YouTube API audit (uploads are private-locked until then).
 

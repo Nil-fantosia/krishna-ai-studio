@@ -1,6 +1,6 @@
 # REPORT — where the project is (read this first on any PC)
 
-**Last updated:** 2026-11-11 · office PC (RTX 2070 Super 8 GB) · updated before every push.
+**Last updated:** 2026-11-12 · office PC (RTX 2070 Super 8 GB) · updated before every push.
 Deeper details: [HANDOFF.md](HANDOFF.md) (technical status) · [docs/learn/](docs/learn/) (what each phase taught).
 
 ## The product in one paragraph
@@ -18,6 +18,7 @@ First channel: **MythoLogic** (YouTube @mythologicdecoded, Hindu mythology, Hind
 | 3 | Trend Scout (YouTube API) + SEO agent + Fact-Checker | ✅ |
 | 4 | Producer: script → images → voice → Short + NSFW safety gate | ✅ works, but **quality 2/10** (owner) |
 | 5 | Approval + YouTube upload + **Studio dashboard / Coach / chatbot** | 🟡 built; YouTube connected; **upload paused** |
+| 5b | **Dashboard redesign** for selling: All channels, Overview KPIs + insights, Analytics charts, dark mode | ✅ 2026-11-12 (UI in `ai/static/dashboard.html`) |
 | — | **Quality sprint** (story, images, motion, voice, music) to reach ≥ 7/10 | ⏭ **NEXT** |
 | 6 | Analyst + daily self-improving loop | ⏭ |
 | 7 | Instagram/Facebook agents, English audio track, long videos | ⏭ |
@@ -36,6 +37,7 @@ First channel: **MythoLogic** (YouTube @mythologicdecoded, Hindu mythology, Hind
 2. Owner signs up for free trials (Kling, Hailuo, ElevenLabs) → same scene compared side by side.
 3. Optional ~₹500 one-time GPU rental test of Wan 2.2 14B (only with owner approval).
 4. Then: calendar, Instagram/Facebook agents, YouTube API audit (uploads are private until approved).
+5. Before selling the dashboard to real clients: login per client, client data privacy, online hosting.
 
 ## Daily commands (office PC)
 ```bash
@@ -57,5 +59,5 @@ python -m ai.platforms.youtube upload output/shorts/<id>   # only approved Short
 | Scripture index `data/rag/` | `python -m ai.rag.ingest --download` (~25 min) |
 | `.env` (YouTube API key) | copy by USB / private drive — never by email or chat |
 | `client_secret.json` + `data/secrets/` (YouTube login) | copy by USB, or run `python -m ai.platforms.youtube login` again |
-| `output/` (videos), `data/trends/`, `data/channels/` | regenerate, or copy if needed |
+| `output/` (videos), `data/trends/`, `data/channels/` (incl. growth `history.jsonl`) | regenerate (dashboard → Refresh), or copy if needed |
 Home laptop note (HANDOFF): RTX 4050 6 GB → use profile `laptop_6gb`; video work is better on the office PC.

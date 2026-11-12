@@ -1,0 +1,379 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Studio</title>
+<style>
+:root{color-scheme:light;--page:#f3f2ee;--card:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--muted:#898781;--grid:#e1e0d9;
+ --axis:#c3c2b7;--line:rgba(11,11,11,.10);--s1:#2a78d6;--s2:#eb6834;--up:#006300;--down:#d03b3b;--accent:#d9630b;
+ --wash:rgba(11,11,11,.045);--shadow:0 1px 2px rgba(0,0,0,.04),0 6px 20px rgba(0,0,0,.05);
+ --side:#1c1712;--side-ink:#f1e9de;--side-muted:#a89a88;--side-on:rgba(255,255,255,.09);
+ --good:#0ca30c;--warn:#fab219;--crit:#d03b3b;--info:#2a78d6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--page:#0d0d0d;--card:#1a1a19;--ink:#f0efec;
+ --ink2:#c3c2b7;--grid:#2c2c2a;--axis:#383835;--line:rgba(255,255,255,.10);--s1:#3987e5;--s2:#d95926;--up:#0ca30c;--down:#e66767;
+ --wash:rgba(255,255,255,.05);--shadow:none;--side:#141210;--info:#3987e5}}
+:root[data-theme="dark"]{color-scheme:dark;--page:#0d0d0d;--card:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--grid:#2c2c2a;--axis:#383835;
+ --line:rgba(255,255,255,.10);--s1:#3987e5;--s2:#d95926;--up:#0ca30c;--down:#e66767;--wash:rgba(255,255,255,.05);--shadow:none;
+ --side:#141210;--info:#3987e5}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI","Nirmala UI",sans-serif;background:var(--page);color:var(--ink)}
+button,select,input,textarea{font:inherit;color:inherit}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.app{display:grid;grid-template-columns:232px 1fr;min-height:100vh}
+aside{background:var(--side);color:var(--side-ink);padding:18px 12px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px}
+.logo{display:flex;align-items:center;gap:10px;padding:4px 8px 18px;font-weight:700;font-size:17px;letter-spacing:.2px}
+.logo i{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#f59e0b,#d9630b 55%,#9a3412);display:grid;place-items:center;font-style:normal;font-size:16px}
+.logo small{display:block;font-weight:400;font-size:11px;color:var(--side-muted)}
+aside nav button{all:unset;display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;cursor:pointer;color:var(--side-muted);font-weight:500}
+aside nav button:hover{background:var(--side-on);color:var(--side-ink)}
+aside nav button.on{background:var(--side-on);color:var(--side-ink);box-shadow:inset 3px 0 0 var(--accent)}
+aside nav button span{width:20px;text-align:center}
+aside .foot{margin-top:auto;font-size:12px;color:var(--side-muted);padding:8px}
+aside .foot button{all:unset;cursor:pointer;color:var(--side-ink);padding:6px 8px;border-radius:8px;background:var(--side-on);margin-top:6px;display:inline-block}
+.top{display:flex;align-items:center;gap:12px;padding:14px 28px;border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5;flex-wrap:wrap}
+.top h1{font-size:18px;margin:0 auto 0 0}
+.top select{padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--page);max-width:260px}
+.btn{padding:8px 14px;border:0;border-radius:9px;background:var(--accent);color:#fff;cursor:pointer;font-weight:600}
+.btn:disabled{opacity:.6;cursor:wait}.btn.sec{background:var(--wash);color:var(--ink);border:1px solid var(--line)}
+.sm{padding:4px 10px;font-size:12px;font-weight:500;border-radius:7px}
+main{padding:22px 28px 40px;max-width:1240px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow);min-width:0}
+.card h3{margin:0;font-size:15px}.card .sub{margin:2px 0 0;color:var(--muted);font-size:12.5px}
+.muted{color:var(--muted)}.ink2{color:var(--ink2)}
+.g{display:grid;gap:16px;margin-bottom:16px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:2fr 1fr}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-bottom:16px}
+@media (max-width:1180px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:520px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi .lbl{color:var(--ink2);font-size:12.5px;display:flex;align-items:center;gap:6px}
+.kpi .val{font-size:26px;font-weight:700;margin-top:6px;letter-spacing:-.5px}
+.kpi .hint{font-size:12px;color:var(--muted);margin-top:2px}.up{color:var(--up)}.down{color:var(--down)}
+.hero{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.avatar{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:24px;font-weight:700;color:#fff;background:linear-gradient(135deg,#f59e0b,#d9630b)}
+.hero .name{font-size:20px;font-weight:700}.hero .meta{color:var(--ink2);font-size:13px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.hero .acts{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:2px 9px;border-radius:99px;background:var(--wash);border:1px solid var(--line);color:var(--ink);font-weight:500}
+.pill i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.ch-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;margin-bottom:10px}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--ink2);margin:-2px 0 6px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.plot{min-height:120px;overflow-x:auto}.tw{overflow-x:auto}
+.g3>.card:first-child{display:flex;flex-direction:column}.g3>.card:first-child .plot{flex:1}
+svg text{font:11px system-ui,"Segoe UI",sans-serif;fill:var(--muted);font-variant-numeric:tabular-nums}
+svg .grid{stroke:var(--grid);stroke-width:1}svg .base{stroke:var(--axis);stroke-width:1}
+svg .lbl{fill:var(--ink);font-weight:600}svg .hit{fill:transparent;cursor:pointer}
+svg .bar{transition:opacity .12s}svg g.hov .bar{opacity:.8}
+#tip{position:fixed;pointer-events:none;z-index:50;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 11px;box-shadow:0 8px 24px rgba(0,0,0,.18);max-width:300px;font-size:12.5px}
+#tip .tt{font-weight:600;margin-bottom:3px}#tip .tl{color:var(--ink2)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;color:var(--muted);font-weight:500;font-size:12px;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}tr.click{cursor:pointer}tr.click:hover td{background:var(--wash)}
+.vid{display:flex;gap:10px;align-items:center}.vid img{width:80px;height:45px;object-fit:cover;border-radius:7px;background:var(--wash);flex:none}
+.vid div{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ins{list-style:none;margin:6px 0 0;padding:0}.ins li{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.ins li:last-child{border:0}.ins b{font-weight:600}.ins span.ic{font-size:18px;line-height:1.2}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chip{padding:3px 10px;border-radius:99px;background:var(--wash);border:1px solid var(--line);font-size:12.5px}
+.chip small{color:var(--muted);margin-left:4px}
+.empty{padding:28px;text-align:center;color:var(--muted)}
+.list{margin:6px 0 0;padding-left:18px}.list li{margin:6px 0}
+.shorts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.short img,.short .ph{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:var(--wash);display:block}
+.short .t{font-weight:600;margin:8px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#chatlog{height:56vh;overflow:auto;padding:4px}
+.msg{margin:10px 0;white-space:pre-wrap;display:flex}.msg.u{justify-content:flex-end}
+.msg span{padding:10px 14px;border-radius:14px;max-width:80%;background:var(--wash);border:1px solid var(--line)}
+.msg.u span{background:var(--accent);color:#fff;border:0}
+form.row{display:flex;gap:8px;margin-top:10px}form.row input{flex:1;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--page)}
+.sugg{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.sugg button{all:unset;cursor:pointer;font-size:12.5px;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--wash)}
+dialog{border:1px solid var(--line);border-radius:14px;max-width:440px;width:92%;background:var(--card);color:var(--ink);padding:20px}
+dialog::backdrop{background:rgba(0,0,0,.45)}dialog h3{margin:0 0 6px}dialog label{display:block;margin-top:10px;font-size:12.5px;color:var(--ink2);font-weight:600}
+dialog input,dialog select{width:100%;padding:9px;border-radius:9px;border:1px solid var(--line);background:var(--page);margin-top:4px}
+.drow{display:flex;gap:8px;margin-top:16px}
+@media (max-width:860px){.app{grid-template-columns:1fr}aside{position:static;height:auto;flex-direction:row;align-items:center;overflow-x:auto;padding:8px 10px}
+ .logo{padding:0 8px 0 0}.logo small,aside .foot{display:none}aside nav{display:flex;gap:2px}aside nav button{padding:8px 9px;white-space:nowrap}
+ .top{padding:12px 16px}main{padding:16px}.g2,.g3{grid-template-columns:1fr}.hero .acts{margin-left:0}}
+</style></head><body>
+<div class="app">
+<aside><div class="logo"><i>🎬</i><div>AI Studio<small>Creator growth platform</small></div></div>
+<nav id="nav">
+ <button data-t="all"><span>▦</span>All channels</button>
+ <button data-t="overview" class="on"><span>◉</span>Overview</button>
+ <button data-t="analytics"><span>📈</span>Analytics</button>
+ <button data-t="content"><span>🎞</span>Content</button>
+ <button data-t="coach"><span>🧭</span>AI Coach</button>
+ <button data-t="assistant"><span>💬</span>Assistant</button>
+</nav>
+<div class="foot">Runs 100% on local AI.<br><button id="theme">◐ Light / dark</button></div></aside>
+<div>
+<div class="top"><h1 id="ttl">Overview</h1><select id="ch" aria-label="Channel"></select>
+ <button class="btn" onclick="addDlg.showModal()">+ Add channel</button></div>
+<main>
+<section id="all" hidden></section><section id="overview"></section><section id="analytics" hidden></section>
+<section id="content" hidden></section><section id="coach" hidden></section>
+<section id="assistant" hidden><div class="card"><div class="ch-head"><div><h3>Studio Assistant</h3>
+ <p class="sub">Ask about setup, or paste any YouTube channel (@handle) to analyse it. Answers about numbers come from public YouTube data.</p></div></div>
+ <div id="chatlog"></div>
+ <div class="sugg" id="sugg"></div>
+ <form class="row" id="chatf"><input id="q" placeholder="Type a question…" autocomplete="off"><button class="btn">Send</button></form></div></section>
+</main></div></div>
+<div id="tip" hidden></div>
+<dialog id="addDlg"><form method="dialog" id="addf"><h3>Add a channel</h3><p class="muted" style="margin:0">Starts as a free trial. We analyse its public YouTube data (about 1 minute).</p>
+<label>Channel name</label><input name="name" required><label>YouTube (@handle, URL or UC… id)</label><input name="youtube" required>
+<label>Owner / client name</label><input name="owner"><label>Niche</label><select name="niche" id="nichesel"></select>
+<label>Language</label><select name="language"><option value="hi">Hindi</option><option value="en">English</option></select>
+<label>Main audience region</label><select name="region"><option>IN</option><option>US</option><option>GB</option><option>AE</option><option>AU</option></select>
+<div class="drow"><button class="btn" value="ok">Add + analyse</button><button class="btn sec" value="cancel" formnovalidate>Cancel</button></div>
+<p class="muted" id="addmsg"></p></form></dialog>
+<script>
+const $=s=>document.querySelector(s);
+const el=(t,txt,cls)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const NS='http://www.w3.org/2000/svg';
+const sv=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.append(e);return e};
+const fmtC=new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format;
+const fmtN=v=>v==null?'—':Number(v).toLocaleString('en-IN');
+const med=a=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2};
+const sum=a=>a.reduce((x,y)=>x+y,0);
+const hr12=h=>`${h%12||12} ${h<12?'AM':'PM'}`;
+const DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+const dshort=d=>new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+const cut=(s,n)=>s.length>n?s.slice(0,n-1)+'…':s;
+const TITLES={all:'All channels',overview:'Overview',analytics:'Analytics',content:'Content',coach:'AI Coach',assistant:'Assistant'};
+const STATUS={approved:['Approved','var(--good)','✓'],waiting_for_approval:['Waiting for approval','var(--warn)','⏳'],
+ rejected:['Rejected','var(--crit)','✕'],posted:['Posted','var(--info)','▶'],scheduled:['Scheduled','var(--info)','🕒'],
+ active:['Active','var(--good)',''],trial:['Trial','var(--warn)',''],lead:['Lead','var(--info)',''],planned:['Planned','var(--muted)','']};
+let CH=localStorage.getItem('ch')||'',TAB=localStorage.getItem('tab')||'overview',LIST={},SUMMARY={},DATA=null,chats={};
+
+/* theme toggle: stamps data-theme, which wins over the OS setting both ways */
+(()=>{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t})();
+$('#theme').onclick=()=>{const cur=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+ const nx=cur==='dark'?'light':'dark';document.documentElement.dataset.theme=nx;localStorage.setItem('theme',nx);render()};
+
+async function api(p,body){const r=await fetch(p,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});
+ const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);return j}
+function pill(status){const s=STATUS[status]||[status,'var(--muted)','•'];const p=el('span',null,'pill');const i=el('i');i.style.background=s[1];
+ p.append(i,s[2]?`${s[2]} ${s[0]}`:s[0]);return p}
+
+/* ---------- tooltip ---------- */
+const tip=$('#tip');
+function showTip(ev,lines){tip.replaceChildren(...lines.map((l,i)=>el('div',l,i?'tl':'tt')));tip.hidden=false;
+ const w=tip.offsetWidth,h=tip.offsetHeight;let x=ev.clientX+14,y=ev.clientY-h-12;if(x+w>innerWidth-8)x=ev.clientX-w-14;if(y<8)y=ev.clientY+16;
+ tip.style.left=x+'px';tip.style.top=y+'px'}
+const hideTip=()=>tip.hidden=true;
+
+/* ---------- charts (plain SVG) ---------- */
+function niceScale(v){const raw=Math.max(v,1)/4,p=10**Math.floor(Math.log10(raw)),n=raw/p,st=(n<=1?1:n<=2?2:n<=5?5:10)*p;return{max:Math.ceil(Math.max(v,1)/st)*st,step:st}}
+function barPath(x,y,w,h){const r=Math.min(4,w/2,h);return `M${x},${y+h}V${y+r}Q${x},${y} ${x+r},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h}Z`}
+function barChart(box,data,o={}){
+ const W=Math.max(box.clientWidth,280),H=o.h||220,m={l:44,r:8,t:22,b:30},pw=W-m.l-m.r,ph=H-m.t-m.b;
+ const svg=sv('svg',{viewBox:`0 0 ${W} ${H}`,width:W,height:H,role:'img','aria-label':o.label||''},box);
+ const solid=data.filter(d=>!d.faded&&d.value>0),{max,step}=niceScale(Math.max(...(solid.length?solid:data).map(d=>d.value)));
+ for(let v=0;v<=max+1e-9;v+=step){const y=m.t+ph-ph*v/max;sv('line',{x1:m.l,x2:W-m.r,y1:y,y2:y,class:v?'grid':'base'},svg);
+  sv('text',{x:m.l-8,y:y+4,'text-anchor':'end'},svg).textContent=fmtC(v)}
+ const band=pw/data.length,bw=Math.max(2,Math.min(band*.68,44)),every=Math.ceil(data.length/Math.max(1,pw/52));
+ const best=o.labelMax?data.reduce((a,d,i)=>!d.faded&&(a<0||d.value>data[a].value)?i:a,-1):-1;
+ data.forEach((d,i)=>{const g=sv('g',{},svg),x=m.l+band*i+(band-bw)/2,clip=d.value>max,h=ph*Math.min(d.value,max)/max,y=m.t+ph-h;
+  if(clip)sv('text',{x:x+bw/2,y:y-7,'text-anchor':'middle'},g).textContent=fmtC(d.value)+' ↑';
+  if(h>0){const b=sv('path',{d:barPath(x,y,bw,h),class:'bar',fill:d.color||'var(--s1)'},g);if(d.faded)b.setAttribute('fill-opacity','.4')}
+  if(i%every===0)sv('text',{x:x+bw/2,y:H-10,'text-anchor':'middle'},svg).textContent=d.label;
+  if(i===best&&d.value>0)sv('text',{x:x+bw/2,y:y-7,'text-anchor':'middle',class:'lbl'},g).textContent=o.fmt?o.fmt(d.value):fmtC(d.value);
+  const hit=sv('rect',{x:m.l+band*i,y:m.t,width:band,height:ph,class:'hit'},g);
+  hit.onmousemove=e=>{g.classList.add('hov');showTip(e,d.tip||[d.label,fmtN(d.value)])};hit.onmouseleave=()=>{g.classList.remove('hov');hideTip()}})}
+function lineChart(box,pts,o={}){ // pts: [{t:ms, v}]
+ const W=Math.max(box.clientWidth,280),H=o.h||180,m={l:52,r:14,t:18,b:28},pw=W-m.l-m.r,ph=H-m.t-m.b;
+ const svg=sv('svg',{viewBox:`0 0 ${W} ${H}`,width:W,height:H,role:'img','aria-label':o.label||''},box);
+ const vs=pts.map(p=>p.v),lo0=Math.min(...vs),hi0=Math.max(...vs),pad=Math.max((hi0-lo0)*.15,hi0*.002,1),lo=Math.max(0,lo0-pad),hi=hi0+pad;
+ const t0=pts[0].t,t1=pts[pts.length-1].t,span=Math.max(t1-t0,1);
+ const X=t=>m.l+(t-t0)/span*pw,Y=v=>m.t+ph-(v-lo)/(hi-lo)*ph;
+ for(let i=0;i<=3;i++){const v=lo+(hi-lo)*i/3,y=Y(v);sv('line',{x1:m.l,x2:W-m.r,y1:y,y2:y,class:i?'grid':'base'},svg);
+  sv('text',{x:m.l-8,y:y+4,'text-anchor':'end'},svg).textContent=fmtC(v)}
+ [pts[0],pts[pts.length-1]].forEach((p,i)=>sv('text',{x:X(p.t),y:H-9,'text-anchor':i?'end':'start'},svg).textContent=dshort(p.t));
+ sv('path',{d:pts.map((p,i)=>`${i?'L':'M'}${X(p.t)},${Y(p.v)}`).join(''),fill:'none',stroke:'var(--s1)','stroke-width':2,'stroke-linejoin':'round'},svg);
+ pts.forEach(p=>{sv('circle',{cx:X(p.t),cy:Y(p.v),r:4,fill:'var(--s1)',stroke:'var(--card)','stroke-width':2},svg);
+  const h=sv('circle',{cx:X(p.t),cy:Y(p.v),r:12,class:'hit'},svg);h.onmousemove=e=>showTip(e,[dshort(p.t),`${fmtN(p.v)} ${o.unit||''}`]);h.onmouseleave=hideTip})}
+function timeChart(box,rows){ // every video: date × views (log scale)
+ const W=Math.max(box.clientWidth,300),H=Math.max(300,Math.min(box.clientHeight||0,460)),m={l:46,r:16,t:18,b:30},pw=W-m.l-m.r,ph=H-m.t-m.b;
+ const svg=sv('svg',{viewBox:`0 0 ${W} ${H}`,width:W,height:H,role:'img','aria-label':'Views of every recent video by publish date'},box);
+ const ts=rows.map(r=>Date.parse(r.published)),t0=Math.min(...ts),t1=Math.max(...ts),span=Math.max(t1-t0,864e5);
+ const vs=rows.map(r=>Math.max(r.views,1)),lo=Math.floor(Math.log10(Math.min(...vs))),hi=Math.max(Math.ceil(Math.log10(Math.max(...vs))),lo+1);
+ const X=t=>m.l+(t-t0+span*.03)/(span*1.06)*pw,Y=v=>m.t+ph-(Math.log10(Math.max(v,1))-lo)/(hi-lo)*ph;
+ for(let k=lo;k<=hi;k++){const y=Y(10**k);sv('line',{x1:m.l,x2:W-m.r,y1:y,y2:y,class:k>lo?'grid':'base'},svg);
+  sv('text',{x:m.l-8,y:y+4,'text-anchor':'end'},svg).textContent=fmtC(10**k)}
+ const nx=Math.min(5,Math.max(2,Math.floor(pw/110)));for(let i=0;i<nx;i++){const t=t0+span*i/(nx-1);
+  sv('text',{x:X(t),y:H-9,'text-anchor':i===0?'start':i===nx-1?'end':'middle'},svg).textContent=dshort(t)}
+ const md=med(rows.map(r=>r.views)),my=Y(md);
+ sv('line',{x1:m.l,x2:W-m.r,y1:my,y2:my,stroke:'var(--ink2)','stroke-dasharray':'4 4','stroke-width':1},svg);
+ const mt=`median ${fmtC(md)}`;sv('rect',{x:m.l+4,y:my-17,width:mt.length*6+10,height:15,rx:4,fill:'var(--card)'},svg);sv('text',{x:m.l+9,y:my-6},svg).textContent=mt;
+ const order=[...rows].sort((a,b)=>a.views-b.views),top=order[order.length-1];
+ for(const r of order){const cx=X(Date.parse(r.published)),cy=Y(r.views);
+  sv('circle',{cx,cy,r:4.5,fill:r.is_short?'var(--s1)':'var(--s2)',stroke:'var(--card)','stroke-width':2},svg);
+  const h=sv('circle',{cx,cy,r:11,class:'hit'},svg);
+  h.onmousemove=e=>showTip(e,[cut(r.title,90),`${dshort(r.published)} · ${r.weekday} ${hr12(r.hour)} · ${r.is_short?'Short':'Long video'}`,
+   `${fmtN(r.views)} views · ${fmtN(r.views_per_day)} / day`,`${r.engagement_per_1k} likes+comments per 1,000 views`]);
+  h.onmouseleave=hideTip;h.onclick=()=>open('https://youtu.be/'+r.id,'_blank')}
+ const tx=X(Date.parse(top.published)),ty=Y(top.views),right=tx>W/2;
+ sv('text',{x:right?tx-10:tx+10,y:ty+4,'text-anchor':right?'end':'start',class:'lbl'},svg).textContent=`Top hit · ${fmtC(top.views)}`}
+
+/* ---------- building blocks ---------- */
+function card(title,sub,...kids){const c=el('div',null,'card');const h=el('div',null,'ch-head'),t=el('div');t.append(el('h3',title));
+ if(sub)t.append(el('p',sub,'sub'));h.append(t);c.append(h,...kids);return c}
+function table(head,rows,num=[]){const t=el('table'),tr=el('tr');head.forEach((h,i)=>tr.append(el('th',h,num.includes(i)?'n':'')));
+ const th=el('thead');th.append(tr);const tb=el('tbody');for(const r of rows){const x=el('tr');r.forEach((v,i)=>{const td=el('td',null,num.includes(i)?'n':'');
+  if(v instanceof Node)td.append(v);else td.textContent=v??'—';x.append(td)});tb.append(x)}t.append(th,tb);return t}
+// chart card with a Chart/Table switch (the table is the accessible view of the same numbers)
+function chartCard(title,sub,draw,tbl,legend){const plot=el('div',null,'plot'),b=el('button','Table','btn sec sm');
+ const c=card(title,sub);c.querySelector('.ch-head').append(b);if(legend)c.append(legend);c.append(plot);let asTable=false;
+ const paint=()=>{plot.replaceChildren();asTable?plot.append(table(...tbl)):draw(plot)};
+ b.onclick=()=>{asTable=!asTable;b.textContent=asTable?'Chart':'Table';paint()};requestAnimationFrame(paint);return c}
+function kpi(label,val,hint,cls){const c=el('div',null,'card kpi');c.append(el('div',label,'lbl'),el('div',val??'—','val'));
+ if(hint)c.append(el('div',hint,'hint '+(cls||'')));return c}
+function legend(items){const l=el('div',null,'legend');for(const[n,c]of items){const s=el('span');const i=el('i');i.style.background=c;s.append(i,n);l.append(s)}return l}
+function empty(text,btn){const d=el('div',null,'card empty');d.append(el('div',text));if(btn)d.append(el('br'),btn);return d}
+function refreshBtn(label){const b=el('button',label||'↻ Refresh from YouTube','btn');b.onclick=async()=>{b.disabled=true;b.textContent='Analysing… (about 1 min)';
+ try{await api('/api/channel/'+CH+'/refresh',{});await loadChannels()}catch(e){alert(e.message);b.disabled=false;b.textContent=label||'↻ Refresh from YouTube'}};return b}
+
+/* ---------- navigation ---------- */
+async function loadChannels(){const d=await api('/api/channels');LIST=d.channels;SUMMARY=d.summary;const s=$('#ch');s.replaceChildren();
+ for(const[k,v]of Object.entries(LIST)){const o=el('option',`${v.display_name||k} · ${(STATUS[v.status]||[v.status])[0]}`);o.value=k;s.append(o)}
+ if(!LIST[CH])CH=Object.keys(LIST)[0];s.value=CH;
+ const ns=$('#nichesel');ns.replaceChildren();for(const n of d.niches){const o=el('option',n.replace(/_/g,' '));o.value=n;ns.append(o)}
+ DATA=null;render()}
+$('#ch').onchange=e=>{CH=e.target.value;localStorage.setItem('ch',CH);DATA=null;render()};
+document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>{TAB=b.dataset.t;localStorage.setItem('tab',TAB);render()});
+async function channelData(){if(!DATA||DATA.key!==CH){DATA=await api('/api/channel/'+CH);DATA.key=CH}return DATA}
+async function render(){hideTip();document.querySelectorAll('#nav button').forEach(x=>x.classList.toggle('on',x.dataset.t===TAB));
+ document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==TAB);$('#ttl').textContent=TITLES[TAB];
+ try{({all:allTab,overview,analytics,content:contentTab,coach:coachTab,assistant:chatTab})[TAB]()}catch(e){console.error(e)}}
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(['overview','analytics','all'].includes(TAB))render()},200)});
+
+/* ---------- All channels (portfolio) ---------- */
+function allTab(){const s=$('#all'),rows=Object.entries(LIST),sm=rows.map(([k])=>SUMMARY[k]).filter(Boolean);
+ const k=el('div',null,'kpis');k.style.gridTemplateColumns='repeat(auto-fit,minmax(170px,1fr))';
+ k.append(kpi('Channels',rows.length,`${rows.filter(([,v])=>v.status==='active').length} active · ${rows.filter(([,v])=>v.status==='trial').length} trial · ${rows.filter(([,v])=>v.status==='lead').length} lead`),
+  kpi('Subscribers (all)',fmtC(sum(sm.map(x=>x.subscribers)))),kpi('Total views (all)',fmtC(sum(sm.map(x=>x.views)))),
+  kpi('Videos (all)',fmtN(sum(sm.map(x=>x.videos)))));
+ const t=table(['Channel','Status','Owner','Subscribers','Views','Median views / day','Uploads / week','Last analysed'],
+  rows.map(([key,v])=>{const x=SUMMARY[key];const nm=el('div');nm.append(el('b',v.display_name||key));if(x?.handle)nm.append(el('div',x.handle,'muted'));
+   return[nm,pill(v.status),v.owner||'studio',x?fmtC(x.subscribers):'—',x?fmtC(x.views):'—',x?.median_views_per_day!=null?fmtN(x.median_views_per_day):'—',
+    x?.uploads_per_week??'—',x?dshort(x.analysed_at):'not yet']}),[3,4,5,6]);
+ [...t.tBodies[0].rows].forEach((r,i)=>{r.className='click';r.onclick=()=>{CH=rows[i][0];localStorage.setItem('ch',CH);$('#ch').value=CH;DATA=null;TAB='overview';render()}});
+ s.replaceChildren(k,card('Your channels','Click a row to open it. Your own channels and client trials live side by side.',t))}
+
+/* ---------- Overview ---------- */
+async function overview(){const s=$('#overview');s.replaceChildren(el('p','Loading…','muted'));const d=await channelData();
+ const p=d.profile,m=p?.metrics||{},rows=p?.recent||[],c=d.channel;
+ const hero=el('div',null,'card hero'),av=el('div',(c.display_name||CH).trim()[0]?.toUpperCase()||'?','avatar'),info=el('div');
+ const meta=el('div',null,'meta');meta.append(pill(c.status),`${c.language==='hi'?'Hindi':'English'} · ${c.region||'IN'} · owner: ${c.owner||'studio'}`);
+ if(p)meta.append(` · analysed ${dshort(p.analysed_at)}`);
+ info.append(el('div',c.display_name||CH,'name'),el('div',p?`${p.title} ${p.handle||''}`:'Not analysed yet','muted'),meta);
+ const acts=el('div',null,'acts');if(p){const y=el('a','Open on YouTube ↗','btn sec');y.href='https://www.youtube.com/channel/'+p.channel_id;y.target='_blank';acts.append(y)}
+ acts.append(refreshBtn());hero.append(av,info,acts);
+ if(!p){s.replaceChildren(hero,empty('No data yet. Press “Refresh from YouTube” to analyse this channel.'));return}
+ const hist=d.history||[],h0=hist.length>1?hist[0]:null,delta=(now,old)=>old==null?null:now-old;
+ const ds=h0&&delta(p.subscribers,h0.subscribers),dv=h0&&delta(p.total_views,h0.views);
+ const since=h0?` since ${dshort(h0.at)}`:'';const sg=v=>v>0?'+'+fmtC(v):fmtC(v);
+ const k=el('div',null,'kpis');
+ k.append(kpi('Subscribers',fmtC(p.subscribers),ds!=null?`${sg(ds)}${since}`:fmtN(p.subscribers),ds>0?'up':ds<0?'down':''),
+  kpi('Total views',fmtC(p.total_views),dv!=null?`${sg(dv)}${since}`:fmtN(p.total_views),dv>0?'up':''),
+  kpi('Videos',fmtN(p.video_count),`${m.uploads_per_week??0} uploads / week`),
+  kpi('Median views / day',fmtN(m.median_views_per_day),'per video, last 50 uploads'),
+  kpi('Engagement',m.median_engagement_per_1k!=null?String(m.median_engagement_per_1k):'—','likes + comments per 1,000 views'),
+  kpi('Views per subscriber',p.subscribers?fmtN(Math.round(p.total_views/p.subscribers)):'—','lifetime'));
+ if(!rows.length){s.replaceChildren(hero,k,empty('This channel has no public videos yet — charts appear after the first upload.'));return}
+ const both=rows.some(r=>r.is_short)&&rows.some(r=>!r.is_short);
+ const tl=chartCard('Every video, by views',`Last ${rows.length} uploads · each dot is one video · log scale · click a dot to open it`,
+  b=>timeChart(b,rows),[['Published','Title','Views','Views / day'],[...rows].sort((a,b)=>b.published.localeCompare(a.published)).map(r=>[r.published,cut(r.title,70),fmtN(r.views),fmtN(r.views_per_day)]),[2,3]],
+  both?legend([['Shorts','var(--s1)'],['Long videos','var(--s2)']]):null);
+ const ins=card('Key insights','Calculated from the numbers — no guessing',insights(rows,m));
+ const gr=hist.length>1?chartCard('Subscriber growth',`${hist.length} snapshots`,b=>lineChart(b,hist.map(h=>({t:Date.parse(h.at),v:h.subscribers})),{unit:'subscribers'}),
+   [['Date','Subscribers','Views','Videos'],hist.map(h=>[dshort(h.at),fmtN(h.subscribers),fmtN(h.views),fmtN(h.videos)]),[1,2,3]])
+  :card('Subscriber growth','Starts after the next refresh',el('p','Every “Refresh” saves a snapshot. With two or more, this card becomes a growth line.','muted'));
+ const pipe=card('Content pipeline','Shorts made by the studio for this channel'),cnt={};for(const x of d.content)cnt[x.status]=(cnt[x.status]||0)+1;
+ const pr=el('div',null,'chips');if(!d.content.length)pr.append(el('span','None yet','muted'));for(const[st,n]of Object.entries(cnt)){const p2=pill(st);p2.append(` ${n}`);pr.append(p2)}pipe.append(pr);
+ const side=el('div');side.style.display='grid';side.style.gap='16px';side.append(gr,pipe);
+ const g1=el('div',null,'g g3');g1.append(tl,ins);const g2=el('div',null,'g g3');g2.append(topTable(rows,'Top videos',true),side);
+ s.replaceChildren(hero,k,g1,g2)}
+function insights(rows,m){const u=el('ul',null,'ins'),add=(ic,b,rest)=>{const li=el('li'),t=el('div');t.append(el('b',b),' ',rest);li.append(el('span',ic,'ic'),t);u.append(li)};
+ const tot=sum(rows.map(r=>r.views)),srt=[...rows].sort((a,b)=>b.views-a.views),n3=Math.min(3,srt.length),share=tot?sum(srt.slice(0,n3).map(r=>r.views))/tot:0;
+ add('🔥',`Top ${n3} videos = ${Math.round(share*100)}% of views.`,share>.6?'The channel lives on a few hits — study what they share and make more of that.':'Views are spread out — the audience is steady.');
+ const overall=med(rows.map(r=>r.views_per_day));const byH={};rows.forEach(r=>(byH[r.hour]=byH[r.hour]||[]).push(r.views_per_day));
+ const hs=Object.entries(byH).filter(([,v])=>v.length>=2).map(([h,v])=>[+h,med(v),v.length]).sort((a,b)=>b[1]-a[1]);
+ if(hs.length&&overall)add('⏰',`Best time to post: ${hr12(hs[0][0])}.`,`Median ${fmtN(Math.round(hs[0][1]))} views/day vs ${fmtN(Math.round(overall))} overall (${hs[0][2]} videos).`);
+ const byD={};rows.forEach(r=>(byD[r.weekday]=byD[r.weekday]||[]).push(r.views_per_day));
+ const dd=Object.entries(byD).filter(([,v])=>v.length>=2).map(([d,v])=>[d,med(v)]).sort((a,b)=>b[1]-a[1]);
+ if(dd.length>1)add('📅',`Best day: ${dd[0][0]}, weakest: ${dd[dd.length-1][0]}.`,`Median ${fmtN(Math.round(dd[0][1]))} vs ${fmtN(Math.round(dd[dd.length-1][1]))} views/day.`);
+ const dates=[...new Set(rows.map(r=>r.published))].sort(),gaps=dates.slice(1).map((d,i)=>(Date.parse(d)-Date.parse(dates[i]))/864e5),mg=gaps.length?Math.max(...gaps):0;
+ add('📆',`${m.uploads_per_week} uploads a week.`,mg>=4?`Longest break: ${mg} days — gaps slow the algorithm down.`:'Very regular posting — keep it up.');
+ const sh=rows.filter(r=>r.is_short),lg=rows.filter(r=>!r.is_short);
+ if(sh.length&&lg.length)add('🎞',`Shorts ${fmtN(Math.round(med(sh.map(r=>r.views_per_day))))} vs long ${fmtN(Math.round(med(lg.map(r=>r.views_per_day))))} views/day.`,'(median per video)');
+ else add('🎞',sh.length?'Only Shorts in the last uploads.':'Only long videos in the last uploads.',sh.length?'Long videos usually earn more per view — worth testing.':'Shorts can bring new subscribers to the long videos.');
+ const be=[...rows].filter(r=>r.views>=100).sort((a,b)=>b.engagement_per_1k-a.engagement_per_1k)[0];
+ if(be)add('❤️',`Most loved: ${be.engagement_per_1k} likes+comments per 1k views.`,cut(be.title,60));
+ return u}
+function topTable(rows,title,best){const srt=[...rows].sort((a,b)=>best?b.views_per_day-a.views_per_day:a.views_per_day-b.views_per_day).slice(0,5);
+ const t=table(['Video','Views','Per day','Eng.'],srt.map(r=>{const v=el('div',null,'vid'),im=el('img');im.loading='lazy';im.alt='';
+  im.src=`https://i.ytimg.com/vi/${r.id}/mqdefault.jpg`;const a=el('a',r.title);a.href='https://youtu.be/'+r.id;a.target='_blank';const dv=el('div');dv.append(a);v.append(im,dv);
+  return[v,fmtC(r.views),fmtC(r.views_per_day),r.engagement_per_1k]}),[1,2,3]);
+ const w=el('div',null,'tw');w.append(t);return card(title,best?'Highest views per day (last 50 uploads)':'Lowest views per day — what to avoid',w)}
+
+/* ---------- Analytics ---------- */
+async function analytics(){const s=$('#analytics');s.replaceChildren(el('p','Loading…','muted'));const d=await channelData(),p=d.profile,rows=p?.recent||[],m=p?.metrics||{};
+ if(!rows.length){s.replaceChildren(empty(p?'No public videos yet — analytics start after the first upload.':'Not analysed yet.',refreshBtn()));return}
+ const fade='Faded bars = only 1 video at that time (weak signal). Hover a bar for details.';
+ const byH={};rows.forEach(r=>(byH[r.hour]=byH[r.hour]||[]).push(r));
+ const hData=Object.keys(byH).map(Number).sort((a,b)=>a-b).map(h=>{const v=byH[h],md=Math.round(med(v.map(r=>r.views_per_day)));
+  return{label:hr12(h),value:md,faded:v.length<2,tip:[`Posted at ${hr12(h)} (IST)`,`Median ${fmtN(md)} views/day`,`${v.length} video${v.length>1?'s':''}`]}});
+ const byD={};rows.forEach(r=>(byD[r.weekday]=byD[r.weekday]||[]).push(r));
+ const dData=DAYS.map(dn=>{const v=byD[dn]||[],md=v.length?Math.round(med(v.map(r=>r.views_per_day))):0;
+  return{label:dn,value:md,faded:v.length<2,tip:[dn,v.length?`Median ${fmtN(md)} views/day`:'No uploads',`${v.length} video${v.length===1?'':'s'}`]}});
+ const B=[['< 100',0,100],['100–1K',100,1e3],['1K–10K',1e3,1e4],['10K–100K',1e4,1e5],['100K–1M',1e5,1e6],['1M+',1e6,Infinity]];
+ const bData=B.map(([l,a,b])=>{const n=rows.filter(r=>r.views>=a&&r.views<b).length;return{label:l,value:n,tip:[`${l} views`,`${n} video${n===1?'':'s'} (${Math.round(n/rows.length*100)}%)`]}});
+ while(bData.length>3&&bData[bData.length-1].value===0)bData.pop();
+ const wk=r=>{const t=new Date(r.published+'T00:00:00Z'),dw=(t.getUTCDay()+6)%7;return Date.UTC(t.getUTCFullYear(),t.getUTCMonth(),t.getUTCDate()-dw)};
+ const wc={};rows.forEach(r=>{const w=wk(r);wc[w]=(wc[w]||0)+1});const ws=Object.keys(wc).map(Number),wData=[];
+ for(let w=Math.min(...ws);w<=Math.max(...ws);w+=7*864e5)wData.push({label:dshort(w),value:wc[w]||0,tip:[`Week of ${dshort(w)}`,`${wc[w]||0} uploads`]});
+ const wShow=wData.slice(-16);
+ const tbl=(h,dt)=>[[h,'Value'],dt.map(x=>[x.label,fmtN(x.value)]),[1]];
+ const g1=el('div',null,'g g2'),g2=el('div',null,'g g2'),g3=el('div',null,'g g2');
+ g1.append(chartCard('Best hour to post','Median views per day by upload hour (IST). '+fade+' Very tall faded bars are cut and marked ↑.',b=>barChart(b,hData,{labelMax:true,label:'Views per day by posting hour'}),tbl('Hour',hData)),
+  chartCard('Best day to post','Median views per day by upload weekday. '+fade,b=>barChart(b,dData,{labelMax:true,label:'Views per day by weekday'}),tbl('Day',dData)));
+ g2.append(chartCard('How many videos become hits','Number of videos in each view range',b=>barChart(b,bData,{labelMax:true,label:'Videos per view range'}),tbl('Views',bData)),
+  chartCard('Upload rhythm','Uploads per week'+(wData.length>16?' (last 16 weeks)':''),b=>barChart(b,wShow,{labelMax:false,label:'Uploads per week'}),tbl('Week of',wShow)));
+ g3.className='g';g3.append(topTable(rows,'Top videos',true),topTable(rows,'Needs attention',false));
+ const words=(title,list)=>{const c=card(title,'Words that appear most in these titles'),ch=el('div',null,'chips');
+  for(const[w,n]of list||[]){const x=el('span',w,'chip');x.append(el('small','×'+n));ch.append(x)}if(!(list||[]).length)ch.append(el('span','—','muted'));c.append(ch);return c};
+ const g4=el('div',null,'g g2');g4.append(words('Title words in hits',m.top_title_words),words('Title words in weak videos',m.weak_title_words));
+ s.replaceChildren(g1,g2,g3,g4)}
+
+/* ---------- Content ---------- */
+async function contentTab(){const s=$('#content');const d=await channelData();
+ const head=card('Shorts made by the studio','Open one to watch it, edit the texts and approve or reject. Nothing is posted without approval.');
+ const r=el('a','Open full review page →');r.href='/review';head.append(r);
+ if(!d.content.length){s.replaceChildren(head,empty('No Shorts for this channel yet. Run: Director → SEO → Producer.'));return}
+ const g=el('div',null,'shorts');for(const c of d.content){const k=el('div',null,'card short');const a=el('a');a.href='/post/'+c.id;
+  if(c.cover){const im=el('img');im.src=`/media/${c.id}/cover.jpg`;im.alt='';im.loading='lazy';a.append(im)}else a.append(el('div',null,'ph'));
+  k.append(a,el('div',c.title,'t'),pill(c.status),el('div',`${c.duration||'?'} s · ${c.source}`,'muted'));
+  if(c.youtube){const y=el('a','▶ on YouTube');y.href='https://youtu.be/'+c.youtube;y.target='_blank';k.append(y)}g.append(k)}
+ s.replaceChildren(head,g)}
+
+/* ---------- Coach ---------- */
+function list(title,items,ic){const c=card(ic+' '+title);const u=el('ul',null,'list');for(const i of items||[])u.append(el('li',i));c.append(u);return c}
+async function coachTab(){const s=$('#coach');const d=await channelData();const r=d.profile?.report;
+ if(!r){s.replaceChildren(empty('No coach report yet — refresh this channel (needs at least one public video).',refreshBtn()));return}
+ const sum=card('Summary','Written by the local AI from the channel’s real numbers',el('p',r.summary));
+ const g1=el('div',null,'g g2'),g2=el('div',null,'g g2');g1.append(list('Strengths',r.strengths,'✅'),list('Problems',r.problems,'⚠️'));
+ g2.append(list('Next 30 days',r.actions,'🎯'),list('Video ideas',r.video_ideas,'💡'));s.replaceChildren(sum,el('div'),g1,g2);sum.style.marginBottom='16px'}
+
+/* ---------- Assistant ---------- */
+const SUGG=['How do I install the studio?','Top 3 things to grow this channel in 30 days','When should I post?'];
+function chatTab(){const log=$('#chatlog');log.replaceChildren();const h=chats[CH]||[];
+ if(!h.length)log.append(msg('a','Namaste! I can help you install the studio, or analyse a YouTube channel — paste its @handle or link.'));
+ for(const m of h)log.append(msg(m.role==='user'?'u':'a',m.content));log.scrollTop=1e9;
+ const sg=$('#sugg');sg.replaceChildren();for(const q of SUGG){const b=el('button',q);b.onclick=()=>{$('#q').value=q;$('#chatf').requestSubmit()};sg.append(b)}}
+function msg(who,text){const d=el('div',null,'msg '+who);d.append(el('span',text.replace(/\*\*/g,'').replace(/^#+\s*/gm,'')));return d}
+$('#chatf').onsubmit=async e=>{e.preventDefault();const q=$('#q').value.trim();if(!q)return;$('#q').value='';
+ const h=chats[CH]=chats[CH]||[];const log=$('#chatlog');log.append(msg('u',q));const wait=msg('a','Thinking…');log.append(wait);log.scrollTop=1e9;
+ try{const r=await api('/api/chat',{channel:CH,history:h,question:q});h.push({role:'user',content:q},{role:'assistant',content:r.reply});
+  wait.replaceWith(msg('a',r.reply+(r.analysed?`\n\n(Saved analysis as “${r.analysed}”.)`:'')));if(r.analysed)loadChannels()}
+ catch(err){wait.replaceWith(msg('a','Error: '+err.message))}log.scrollTop=1e9};
+$('#addf').onsubmit=async e=>{if(e.submitter?.value!=='ok')return;e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
+ $('#addmsg').textContent='Adding and analysing… (about 1 min)';try{const r=await api('/api/channels',f);CH=r.key;localStorage.setItem('ch',CH);
+ addDlg.close();e.target.reset();$('#addmsg').textContent='';TAB='overview';loadChannels()}catch(err){$('#addmsg').textContent='Error: '+err.message}};
+loadChannels();
+</script></body></html>
