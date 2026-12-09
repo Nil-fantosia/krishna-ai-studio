@@ -21,3 +21,12 @@ data/
 # OAuth secrets / tokens (Phase 5)
 client_secret*.json
 token*.json
+
+# local databases, logs, caches
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+__pycache__/
+*.pyc
